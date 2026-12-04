@@ -1,10 +1,13 @@
 ﻿taxon_id,host,doc_id,pages,review
 8QP8,"Cycads, Cycas",crop-pests-micronesia,,
+8XRL,coconut palm,bishop-bulletin-189-orthoptera-and-related-orders-of-gua,5,machine
 8XRL,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
+8XRL,Pandanus,bishop-bulletin-189-orthoptera-and-related-orders-of-gua,5,machine
 8XRL,"Screw pine, Pandanus",crop-pests-micronesia,,
 8XRM,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 9CMY,"Breadfruit, Artocarpus altitis",crop-pests-micronesia,,
 B65V,"Lemon, etc., Citrus",crop-pests-micronesia,,
+B7Q4,Ficus tinctoria (hodda),bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,20,machine
 B7YD,Beans (Phaseolus),crop-pests-micronesia,,
 B7YD,"Sweet potato, Ipomoea batatas",crop-pests-micronesia,,
 BQ98,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
@@ -18,6 +21,7 @@ BQHP,"Sea grape, Coccoloba",crop-pests-micronesia,,
 BQQ5,"Coffee, Coffea",crop-pests-micronesia,,
 BR2P,"Guava, Psidium guajava",crop-pests-micronesia,,
 BR2P,"Lemon, etc., Citrus",crop-pests-micronesia,,
+F3VM,Bermuda grass,bishop-bulletin-189-coccidae-of-guam-p157-162,2,machine
 F5ZD,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 F5ZD,"Cycads, Cycas",crop-pests-micronesia,,
 F5ZD,"Lemon, etc., Citrus",crop-pests-micronesia,,
@@ -25,10 +29,16 @@ F5ZD,"Papaya, Carica papaya",crop-pests-micronesia,,
 F5ZG,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 F622,Banana (Musa),crop-pests-micronesia,,
 F622,"Breadfruit, Artocarpus altitis",crop-pests-micronesia,,
+F622,Citrus,bishop-bulletin-189-coccidae-of-guam-p157-162,5,machine
 F622,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 F622,"Lemon, etc., Citrus",crop-pests-micronesia,,
+F622,Ochrosia,bishop-bulletin-189-coccidae-of-guam-p157-162,5,machine
+F622,orange,bishop-bulletin-189-coccidae-of-guam-p157-162,5,machine
 F62M,Agave (Agave sisalana),crop-pests-micronesia,,
+F62M,Citrus,bishop-bulletin-189-coccidae-of-guam-p157-162,5,machine
 F62M,"Eggplant, Solanum melongena",crop-pests-micronesia,,
+F62M,rose,bishop-bulletin-189-coccidae-of-guam-p157-162,5,machine
+F63C,Citrus,bishop-bulletin-189-coccidae-of-guam-p157-162,5,machine
 FDWX,Banana (Musa),crop-pests-micronesia,,
 FDWX,Beans (Phaseolus),crop-pests-micronesia,,
 FDWX,"Breadfruit, Artocarpus altitis",crop-pests-micronesia,,
@@ -46,13 +56,20 @@ FDWX,"Potato, Solanum tuberosum",crop-pests-micronesia,,
 FDWX,"Red and Bell pepper, etc., Capsicum",crop-pests-micronesia,,
 FDWX,"Taro (Colocasia), Colocasia esculenta",crop-pests-micronesia,,
 FDWX,"Tomato, Lycopersicon esculentum",crop-pests-micronesia,,
+GGW8,Crotalaria quinquefolia,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,2,machine
+HDVF,Sporobolus grass,bishop-bulletin-189-coccidae-of-guam-p157-162,5,machine
+HDVF,sugar cane,bishop-bulletin-189-coccidae-of-guam-p157-162,5,machine
 HDVF,"Sugar cane, Saccharum officinarum",crop-pests-micronesia,,
 HNNH,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 JJPS,"Onion, Allium cepa",crop-pests-micronesia,,
 JJPS,"Sugar cane, Saccharum officinarum",crop-pests-micronesia,,
 JQFZ,"Sugar cane, Saccharum officinarum",crop-pests-micronesia,,
 JQJ3,"Sugar cane, Saccharum officinarum",crop-pests-micronesia,,
+JVNJ,Macaranga,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,36,machine
 KBJW,"Tropical almond, Terminalia",crop-pests-micronesia,,
+KGP5,sedges,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,28,machine
+KZYV,Morinda,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,31 | 32,machine
+L27D,Piper guahamense,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,30 | 31,machine
 LGV8,Beans (Phaseolus),crop-pests-micronesia,,
 LGV8,"Cabbages and related crops, Brassica",crop-pests-micronesia,,
 LGV8,"Cassava, Manihot esculenta",crop-pests-micronesia,,
@@ -63,16 +80,23 @@ LGV8,"Okra, Abelmoschus esculentus",crop-pests-micronesia,,
 LGV8,"Potato, Solanum tuberosum",crop-pests-micronesia,,
 LGV8,"Sweet potato, Ipomoea batatas",crop-pests-micronesia,,
 LGV8,"Tomato, Lycopersicon esculentum",crop-pests-micronesia,,
+LMFW,Premna gaudichaudii,bishop-bulletin-189-heteroptera-of-guam-p11-103,29,machine
 NDNP,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 NDNS,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
+QGZB,milkweed,bishop-bulletin-189-heteroptera-of-guam-p11-103,80,machine
+QGZB,Scaevola koenigii,bishop-bulletin-189-heteroptera-of-guam-p11-103,80,machine
+QH4P,Messerschmidia,bishop-bulletin-189-heteroptera-of-guam-p11-103,79,machine
 T3YM,"Figs, Ficus",crop-pests-micronesia,,
+T452,Barringtonia,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
 T452,"Breadfruit, Artocarpus altitis",crop-pests-micronesia,,
 T452,"Coffee, Coffea",crop-pests-micronesia,,
 T452,"Cycads, Cycas",crop-pests-micronesia,,
 T452,"Guava, Psidium guajava",crop-pests-micronesia,,
 T452,"Jackfruit, Artocarpus heterophyllus",crop-pests-micronesia,,
 T452,"Lemon, etc., Citrus",crop-pests-micronesia,,
+T452,mango,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
 T452,"Mango, Mangifera indica",crop-pests-micronesia,,
+T452,sunflower,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
 WMM7,Avocado (Persea americana),crop-pests-micronesia,,
 WMM7,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 WMM7,"Cotton, Gossypium",crop-pests-micronesia,,
@@ -89,9 +113,16 @@ WMRL,"Lemon, etc., Citrus",crop-pests-micronesia,,
 WMRL,"Mango, Mangifera indica",crop-pests-micronesia,,
 WMRL,"Soursop, sweetsop, Annona",crop-pests-micronesia,,
 XPZ6,"Maize or corn, Zea mays",crop-pests-micronesia,,
+XPZ6,rice,bishop-bulletin-189-orthoptera-and-related-orders-of-gua,2 | 3,machine
 XPZ6,"Rice, Oryza sativa",crop-pests-micronesia,,
 ZD26,"Maize or corn, Zea mays",crop-pests-micronesia,,
+ZD26,Piper guahamense,bishop-bulletin-189-heteroptera-of-guam-p11-103,52,machine
+ZD26,sedges,bishop-bulletin-189-heteroptera-of-guam-p11-103,52,machine
+ZD26,Sida,bishop-bulletin-189-heteroptera-of-guam-p11-103,52,machine
+ZD26,spiny amaranth,bishop-bulletin-189-heteroptera-of-guam-p11-103,52,machine
 ZD26,"Sweet potato, Ipomoea batatas",crop-pests-micronesia,,
+ZD26,yerbas babue,bishop-bulletin-189-heteroptera-of-guam-p11-103,52,machine
+ZJYX,cabbage,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,21,machine
 ZJYX,"Cabbages and related crops, Brassica",crop-pests-micronesia,,
 ZJYX,"Radish, Raphanus sativus",crop-pests-micronesia,,
 ZXKG,"Cucumber, squash, melons, etc., Cucurbitaceae",crop-pests-micronesia,,
@@ -99,6 +130,10 @@ ZXKG,"Yams, Dioscorea",crop-pests-micronesia,,
 ZYPN,Beans (Phaseolus),crop-pests-micronesia,,
 ZYPN,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
+32Z4Q,Colubrina asiatica,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,20,machine
+33NNF,corn,bishop-bulletin-189-heteroptera-of-guam-p11-103,69,machine
+33NNF,rice,bishop-bulletin-189-heteroptera-of-guam-p11-103,69,machine
+33NNF,sugar cane,bishop-bulletin-189-heteroptera-of-guam-p11-103,69,machine
 358RX,"Tropical almond, Terminalia",crop-pests-micronesia,,
 35F3L,Banana (Musa),crop-pests-micronesia,,
 35F3L,"Pineapple, Ananas comosus",crop-pests-micronesia,,
@@ -107,27 +142,42 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 35F3Q,"Taro (Colocasia), Colocasia esculenta",crop-pests-micronesia,,
 37ZFR,"Guava, Psidium guajava",crop-pests-micronesia,,
 37ZFR,"Mango, Mangifera indica",crop-pests-micronesia,,
+383F2,coffee,bishop-bulletin-189-coccidae-of-guam-p157-162,6,machine
 383F2,"Coffee, Coffea",crop-pests-micronesia,,
 389N4,"Sorghum, Sorghum bicolor",crop-pests-micronesia,,
+389N4,sugar cane,bishop-bulletin-189-coccidae-of-guam-p157-162,1,machine
 389N7,"Betel nut, Areca",crop-pests-micronesia,,
 389N7,"Cocoa, Theobroma cacao",crop-pests-micronesia,,
 389N7,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 389N7,"Coffee, Coffea",crop-pests-micronesia,,
+389N7,Pandanus,bishop-bulletin-189-coccidae-of-guam-p157-162,1,machine
+389N7,pineapple,bishop-bulletin-189-coccidae-of-guam-p157-162,1,machine
 389N7,"Pineapple, Ananas comosus",crop-pests-micronesia,,
 389N7,"Screw pine, Pandanus",crop-pests-micronesia,,
 389N7,"Soursop, sweetsop, Annona",crop-pests-micronesia,,
+389N7,sugar cane,bishop-bulletin-189-coccidae-of-guam-p157-162,1,machine
 389N7,"Sugar cane, Saccharum officinarum",crop-pests-micronesia,,
 389N7,"Taro (Colocasia), Colocasia esculenta",crop-pests-micronesia,,
+389N7,tuberose,bishop-bulletin-189-coccidae-of-guam-p157-162,1,machine
+389NH,coconut palm,bishop-bulletin-189-coccidae-of-guam-p157-162,1,machine
 389NH,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
+389NH,oil palm,bishop-bulletin-189-coccidae-of-guam-p157-162,1,machine
 389QQ,Agave (Agave sisalana),crop-pests-micronesia,,
 389QQ,Banana (Musa),crop-pests-micronesia,,
 389QQ,"Cocoa, Theobroma cacao",crop-pests-micronesia,,
 389QQ,"Pineapple, Ananas comosus",crop-pests-micronesia,,
+38BNM,cotton,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,8,machine
+38BNM,Malachra capitata,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,8,machine
+38BNM,okra (Abelmoschus esculentus),bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,8,machine
 38S2Y,"Cycads, Cycas",crop-pests-micronesia,,
+39K9M,sedges,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,38 | 39,machine
+39KKW,Morinda,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,34,machine
+39KNN,Pipturus,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,37,machine
 39KNP,Beans (Phaseolus),crop-pests-micronesia,,
 39KNP,"Tomato, Lycopersicon esculentum",crop-pests-micronesia,,
 3B55L,Banana (Musa),crop-pests-micronesia,,
 3BLXP,Beans (Phaseolus),crop-pests-micronesia,,
+3BLXP,Crotalaria saltiana,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,15,machine
 3BPJH,Avocado (Persea americana),crop-pests-micronesia,,
 3BPJH,Banana (Musa),crop-pests-micronesia,,
 3BPJH,"Betel nut, Areca",crop-pests-micronesia,,
@@ -137,9 +187,16 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 3BPJH,"Mango, Mangifera indica",crop-pests-micronesia,,
 3BPJH,"Soursop, sweetsop, Annona",crop-pests-micronesia,,
 3BXFN,"Rice, Oryza sativa",crop-pests-micronesia,,
+3D2N8,yerbas babue (a weed),bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,17,machine
+3D6XD,pigeon pea,bishop-bulletin-189-heteroptera-of-guam-p11-103,52,machine
 3D8WB,"Sweet potato, Ipomoea batatas",crop-pests-micronesia,,
 3DBRD,"Cocoa, Theobroma cacao",crop-pests-micronesia,,
+3GGR2,Ficus,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,20,machine
+3JGS9,bean,bishop-bulletin-189-heteroptera-of-guam-p11-103,75,machine
+3JGS9,cucumber,bishop-bulletin-189-heteroptera-of-guam-p11-103,75,machine
 3JGS9,"Cucumber, squash, melons, etc., Cucurbitaceae",crop-pests-micronesia,,
+3JGS9,Ipomoea,bishop-bulletin-189-heteroptera-of-guam-p11-103,75,machine
+3JGS9,pumpkin,bishop-bulletin-189-heteroptera-of-guam-p11-103,75,machine
 3JGS9,"Sweet potato, Ipomoea batatas",crop-pests-micronesia,,
 3JGSY,Beans (Phaseolus),crop-pests-micronesia,,
 3JGSY,"Cabbages and related crops, Brassica",crop-pests-micronesia,,
@@ -148,19 +205,27 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 3KC7Y,"Betel nut, Areca",crop-pests-micronesia,,
 3KC7Y,"Coffee, Coffea",crop-pests-micronesia,,
 3KC7Y,"Mango, Mangifera indica",crop-pests-micronesia,,
+3KFQL,cabbage,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,21,machine
 3KFQL,"Cabbages and related crops, Brassica",crop-pests-micronesia,,
+3KFQL,Chinese cabbage,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,21,machine
+3KFQL,horseradish,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,21,machine
+3KFQL,radish,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,21,machine
 3KFQL,"Radish, Raphanus sativus",crop-pests-micronesia,,
 3KLT8,Avocado (Persea americana),crop-pests-micronesia,,
 3KLT8,Banana (Musa),crop-pests-micronesia,,
 3KLT8,"Breadfruit, Artocarpus altitis",crop-pests-micronesia,,
+3KLT8,coconut palm,bishop-bulletin-189-coccidae-of-guam-p157-162,5,machine
 3KLT8,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 3KLT8,"Guava, Psidium guajava",crop-pests-micronesia,,
 3KLT8,"Jackfruit, Artocarpus heterophyllus",crop-pests-micronesia,,
 3KLT8,"Lemon, etc., Citrus",crop-pests-micronesia,,
+3KLT8,Leucaena glauca,bishop-bulletin-189-coccidae-of-guam-p157-162,5,machine
 3KLT8,"Mango, Mangifera indica",crop-pests-micronesia,,
+3KLT8,rose,bishop-bulletin-189-coccidae-of-guam-p157-162,5,machine
 3KLT8,"Screw pine, Pandanus",crop-pests-micronesia,,
 3KLT8,"Yams, Dioscorea",crop-pests-micronesia,,
 3M3CC,"Sweet potato, Ipomoea batatas",crop-pests-micronesia,,
+3MXXX,Premna gaudichaudii,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,13,machine
 3NWQF,"Sweet potato, Ipomoea batatas",crop-pests-micronesia,,
 3P8QR,Avocado (Persea americana),crop-pests-micronesia,,
 3P8QR,Banana (Musa),crop-pests-micronesia,,
@@ -175,22 +240,28 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 3P8QR,"Taro (Colocasia), Colocasia esculenta",crop-pests-micronesia,,
 3P8QR,"Tomato, Lycopersicon esculentum",crop-pests-micronesia,,
 3QZ8P,"Soursop, sweetsop, Annona",crop-pests-micronesia,,
+3R7MG,Gardenia,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
 3R7MG,"Guava, Psidium guajava",crop-pests-micronesia,,
 3R7MG,"Lemon, etc., Citrus",crop-pests-micronesia,,
 3R7MG,"Mango, Mangifera indica",crop-pests-micronesia,,
+3R7MG,Ochrosia,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
 3R7MJ,"Guava, Psidium guajava",crop-pests-micronesia,,
 3R7MJ,"Mango, Mangifera indica",crop-pests-micronesia,,
 3S25D,"Screw pine, Pandanus",crop-pests-micronesia,,
 3S3BV,Beans (Phaseolus),crop-pests-micronesia,,
+3SLN4,Sporobolus virginicus,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,5,machine
 3TCVX,"Cucumber, squash, melons, etc., Cucurbitaceae",crop-pests-micronesia,,
+3TCVX,lemon,bishop-bulletin-189-coccidae-of-guam-p157-162,4,machine
 3TCVX,"Lemon, etc., Citrus",crop-pests-micronesia,,
 3TCWH,"Cycads, Cycas",crop-pests-micronesia,,
 3TCWH,"Taro (Colocasia), Colocasia esculenta",crop-pests-micronesia,,
+3TCYT,coconut palm,bishop-bulletin-189-coccidae-of-guam-p157-162,4,machine
 3TCYY,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 3TCYY,"Screw pine, Pandanus",crop-pests-micronesia,,
 3TD23,"Lemon, etc., Citrus",crop-pests-micronesia,,
 3TD3P,"Betel nut, Areca",crop-pests-micronesia,,
 3TD3P,"Guava, Psidium guajava",crop-pests-micronesia,,
+3TD4N,coconut palm,bishop-bulletin-189-coccidae-of-guam-p157-162,4,machine
 3TD5Y,"Soursop, sweetsop, Annona",crop-pests-micronesia,,
 3TD7P,"Breadfruit, Artocarpus altitis",crop-pests-micronesia,,
 3TD7P,"Eggplant, Solanum melongena",crop-pests-micronesia,,
@@ -205,18 +276,33 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 3TD8C,"Mango, Mangifera indica",crop-pests-micronesia,,
 3TD8C,"Soursop, sweetsop, Annona",crop-pests-micronesia,,
 3TD95,"Crotons, Codiaeum variegatum",crop-pests-micronesia,,
+3TD9F,asparagus,bishop-bulletin-189-coccidae-of-guam-p157-162,4,machine
+3TD9F,Chinese inkberry,bishop-bulletin-189-coccidae-of-guam-p157-162,4,machine
 3TKMX,Beans (Phaseolus),crop-pests-micronesia,,
 3TKMX,"Eggplant, Solanum melongena",crop-pests-micronesia,,
 3TKMX,"Indian coral tree, Erythrina variegata",crop-pests-micronesia,,
+3TMQL,Colubrina asiatica,bishop-bulletin-189-heteroptera-of-guam-p11-103,15,machine
+3TMQL,Morinda,bishop-bulletin-189-heteroptera-of-guam-p11-103,15,machine
+3TMQL,Thespesia populnea,bishop-bulletin-189-heteroptera-of-guam-p11-103,15,machine
+3TMQQ,Paspalum orbiculare,bishop-bulletin-189-heteroptera-of-guam-p11-103,14,machine
+3TMQQ,rice,bishop-bulletin-189-heteroptera-of-guam-p11-103,14,machine
+3TMQQ,sedges,bishop-bulletin-189-heteroptera-of-guam-p11-103,14,machine
 3TPTS,Banana (Musa),crop-pests-micronesia,,
+3TPTS,bean,bishop-bulletin-189-heteroptera-of-guam-p11-103,13,machine
 3TPTS,Beans (Phaseolus),crop-pests-micronesia,,
 3TPTS,"Cotton, Gossypium",crop-pests-micronesia,,
 3TPTS,"Cucumber, squash, melons, etc., Cucurbitaceae",crop-pests-micronesia,,
 3TPTS,"Eggplant, Solanum melongena",crop-pests-micronesia,,
 3TPTS,"Guava, Psidium guajava",crop-pests-micronesia,,
 3TPTS,"Lemon, etc., Citrus",crop-pests-micronesia,,
+3TPTS,muskmelon,bishop-bulletin-189-heteroptera-of-guam-p11-103,13,machine
+3TPTS,Passiflora foetida,bishop-bulletin-189-heteroptera-of-guam-p11-103,13,machine
+3TPTS,pumpkin,bishop-bulletin-189-heteroptera-of-guam-p11-103,13,machine
 3TPTS,"Rice, Oryza sativa",crop-pests-micronesia,,
+3TPTS,squash,bishop-bulletin-189-heteroptera-of-guam-p11-103,13,machine
+3TPTS,sunflower,bishop-bulletin-189-heteroptera-of-guam-p11-103,13,machine
 3TPTS,"Tomato, Lycopersicon esculentum",crop-pests-micronesia,,
+3TPTS,watermelon,bishop-bulletin-189-heteroptera-of-guam-p11-103,13,machine
 3VCJS,"Cabbages and related crops, Brassica",crop-pests-micronesia,,
 3VCTS,Beans (Phaseolus),crop-pests-micronesia,,
 3VCTS,"Cabbages and related crops, Brassica",crop-pests-micronesia,,
@@ -232,6 +318,9 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 3VCVT,"Potato, Solanum tuberosum",crop-pests-micronesia,,
 3VCVT,"Red and Bell pepper, etc., Capsicum",crop-pests-micronesia,,
 3VCVT,"Tomato, Lycopersicon esculentum",crop-pests-micronesia,,
+3WR9Z,Cestrum pallidum,bishop-bulletin-189-heteroptera-of-guam-p11-103,54,machine
+3WR9Z,Ficus,bishop-bulletin-189-heteroptera-of-guam-p11-103,54,machine
+3WR9Z,Piper guahamense,bishop-bulletin-189-heteroptera-of-guam-p11-103,54,machine
 3Z2MC,"Cucumber, squash, melons, etc., Cucurbitaceae",crop-pests-micronesia,,
 3Z5R7,Beans (Phaseolus),crop-pests-micronesia,,
 3Z5XY,"Mango, Mangifera indica",crop-pests-micronesia,,
@@ -244,12 +333,16 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 423RH,"Okra, Abelmoschus esculentus",crop-pests-micronesia,,
 43DZC,"Betel nut, Areca",crop-pests-micronesia,,
 43DZC,"Mango, Mangifera indica",crop-pests-micronesia,,
+43SRJ,Intsia bijuga,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,8,machine
 454FG,"Screw pine, Pandanus",crop-pests-micronesia,,
 454G2,"Screw pine, Pandanus",crop-pests-micronesia,,
+454H4,Pandanus,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,1,machine
 454H4,"Screw pine, Pandanus",crop-pests-micronesia,,
+454HK,Pandanus,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,2,machine
 45NHN,"Cucumber, squash, melons, etc., Cucurbitaceae",crop-pests-micronesia,,
 45NHN,"Sweet potato, Ipomoea batatas",crop-pests-micronesia,,
 478CN,"Screw pine, Pandanus",crop-pests-micronesia,,
+47J4H,Scirpus lacustris,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,7,machine
 48BY3,Avocado (Persea americana),crop-pests-micronesia,,
 48BY3,"Mango, Mangifera indica",crop-pests-micronesia,,
 49YBG,Beans (Phaseolus),crop-pests-micronesia,,
@@ -260,16 +353,25 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 4C5YW,"Betel nut, Areca",crop-pests-micronesia,,
 4C5YW,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 4CKMX,"Lemon, etc., Citrus",crop-pests-micronesia,,
+4D9MY,rice,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,15,machine
 4D9MY,"Rice, Oryza sativa",crop-pests-micronesia,,
+4DB6G,Asplenium nidus,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
+4DB6G,Barringtonia speciosa,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
 4DB6G,"Cassava, Manihot esculenta",crop-pests-micronesia,,
+4DB6G,Ceara rubber,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
 4DB6G,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 4DB6G,"Coffee, Coffea",crop-pests-micronesia,,
+4DB6G,corn,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
+4DB6G,cotton,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
 4DB6G,"Cotton, Gossypium",crop-pests-micronesia,,
 4DB6G,"Eggplant, Solanum melongena",crop-pests-micronesia,,
 4DB6G,"Ginger, Zingiber officinale",crop-pests-micronesia,,
 4DB6G,"Guava, Psidium guajava",crop-pests-micronesia,,
+4DB6G,kapok,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
 4DB6G,"Lemon, etc., Citrus",crop-pests-micronesia,,
+4DB6G,Pandanus,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
 4DB6G,"Papaya, Carica papaya",crop-pests-micronesia,,
+4DB6G,Premna gaudichaudii,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
 4DB6G,"Screw pine, Pandanus",crop-pests-micronesia,,
 4DB6G,"Soursop, sweetsop, Annona",crop-pests-micronesia,,
 4DB6G,"Tropical almond, Terminalia",crop-pests-micronesia,,
@@ -278,9 +380,14 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 4DNDB,"Cocoa, Theobroma cacao",crop-pests-micronesia,,
 4DNDB,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 4DNDB,"Cycads, Cycas",crop-pests-micronesia,,
+4DNDB,Gardenia,bishop-bulletin-189-coccidae-of-guam-p157-162,4,machine
 4DNDB,"Lemon, etc., Citrus",crop-pests-micronesia,,
 4DNDB,"Mango, Mangifera indica",crop-pests-micronesia,,
 4DNDB,"Screw pine, Pandanus",crop-pests-micronesia,,
+4DRCP,grasses,bishop-bulletin-189-heteroptera-of-guam-p11-103,21,machine
+4DRCP,Paspalum conjugatum,bishop-bulletin-189-heteroptera-of-guam-p11-103,21,machine
+4DRCP,sedges,bishop-bulletin-189-heteroptera-of-guam-p11-103,21,machine
+4F64L,sugar cane,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,2,machine
 4F64L,"Sugar cane, Saccharum officinarum",crop-pests-micronesia,,
 4FKF5,"Breadfruit, Artocarpus altitis",crop-pests-micronesia,,
 4FT53,Beans (Phaseolus),crop-pests-micronesia,,
@@ -314,10 +421,14 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 4JK9T,"Soursop, sweetsop, Annona",crop-pests-micronesia,,
 4JK9T,"Tomato, Lycopersicon esculentum",crop-pests-micronesia,,
 4JK9T,"Yams, Dioscorea",crop-pests-micronesia,,
+4KG3K,Gymnosporia thompsonii,bishop-bulletin-189-heteroptera-of-guam-p11-103,14,machine
 4KJZ5,"Cabbages and related crops, Brassica",crop-pests-micronesia,,
 4KJZ5,"Radish, Raphanus sativus",crop-pests-micronesia,,
 4LPS3,Banana (Musa),crop-pests-micronesia,,
 4M9ZT,"Lemon, etc., Citrus",crop-pests-micronesia,,
+4MM7S,grasses,bishop-bulletin-189-heteroptera-of-guam-p11-103,53,machine
+4MM7S,Jussiaea,bishop-bulletin-189-heteroptera-of-guam-p11-103,53,machine
+4MM7S,rice,bishop-bulletin-189-heteroptera-of-guam-p11-103,53,machine
 4MM7S,"Rice, Oryza sativa",crop-pests-micronesia,,
 4MZ5N,"Betel nut, Areca",crop-pests-micronesia,,
 4MZ5N,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
@@ -331,12 +442,22 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 4NLPL,"Betel nut, Areca",crop-pests-micronesia,,
 4NLPL,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 4NLPL,"Mango, Mangifera indica",crop-pests-micronesia,,
+4NLPL,palm,bishop-bulletin-189-coccidae-of-guam-p157-162,6,machine
 4NLRX,"Breadfruit, Artocarpus altitis",crop-pests-micronesia,,
 4NLRX,"Cassava, Manihot esculenta",crop-pests-micronesia,,
 4NLRX,"Red and Bell pepper, etc., Capsicum",crop-pests-micronesia,,
 4NZXH,Bamboo (Bambusa),crop-pests-micronesia,,
+4NZXH,Glochidion,bishop-bulletin-189-heteroptera-of-guam-p11-103,74,machine
+4NZYH,Ficus,bishop-bulletin-189-heteroptera-of-guam-p11-103,72,machine
+4NZYH,Glochidion,bishop-bulletin-189-heteroptera-of-guam-p11-103,72,machine
+4NZYH,golden shower tree,bishop-bulletin-189-heteroptera-of-guam-p11-103,72,machine
+4NZYH,Pipturus,bishop-bulletin-189-heteroptera-of-guam-p11-103,72,machine
+4NZYH,Pithecolobium,bishop-bulletin-189-heteroptera-of-guam-p11-103,72,machine
+4NZYH,Premna gaudichaudii,bishop-bulletin-189-heteroptera-of-guam-p11-103,72,machine
+4P4RX,corn,bishop-bulletin-189-some-miscellaneous-diptera-of-guam-p,6,machine
 4P4RX,"Maize or corn, Zea mays",crop-pests-micronesia,,
 4P4RX,"Sorghum, Sorghum bicolor",crop-pests-micronesia,,
+4QQXP,Elephantopus spicatus,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,22,machine
 4R9B3,"Mango, Mangifera indica",crop-pests-micronesia,,
 4SLTL,"Maize or corn, Zea mays",crop-pests-micronesia,,
 4SLTL,"Potato, Solanum tuberosum",crop-pests-micronesia,,
@@ -344,8 +465,11 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 4TW6H,"Maize or corn, Zea mays",crop-pests-micronesia,,
 4TW6H,"Rice, Oryza sativa",crop-pests-micronesia,,
 4TW6H,"Sorghum, Sorghum bicolor",crop-pests-micronesia,,
+4TW6H,sugar cane,bishop-bulletin-189-coccidae-of-guam-p157-162,2,machine
 4TW6H,"Sugar cane, Saccharum officinarum",crop-pests-micronesia,,
+4TW8J,Ardisia (Icacorea),bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,10 | 11,machine
 4TZNC,Banana (Musa),crop-pests-micronesia,,
+4TZNC,coffee,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
 4TZNC,"Coffee, Coffea",crop-pests-micronesia,,
 4TZNC,"Cotton, Gossypium",crop-pests-micronesia,,
 4TZNC,"Cucumber, squash, melons, etc., Cucurbitaceae",crop-pests-micronesia,,
@@ -356,36 +480,61 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 4TZNC,"Soursop, sweetsop, Annona",crop-pests-micronesia,,
 4TZPK,"Guava, Psidium guajava",crop-pests-micronesia,,
 4XK4Z,"Lemon, etc., Citrus",crop-pests-micronesia,,
+4Z9PC,amaranth,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,4 | 5,machine
+4Z9PC,banana,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,4 | 5,machine
 4Z9PC,Banana (Musa),crop-pests-micronesia,,
+4Z9PC,bean,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,4 | 5,machine
 4Z9PC,Beans (Phaseolus),crop-pests-micronesia,,
+4Z9PC,cabbage,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,4 | 5,machine
 4Z9PC,"Cabbages and related crops, Brassica",crop-pests-micronesia,,
 4Z9PC,"Cocoa, Theobroma cacao",crop-pests-micronesia,,
+4Z9PC,corn,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,4 | 5,machine
 4Z9PC,"Cotton, Gossypium",crop-pests-micronesia,,
 4Z9PC,"Cucumber, squash, melons, etc., Cucurbitaceae",crop-pests-micronesia,,
 4Z9PC,"Eggplant, Solanum melongena",crop-pests-micronesia,,
 4Z9PC,"Maize or corn, Zea mays",crop-pests-micronesia,,
 4Z9PC,"Okra, Abelmoschus esculentus",crop-pests-micronesia,,
+4Z9PC,onion,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,4 | 5,machine
 4Z9PC,"Onion, Allium cepa",crop-pests-micronesia,,
 4Z9PC,"Radish, Raphanus sativus",crop-pests-micronesia,,
 4Z9PC,"Red and Bell pepper, etc., Capsicum",crop-pests-micronesia,,
 4Z9PC,"Rice, Oryza sativa",crop-pests-micronesia,,
 4Z9PC,"Sorghum, Sorghum bicolor",crop-pests-micronesia,,
 4Z9PC,"Sugar cane, Saccharum officinarum",crop-pests-micronesia,,
+4Z9PC,taro,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,4 | 5,machine
 4Z9PC,"Taro (Colocasia), Colocasia esculenta",crop-pests-micronesia,,
+4Z9PC,tobacco,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,4 | 5,machine
+4Z9PC,tomato,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,4 | 5,machine
 4Z9PC,"Tomato, Lycopersicon esculentum",crop-pests-micronesia,,
 4Z9PC,"Yams, Dioscorea",crop-pests-micronesia,,
 4Z9PH,Beans (Phaseolus),crop-pests-micronesia,,
+4Z9PH,Bermuda grass,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,5,machine
 4Z9PH,Bermuda grass (Cynodon),crop-pests-micronesia,,
 4Z9PH,"Eggplant, Solanum melongena",crop-pests-micronesia,,
+4Z9PH,grasses,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,5,machine
 4Z9PH,"Maize or corn, Zea mays",crop-pests-micronesia,,
+4Z9PH,rice,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,5,machine
 4Z9PH,"Rice, Oryza sativa",crop-pests-micronesia,,
 4Z9PH,"Sugar cane, Saccharum officinarum",crop-pests-micronesia,,
+4Z9T8,beet,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,16 | 17,machine
+4Z9T8,spiny amaranth,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,16 | 17,machine
 52FKK,"Mango, Mangifera indica",crop-pests-micronesia,,
+52KK7,Ochrocarpus obovalis,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,7,machine
 52XBW,"Guava, Psidium guajava",crop-pests-micronesia,,
+53K22,Pandanus,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,13,machine
 53K22,"Screw pine, Pandanus",crop-pests-micronesia,,
+54MLS,Hernandia,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,14 | 15,machine
+54MLS,Piper guahamense,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,14 | 15,machine
+54XVH,taro,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,4,machine
 54XVH,"Taro (Colocasia), Colocasia esculenta",crop-pests-micronesia,,
 54XVH,"Taro (Cyrtosperma), Cyrtosperma",crop-pests-micronesia,,
+54Y7H,Ficus,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,24 | 25,machine
+54Y7H,Glochidion,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,24 | 25,machine
+54Y7H,Premna,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,24 | 25,machine
+54Z2D,grasses,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,16,machine
+54Z2D,rice,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,16,machine
 555YL,"Pineapple, Ananas comosus",crop-pests-micronesia,,
+55ZKW,Intsia bijuga,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,2,machine
 56CY8,"Yams, Dioscorea",crop-pests-micronesia,,
 56CYH,"Taro (Colocasia), Colocasia esculenta",crop-pests-micronesia,,
 56MHW,Beans (Phaseolus),crop-pests-micronesia,,
@@ -402,9 +551,12 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 56MML,"Potato, Solanum tuberosum",crop-pests-micronesia,,
 56MML,"Rice, Oryza sativa",crop-pests-micronesia,,
 56MML,"Tomato, Lycopersicon esculentum",crop-pests-micronesia,,
+56PDC,Barringtonia speciosa,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,8 | 9,machine
 5777X,"Cocoa, Theobroma cacao",crop-pests-micronesia,,
 5777X,"Onion, Allium cepa",crop-pests-micronesia,,
 5777X,"Yams, Dioscorea",crop-pests-micronesia,,
+58TMZ,grasses,bishop-bulletin-189-heteroptera-of-guam-p11-103,48,machine
+58TMZ,rice,bishop-bulletin-189-heteroptera-of-guam-p11-103,48,machine
 58XFW,"Mountain apple, Eugenia malaccensis",crop-pests-micronesia,,
 597LJ,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 597LJ,"Sugar cane, Saccharum officinarum",crop-pests-micronesia,,
@@ -413,7 +565,14 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 5CJC7,"Betel nut, Areca",crop-pests-micronesia,,
 5CJC7,"Breadfruit, Artocarpus altitis",crop-pests-micronesia,,
 5CJC7,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
+5CVWP,Hibiscus,bishop-bulletin-189-heteroptera-of-guam-p11-103,66,machine
+5CVWP,Ipomoea,bishop-bulletin-189-heteroptera-of-guam-p11-103,66,machine
+5CVWP,Macaranga,bishop-bulletin-189-heteroptera-of-guam-p11-103,66,machine
+5CVWP,Messerschmidia,bishop-bulletin-189-heteroptera-of-guam-p11-103,66,machine
+5CVWP,Scaevola,bishop-bulletin-189-heteroptera-of-guam-p11-103,66,machine
 5CVWP,"Sweet potato, Ipomoea batatas",crop-pests-micronesia,,
+5CVWP,Terminalia,bishop-bulletin-189-heteroptera-of-guam-p11-103,66,machine
+5CVX6,Piper guahamense,bishop-bulletin-189-heteroptera-of-guam-p11-103,67,machine
 5TSRB,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 5VKZ6,Bermuda grass (Cynodon),crop-pests-micronesia,,
 5VL5H,Banana (Musa),crop-pests-micronesia,,
@@ -429,20 +588,28 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 5VZRQ,"Lemon, etc., Citrus",crop-pests-micronesia,,
 5VZRQ,"Mango, Mangifera indica",crop-pests-micronesia,,
 5VZRQ,"Mountain apple, Eugenia malaccensis",crop-pests-micronesia,,
+5W5DZ,avocado,bishop-bulletin-189-coccidae-of-guam-p157-162,4 | 5,machine
 5W5DZ,Avocado (Persea americana),crop-pests-micronesia,,
+5W5DZ,banana,bishop-bulletin-189-coccidae-of-guam-p157-162,4 | 5,machine
 5W5DZ,Banana (Musa),crop-pests-micronesia,,
 5W5DZ,"Betel nut, Areca",crop-pests-micronesia,,
 5W5DZ,"Breadfruit, Artocarpus altitis",crop-pests-micronesia,,
 5W5DZ,"Cassava, Manihot esculenta",crop-pests-micronesia,,
 5W5DZ,"Cocoa, Theobroma cacao",crop-pests-micronesia,,
+5W5DZ,coconut palm,bishop-bulletin-189-coccidae-of-guam-p157-162,4 | 5,machine
 5W5DZ,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 5W5DZ,"Coffee, Coffea",crop-pests-micronesia,,
 5W5DZ,"Cucumber, squash, melons, etc., Cucurbitaceae",crop-pests-micronesia,,
+5W5DZ,Dioscorea alata,bishop-bulletin-189-coccidae-of-guam-p157-162,4 | 5,machine
 5W5DZ,"Eggplant, Solanum melongena",crop-pests-micronesia,,
 5W5DZ,"Ginger, Zingiber officinale",crop-pests-micronesia,,
+5W5DZ,grape,bishop-bulletin-189-coccidae-of-guam-p157-162,4 | 5,machine
 5W5DZ,"Guava, Psidium guajava",crop-pests-micronesia,,
 5W5DZ,"Lemon, etc., Citrus",crop-pests-micronesia,,
+5W5DZ,mango,bishop-bulletin-189-coccidae-of-guam-p157-162,4 | 5,machine
 5W5DZ,"Mango, Mangifera indica",crop-pests-micronesia,,
+5W5DZ,Ochrosia,bishop-bulletin-189-coccidae-of-guam-p157-162,4 | 5,machine
+5W5DZ,papaya,bishop-bulletin-189-coccidae-of-guam-p157-162,4 | 5,machine
 5W5DZ,"Papaya, Carica papaya",crop-pests-micronesia,,
 5W5DZ,"Screw pine, Pandanus",crop-pests-micronesia,,
 5W5DZ,"Soursop, sweetsop, Annona",crop-pests-micronesia,,
@@ -460,6 +627,7 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 5YNJ6,"Cucumber, squash, melons, etc., Cucurbitaceae",crop-pests-micronesia,,
 5YNJ6,"Eggplant, Solanum melongena",crop-pests-micronesia,,
 5YNJ6,"Maize or corn, Zea mays",crop-pests-micronesia,,
+5YNJ6,morning-glory,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,10 | 11,machine
 5YNJ6,"Okra, Abelmoschus esculentus",crop-pests-micronesia,,
 5YNJ6,"Sweet potato, Ipomoea batatas",crop-pests-micronesia,,
 5YNJ6,"Tomato, Lycopersicon esculentum",crop-pests-micronesia,,
@@ -468,6 +636,7 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 5YQ36,"Betel nut, Areca",crop-pests-micronesia,,
 5YQ36,"Eggplant, Solanum melongena",crop-pests-micronesia,,
 5YQ36,"Guava, Psidium guajava",crop-pests-micronesia,,
+5YQ36,lemon,bishop-bulletin-189-coccidae-of-guam-p157-162,5,machine
 5YQ36,"Lemon, etc., Citrus",crop-pests-micronesia,,
 5YQ36,"Mango, Mangifera indica",crop-pests-micronesia,,
 5YQ36,"Roses, Rosa",crop-pests-micronesia,,
@@ -476,7 +645,12 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 5Z22C,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 5Z22C,"Lemon, etc., Citrus",crop-pests-micronesia,,
 5Z22C,"Mango, Mangifera indica",crop-pests-micronesia,,
+5Z3RY,paipay (Guamia mariannae),bishop-bulletin-189-heteroptera-of-guam-p11-103,50,machine
 5ZGKW,Bermuda grass (Cynodon),crop-pests-micronesia,,
+5ZGKW,Oplismenus compositus,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,17 | 18,machine
+5ZGKW,Panicum barbinode,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,17 | 18,machine
+5ZGKW,Paspalum conjugatum,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,17 | 18,machine
+5ZGL3,corn,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,17,machine
 5ZGL3,"Maize or corn, Zea mays",crop-pests-micronesia,,
 5ZGL3,"Sorghum, Sorghum bicolor",crop-pests-micronesia,,
 5ZGL3,"Sugar cane, Saccharum officinarum",crop-pests-micronesia,,
@@ -487,11 +661,15 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 64TXN,"Cabbages and related crops, Brassica",crop-pests-micronesia,,
 64TXN,"Sweet potato, Ipomoea batatas",crop-pests-micronesia,,
 64TXN,"Yams, Dioscorea",crop-pests-micronesia,,
+662V6,Erythrina indica,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,19,machine
 662V6,"Indian coral tree, Erythrina variegata",crop-pests-micronesia,,
 676BB,"Cotton, Gossypium",crop-pests-micronesia,,
 676BB,"Okra, Abelmoschus esculentus",crop-pests-micronesia,,
+676BL,Hibiscus tiliaceus,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,12,machine
+676BL,Malachra capitata,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,12,machine
 676BL,"Okra, Abelmoschus esculentus",crop-pests-micronesia,,
 676BL,"Tomato, Lycopersicon esculentum",crop-pests-micronesia,,
+676BL,Urena sinuata,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,12,machine
 676PZ,Bamboo (Bambusa),crop-pests-micronesia,,
 676PZ,"Maize or corn, Zea mays",crop-pests-micronesia,,
 676PZ,"Sugar cane, Saccharum officinarum",crop-pests-micronesia,,
@@ -501,33 +679,57 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 67TFK,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 67TFK,"Lemon, etc., Citrus",crop-pests-micronesia,,
 67TFK,"Papaya, Carica papaya",crop-pests-micronesia,,
+67TQ4,Dioscorea,bishop-bulletin-189-coccidae-of-guam-p157-162,5,machine
 67ZFL,"Mountain apple, Eugenia malaccensis",crop-pests-micronesia,,
 67ZFL,"Tropical almond, Terminalia",crop-pests-micronesia,,
 6852V,"Screw pine, Pandanus",crop-pests-micronesia,,
+68XP6,Hibiscus tiliaceus,bishop-bulletin-189-heteroptera-of-guam-p11-103,78,machine
+68XP6,Ipomoea,bishop-bulletin-189-heteroptera-of-guam-p11-103,78,machine
+68XP6,Messerschmidia,bishop-bulletin-189-heteroptera-of-guam-p11-103,78,machine
+68XP6,Scaevola,bishop-bulletin-189-heteroptera-of-guam-p11-103,78,machine
 69MV7,Avocado (Persea americana),crop-pests-micronesia,,
 69MV7,"Cycads, Cycas",crop-pests-micronesia,,
 69MV7,"Lemon, etc., Citrus",crop-pests-micronesia,,
+69MV7,mango,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
 69MV7,"Mango, Mangifera indica",crop-pests-micronesia,,
 69XKH,Bamboo (Bambusa),crop-pests-micronesia,,
 6B7T9,Banana (Musa),crop-pests-micronesia,,
+6BKJ7,Barringtonia racemosa,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,15,machine
+6BKJ7,Barringtonia speciosa,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,15,machine
+6BKJ7,Mallotus moluccanus,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,15,machine
+6BKJ7,sunflower,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,15,machine
+6CQXS,Barringtonia speciosa,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,22,machine
+6F8ZM,tobacco (Nicotiana),bishop-bulletin-189-heteroptera-of-guam-p11-103,62,machine
+6F8ZM,tomato,bishop-bulletin-189-heteroptera-of-guam-p11-103,62,machine
+6H92J,Macaranga thompsoni,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,1,machine
 6HKYH,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
+6HQD6,Allamanda,bishop-bulletin-189-coccidae-of-guam-p157-162,2,machine
 6HQD6,Banana (Musa),crop-pests-micronesia,,
 6HQD6,Beans (Phaseolus),crop-pests-micronesia,,
+6HQD6,cactus,bishop-bulletin-189-coccidae-of-guam-p157-162,2,machine
+6HQD6,Ceara rubber,bishop-bulletin-189-coccidae-of-guam-p157-162,2,machine
+6HQD6,Citrus,bishop-bulletin-189-coccidae-of-guam-p157-162,2,machine
 6HQD6,"Cocoa, Theobroma cacao",crop-pests-micronesia,,
 6HQD6,"Coffee, Coffea",crop-pests-micronesia,,
+6HQD6,cotton,bishop-bulletin-189-coccidae-of-guam-p157-162,2,machine
 6HQD6,"Cotton, Gossypium",crop-pests-micronesia,,
 6HQD6,"Cucumber, squash, melons, etc., Cucurbitaceae",crop-pests-micronesia,,
+6HQD6,eggplant,bishop-bulletin-189-coccidae-of-guam-p157-162,2,machine
 6HQD6,"Eggplant, Solanum melongena",crop-pests-micronesia,,
 6HQD6,"Guava, Psidium guajava",crop-pests-micronesia,,
 6HQD6,"Jackfruit, Artocarpus heterophyllus",crop-pests-micronesia,,
 6HQD6,"Lemon, etc., Citrus",crop-pests-micronesia,,
 6HQD6,"Maize or corn, Zea mays",crop-pests-micronesia,,
+6HQD6,mango,bishop-bulletin-189-coccidae-of-guam-p157-162,2,machine
 6HQD6,"Mango, Mangifera indica",crop-pests-micronesia,,
 6HQD6,"Okra, Abelmoschus esculentus",crop-pests-micronesia,,
 6HQD6,"Papaya, Carica papaya",crop-pests-micronesia,,
+6HQD6,peanut,bishop-bulletin-189-coccidae-of-guam-p157-162,2,machine
+6HQD6,pigeon pea,bishop-bulletin-189-coccidae-of-guam-p157-162,2,machine
 6HQD6,"Pomegranate, Punica granatum",crop-pests-micronesia,,
 6HQD6,"Potato, Solanum tuberosum",crop-pests-micronesia,,
 6HQD6,"Sea grape, Coccoloba",crop-pests-micronesia,,
+6HQD6,soursop,bishop-bulletin-189-coccidae-of-guam-p157-162,2,machine
 6HQD6,"Soursop, sweetsop, Annona",crop-pests-micronesia,,
 6HQD6,"Taro (Colocasia), Colocasia esculenta",crop-pests-micronesia,,
 6HQD6,"Tomato, Lycopersicon esculentum",crop-pests-micronesia,,
@@ -544,38 +746,70 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 6LNT2,"Lemon, etc., Citrus",crop-pests-micronesia,,
 6LNT2,"Mango, Mangifera indica",crop-pests-micronesia,,
 6M8LM,"Taro (Colocasia), Colocasia esculenta",crop-pests-micronesia,,
+6MSZ8,Barringtonia speciosa,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,35,machine
 6MXS4,Banana (Musa),crop-pests-micronesia,,
 6MXS4,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 6MXS4,"Coffee, Coffea",crop-pests-micronesia,,
+6MXS4,Jasminum sambac,bishop-bulletin-189-coccidae-of-guam-p157-162,4,machine
+6MXS4,mango,bishop-bulletin-189-coccidae-of-guam-p157-162,4,machine
 6MXS4,"Mango, Mangifera indica",crop-pests-micronesia,,
+6MXS4,Pandanus,bishop-bulletin-189-coccidae-of-guam-p157-162,4,machine
 6MXS4,"Screw pine, Pandanus",crop-pests-micronesia,,
 6NHNY,"Sweet potato, Ipomoea batatas",crop-pests-micronesia,,
 6NVS5,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
+6NVSB,banana,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,7,machine
 6NVSB,Banana (Musa),crop-pests-micronesia,,
+6NVSB,Barringtonia racemosa,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,7,machine
+6NVSB,Calophyllum,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,7,machine
+6NVSB,Hernandia,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,7,machine
 6NVSB,"Kamani, Calophyllum inophyllum",crop-pests-micronesia,,
+6NVSB,mango,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,7,machine
 6NVSB,"Mango, Mangifera indica",crop-pests-micronesia,,
+6NVSB,taro,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,7,machine
 6NVSB,"Taro (Colocasia), Colocasia esculenta",crop-pests-micronesia,,
 6NW2R,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 6NW2R,"Cycads, Cycas",crop-pests-micronesia,,
 6PPXM,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 6PPXM,"Kamani, Calophyllum inophyllum",crop-pests-micronesia,,
+6Q733,Ipomoea,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,12,machine
+6QY4S,Crotalaria quinquefolia,bishop-bulletin-189-heteroptera-of-guam-p11-103,15,machine
+6QY4S,pigeon pea,bishop-bulletin-189-heteroptera-of-guam-p11-103,15,machine
 6R89D,"Screw pine, Pandanus",crop-pests-micronesia,,
+6S3QV,Macaranga,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,1 | 2,machine
+6S3QV,Pandanus,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,1 | 2,machine
 6S95G,"Tomato, Lycopersicon esculentum",crop-pests-micronesia,,
+6SCMY,Paspalum orbiculare,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,6,machine
 6SHM4,"Sugar cane, Saccharum officinarum",crop-pests-micronesia,,
+6SLNK,Flemingia strobilifera,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,18 | 19,machine
+6SLNK,pigeon pea,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,18 | 19,machine
+6SLNK,pole bean,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,18 | 19,machine
 6SZQ6,"Betel nut, Areca",crop-pests-micronesia,,
 6SZQ6,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 6TRNR,"Guava, Psidium guajava",crop-pests-micronesia,,
 6TRNR,"Lemon, etc., Citrus",crop-pests-micronesia,,
 6TRNR,"Screw pine, Pandanus",crop-pests-micronesia,,
 6TXS6,"Cocoa, Theobroma cacao",crop-pests-micronesia,,
+6V597,corn,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,2,machine
 6V597,"Maize or corn, Zea mays",crop-pests-micronesia,,
 6V597,"Sorghum, Sorghum bicolor",crop-pests-micronesia,,
 6WCYY,Banana (Musa),crop-pests-micronesia,,
 6WCYY,"Screw pine, Pandanus",crop-pests-micronesia,,
 6WCYY,"Taro (Cyrtosperma), Cyrtosperma",crop-pests-micronesia,,
+6WDBS,cotton,bishop-bulletin-189-coccidae-of-guam-p157-162,1,machine
 6WF75,"Breadfruit, Artocarpus altitis",crop-pests-micronesia,,
 6WF75,"Lemon, etc., Citrus",crop-pests-micronesia,,
 6WRMB,"Sugar cane, Saccharum officinarum",crop-pests-micronesia,,
+6X3MG,Emilia,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,1,machine
+6X3MG,Glochidion,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,1,machine
+6X3MG,Physalis,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,1,machine
+6X3MG,Pipturus,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,1,machine
+6X3MG,Sida,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,1,machine
+6X3MG,sugar cane,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,1,machine
+6XSKQ,Cycas,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,8,machine
+6XSKQ,Pandanus,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,8,machine
+6XSKQ,Piper,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,8,machine
+6XSKQ,Premna,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,8,machine
+6XSKQ,Psychotria,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,8,machine
 6XSKQ,"Screw pine, Pandanus",crop-pests-micronesia,,
 6YBBW,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 6YDRQ,Avocado (Persea americana),crop-pests-micronesia,,
@@ -586,15 +820,24 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 6YDRQ,"Tropical almond, Terminalia",crop-pests-micronesia,,
 6YG2Y,"Mango, Mangifera indica",crop-pests-micronesia,,
 6YG2Y,"Soursop, sweetsop, Annona",crop-pests-micronesia,,
+6Z5SH,grasses,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,7,machine
 6Z5SH,"Rice, Oryza sativa",crop-pests-micronesia,,
+6Z5SH,sedges,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,7,machine
 6ZMBH,"Cucumber, squash, melons, etc., Cucurbitaceae",crop-pests-micronesia,,
 6ZMBH,"Okra, Abelmoschus esculentus",crop-pests-micronesia,,
 6ZMBH,"Pineapple, Ananas comosus",crop-pests-micronesia,,
+6ZRRL,rice,bishop-bulletin-189-heteroptera-of-guam-p11-103,71,machine
+6ZRRL,Scleria margaritifera,bishop-bulletin-189-heteroptera-of-guam-p11-103,71,machine
+6ZRS3,Rhynchospora corymbosa,bishop-bulletin-189-heteroptera-of-guam-p11-103,69 | 70,machine
 6ZRS3,"Rice, Oryza sativa",crop-pests-micronesia,,
+6ZRS3,sedges,bishop-bulletin-189-heteroptera-of-guam-p11-103,69 | 70,machine
 72R8V,"Eggplant, Solanum melongena",crop-pests-micronesia,,
+72VH3,bean,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,21,machine
 72VH3,Beans (Phaseolus),crop-pests-micronesia,,
 732WS,Beans (Phaseolus),crop-pests-micronesia,,
+73ZPN,rice,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,3,machine
 73ZPN,"Rice, Oryza sativa",crop-pests-micronesia,,
+73ZRZ,sedges,bishop-bulletin-189-heteroptera-of-guam-p11-103,18,machine
 747Q4,"Sorghum, Sorghum bicolor",crop-pests-micronesia,,
 747Q4,"Sugar cane, Saccharum officinarum",crop-pests-micronesia,,
 749D2,"Guava, Psidium guajava",crop-pests-micronesia,,
@@ -605,12 +848,16 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 75CX5,"Red and Bell pepper, etc., Capsicum",crop-pests-micronesia,,
 75CX5,"Sorghum, Sorghum bicolor",crop-pests-micronesia,,
 75CX5,"Sugar cane, Saccharum officinarum",crop-pests-micronesia,,
+75D96,corn,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,23,machine
 75LRM,"Screw pine, Pandanus",crop-pests-micronesia,,
 75LRN,"Screw pine, Pandanus",crop-pests-micronesia,,
+75RNC,grapefruit,bishop-bulletin-189-coccidae-of-guam-p157-162,4,machine
 75RNC,"Lemon, etc., Citrus",crop-pests-micronesia,,
 75RNC,"Mango, Mangifera indica",crop-pests-micronesia,,
 75RNX,"Lemon, etc., Citrus",crop-pests-micronesia,,
+76GN6,mango,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,7,machine
 76GN6,"Mango, Mangifera indica",crop-pests-micronesia,,
+77P45,breadfruit (Artocarpus communis),bishop-bulletin-189-coccidae-of-guam-p157-162,1,machine
 77P45,"Breadfruit, Artocarpus altitis",crop-pests-micronesia,,
 77P45,"Guava, Psidium guajava",crop-pests-micronesia,,
 77P45,"Lemon, etc., Citrus",crop-pests-micronesia,,
@@ -618,8 +865,11 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 77P45,"Screw pine, Pandanus",crop-pests-micronesia,,
 77P45,"Soursop, sweetsop, Annona",crop-pests-micronesia,,
 77P45,"Taro (Cyrtosperma), Cyrtosperma",crop-pests-micronesia,,
+77P45,Terminalia catappa,bishop-bulletin-189-coccidae-of-guam-p157-162,1,machine
 77P45,"Tropical almond, Terminalia",crop-pests-micronesia,,
+77YNL,banana,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,7,machine
 77YNL,Banana (Musa),crop-pests-micronesia,,
+77YNL,sugar cane,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,7,machine
 77YNL,"Sugar cane, Saccharum officinarum",crop-pests-micronesia,,
 78CZG,"Screw pine, Pandanus",crop-pests-micronesia,,
 78DC9,"Lemon, etc., Citrus",crop-pests-micronesia,,
@@ -634,14 +884,30 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 78DJF,Banana (Musa),crop-pests-micronesia,,
 78DJF,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 78DJF,"Screw pine, Pandanus",crop-pests-micronesia,,
+78PD6,coffee,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
 78PD6,"Coffee, Coffea",crop-pests-micronesia,,
+78PD6,corn,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
+78PD6,Gardenia,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
 78PD6,"Guava, Psidium guajava",crop-pests-micronesia,,
 78PD6,"Jackfruit, Artocarpus heterophyllus",crop-pests-micronesia,,
 78PD6,"Mango, Mangifera indica",crop-pests-micronesia,,
 78PD6,"Soursop, sweetsop, Annona",crop-pests-micronesia,,
+7BLRV,Glochidion,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,23,machine
 7CXF4,"Screw pine, Pandanus",crop-pests-micronesia,,
+7DDXD,Calophyllum inophyllum,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,6,machine
+7DDXD,Cycas circinalis,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,6,machine
+7DDXD,Discocalyx megacarpa,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,6,machine
+7DDXD,Hibiscus tiliaceus,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,6,machine
+7DDXD,Pemphis acidula,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,5,machine
+7DDXD,Pemphis acidula,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,6,machine
+7DDXD,Piper guahamense,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,6,machine
+7DDXD,Thespesia populnea,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,6,machine
+7DDXD,Thespesia populnea (milo),bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,5,machine
 7DF73,"Sugar cane, Saccharum officinarum",crop-pests-micronesia,,
+7DF8D,Intsia bijuga,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,3 | 4,machine
+7DF8D,Intsia bijuga,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,7,machine
 7DHRJ,"Lemon, etc., Citrus",crop-pests-micronesia,,
+7F5P4,Messerschmidia argentea,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,2 | 3,machine
 7F9KD,Banana (Musa),crop-pests-micronesia,,
 7F9KD,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 7F9KD,"Maize or corn, Zea mays",crop-pests-micronesia,,
@@ -661,6 +927,7 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 8J8WK,"Cocoa, Theobroma cacao",crop-pests-micronesia,,
 8J8WK,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 8JR6M,"Maize or corn, Zea mays",crop-pests-micronesia,,
+8JWWK,rice,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,20 | 21 | 22,machine
 8P7MS,"Betel nut, Areca",crop-pests-micronesia,,
 8P7MS,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 8PBCN,Banana (Musa),crop-pests-micronesia,,
@@ -678,9 +945,12 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 8VQWS,"Sugar cane, Saccharum officinarum",crop-pests-micronesia,,
 8VQWS,"Taro (Colocasia), Colocasia esculenta",crop-pests-micronesia,,
 8VQWS,"Tropical almond, Terminalia",crop-pests-micronesia,,
+9296K,Guettarda speciosa,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,14,machine
+9296K,Ochrocarpus obovalis,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,14,machine
 92ZHH,Beans (Phaseolus),crop-pests-micronesia,,
 92ZHH,"Cabbages and related crops, Brassica",crop-pests-micronesia,,
 92ZHH,"Cocoa, Theobroma cacao",crop-pests-micronesia,,
+92ZHH,corn,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,3,machine
 92ZHH,"Cotton, Gossypium",crop-pests-micronesia,,
 92ZHH,"Eggplant, Solanum melongena",crop-pests-micronesia,,
 92ZHH,"Maize or corn, Zea mays",crop-pests-micronesia,,
@@ -688,17 +958,36 @@ ZYPN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 92ZHH,"Potato, Solanum tuberosum",crop-pests-micronesia,,
 92ZHH,"Red and Bell pepper, etc., Capsicum",crop-pests-micronesia,,
 92ZHH,"Sorghum, Sorghum bicolor",crop-pests-micronesia,,
+92ZHH,taro,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,3,machine
+92ZHH,tobacco,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,3,machine
 92ZHH,"Tomato, Lycopersicon esculentum",crop-pests-micronesia,,
 933HW,"Figs, Ficus",crop-pests-micronesia,,
 93PNW,"Crotons, Codiaeum variegatum",crop-pests-micronesia,,
 93PNW,"Pomegranate, Punica granatum",crop-pests-micronesia,,
+93QCZ,Sida acuta,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,6 | 7,machine
 93YLZ,"Cotton, Gossypium",crop-pests-micronesia,,
+93YLZ,cucumber,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,19 | 20,machine
 93YLZ,"Cucumber, squash, melons, etc., Cucurbitaceae",crop-pests-micronesia,,
+93YLZ,melon,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,19 | 20,machine
+93YLZ,pumpkin,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,19 | 20,machine
 93YLZ,"Yams, Dioscorea",crop-pests-micronesia,,
+93ZPG,Erythrina indica,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,12,machine
+9429Z,Hibiscus tiliaceus,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,7 | 8,machine
+942SZ,Hibiscus tiliaceus (pago),bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,19,machine
+9434B,agalunde (shrub; Chamorro name),bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,22,machine
 94472,"Rice, Oryza sativa",crop-pests-micronesia,,
+94472,sword grass (Xiphagrostis floridula),bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,3,machine
 94643,"Guava, Psidium guajava",crop-pests-micronesia,,
+94643,Styphelia,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,9,machine
 94BFP,"Tropical almond, Terminalia",crop-pests-micronesia,,
+94BM8,Pithecolobium dulce,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,2,machine
+94BM8,rose,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,2,machine
+9B6WK,yerbas babue (a weed),bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,13,machine
 9HL8W,"Cotton, Gossypium",crop-pests-micronesia,,
+9HL8W,Sida,bishop-bulletin-189-heteroptera-of-guam-p11-103,19,machine
+9YGRJ,cacao,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,9 | 10,machine
+9YGRJ,Ficus tinctoria,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,9 | 10,machine
+9YGRJ,Guettarda,bishop-bulletin-189-fulgoroidea-and-jassoidea-of-guam-p1,9 | 10,machine
 BJ9KM,"Crotons, Codiaeum variegatum",crop-pests-micronesia,,
 BJ9KQ,"Crotons, Codiaeum variegatum",crop-pests-micronesia,,
 BJ9KQ,"Kamani, Calophyllum inophyllum",crop-pests-micronesia,,
@@ -707,10 +996,17 @@ L2G7D,"Maize or corn, Zea mays",crop-pests-micronesia,,
 L2G7D,"Rice, Oryza sativa",crop-pests-micronesia,,
 L2G7D,"Sugar cane, Saccharum officinarum",crop-pests-micronesia,,
 L8G3B,"Cycads, Cycas",crop-pests-micronesia,,
+L8G3B,Cycas,bishop-bulletin-189-heteroptera-of-guam-p11-103,12,machine
+LHFZW,Hibiscus tiliaceus,bishop-bulletin-189-heteroptera-of-guam-p11-103,45,machine
 LPXHN,"Cucumber, squash, melons, etc., Cucurbitaceae",crop-pests-micronesia,,
 LPXKZ,"Cucumber, squash, melons, etc., Cucurbitaceae",crop-pests-micronesia,,
+LZQCW,Pipturus,bishop-bulletin-189-heteroptera-of-guam-p11-103,9,machine
+MBVF3,Glochidion,bishop-bulletin-189-heteroptera-of-guam-p11-103,11,machine
 MK5CJ,"Sweet potato, Ipomoea batatas",crop-pests-micronesia,,
+MM7GF,Premna gaudichaudii,bishop-bulletin-189-heteroptera-of-guam-p11-103,10,machine
+MNZ5J,bamboo,bishop-bulletin-189-coccidae-of-guam-p157-162,2,machine
 MNZ5J,Bamboo (Bambusa),crop-pests-micronesia,,
+MNZ6L,bamboo,bishop-bulletin-189-coccidae-of-guam-p157-162,2,machine
 MNZ6L,Bamboo (Bambusa),crop-pests-micronesia,,
 MZB2N,"Sweet potato, Ipomoea batatas",crop-pests-micronesia,,
 N3S2S,Banana (Musa),crop-pests-micronesia,,
@@ -720,15 +1016,24 @@ N3S2S,"Guava, Psidium guajava",crop-pests-micronesia,,
 N3S2S,"Lemon, etc., Citrus",crop-pests-micronesia,,
 N3S2S,"Mango, Mangifera indica",crop-pests-micronesia,,
 N3S2S,"Taro (Colocasia), Colocasia esculenta",crop-pests-micronesia,,
+NFFSC,agalunde (shrub; Chamorro name),bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,16,machine
 NX6XS,"Eggplant, Solanum melongena",crop-pests-micronesia,,
 NX6XS,"Potato, Solanum tuberosum",crop-pests-micronesia,,
 NX6XS,"Tomato, Lycopersicon esculentum",crop-pests-micronesia,,
+NX7WB,tobacco (Nicotiana),bishop-bulletin-189-heteroptera-of-guam-p11-103,63,machine
+NX7WB,tomato,bishop-bulletin-189-heteroptera-of-guam-p11-103,63,machine
+NXP37,Waltheria americana,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,6,machine
 PBC7G,"Cocoa, Theobroma cacao",crop-pests-micronesia,,
 PBC7G,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 PSP4Q,"Breadfruit, Artocarpus altitis",crop-pests-micronesia,,
+PSP4Q,Citrus,bishop-bulletin-189-coccidae-of-guam-p157-162,1,machine
+PSP4Q,ironwood (Casuarina),bishop-bulletin-189-coccidae-of-guam-p157-162,1,machine
 PSP4Q,"Ironwood, Casuarina equisetifolia",crop-pests-micronesia,,
+PSP4Q,lemon,bishop-bulletin-189-coccidae-of-guam-p157-162,1,machine
 PSP4Q,"Lemon, etc., Citrus",crop-pests-micronesia,,
+PSP4Q,lime,bishop-bulletin-189-coccidae-of-guam-p157-162,1,machine
 PSP4Q,"Mango, Mangifera indica",crop-pests-micronesia,,
+PSP4Q,orange,bishop-bulletin-189-coccidae-of-guam-p157-162,1,machine
 PSP4Q,"Papaya, Carica papaya",crop-pests-micronesia,,
 PSP7V,Avocado (Persea americana),crop-pests-micronesia,,
 PSP7V,"Breadfruit, Artocarpus altitis",crop-pests-micronesia,,
@@ -741,6 +1046,7 @@ PSP7V,"Papaya, Carica papaya",crop-pests-micronesia,,
 PSP7V,"Screw pine, Pandanus",crop-pests-micronesia,,
 PSP7V,"Tomato, Lycopersicon esculentum",crop-pests-micronesia,,
 QLZGN,"Rice, Oryza sativa",crop-pests-micronesia,,
+QR4SQ,Emilia,bishop-bulletin-189-heteroptera-of-guam-p11-103,18,machine
 QSBYQ,Beans (Phaseolus),crop-pests-micronesia,,
 QSBYQ,"Cabbages and related crops, Brassica",crop-pests-micronesia,,
 QSBYQ,"Cassava, Manihot esculenta",crop-pests-micronesia,,
@@ -754,18 +1060,35 @@ QSBYQ,"Potato, Solanum tuberosum",crop-pests-micronesia,,
 QSBYQ,"Red and Bell pepper, etc., Capsicum",crop-pests-micronesia,,
 QSBYQ,"Rice, Oryza sativa",crop-pests-micronesia,,
 QSBYQ,"Tomato, Lycopersicon esculentum",crop-pests-micronesia,,
+RFN8H,croton,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
+RFN8H,Hibiscus,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
+RFN8H,Pithecolobium dulce,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
+RFN8H,Psophocarpus tetragonolobus,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
 RGXZQ,Beans (Phaseolus),crop-pests-micronesia,,
+RLD7Q,Hibiscus,bishop-bulletin-189-coccidae-of-guam-p157-162,4,machine
 RLD8Z,"Betel nut, Areca",crop-pests-micronesia,,
 RLD8Z,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
+RQQNR,Panama cherry,bishop-bulletin-189-heteroptera-of-guam-p11-103,20,machine
+RQQNR,Pemphis,bishop-bulletin-189-heteroptera-of-guam-p11-103,20,machine
+S6BFB,Euphorbia hirta,bishop-bulletin-189-heteroptera-of-guam-p11-103,20,machine
+S6BFB,heliotrope,bishop-bulletin-189-heteroptera-of-guam-p11-103,20,machine
+S6BFB,Messerschmidia,bishop-bulletin-189-heteroptera-of-guam-p11-103,20,machine
+S6BFB,Styphelia,bishop-bulletin-189-heteroptera-of-guam-p11-103,20,machine
+S6QP7,grasses,bishop-bulletin-189-heteroptera-of-guam-p11-103,19,machine
+S6QP7,milkweed,bishop-bulletin-189-heteroptera-of-guam-p11-103,19,machine
 S9CXJ,"Betel nut, Areca",crop-pests-micronesia,,
 S9CXJ,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 S9CXJ,"Sugar cane, Saccharum officinarum",crop-pests-micronesia,,
 SLKVQ,"Breadfruit, Artocarpus altitis",crop-pests-micronesia,,
+SLKVQ,cotton,bishop-bulletin-189-coccidae-of-guam-p157-162,3,machine
 SLKVQ,"Mango, Mangifera indica",crop-pests-micronesia,,
+TDFLQ,rice,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,18,machine
 TDFLQ,"Rice, Oryza sativa",crop-pests-micronesia,,
 TWF2J,Avocado (Persea americana),crop-pests-micronesia,,
 TWF2J,Beans (Phaseolus),crop-pests-micronesia,,
+TWF2J,cucumber,bishop-bulletin-189-some-miscellaneous-diptera-of-guam-p,5,machine
 TWF2J,"Cucumber, squash, melons, etc., Cucurbitaceae",crop-pests-micronesia,,
+TWF2J,pumpkin,bishop-bulletin-189-some-miscellaneous-diptera-of-guam-p,5,machine
 TWF2J,"Tomato, Lycopersicon esculentum",crop-pests-micronesia,,
 V56DK,Avocado (Persea americana),crop-pests-micronesia,,
 V56DK,"Breadfruit, Artocarpus altitis",crop-pests-micronesia,,
@@ -775,6 +1098,7 @@ V56DK,"Lemon, etc., Citrus",crop-pests-micronesia,,
 V56DK,"Mango, Mangifera indica",crop-pests-micronesia,,
 V56DK,"Red and Bell pepper, etc., Capsicum",crop-pests-micronesia,,
 V56DK,"Tropical almond, Terminalia",crop-pests-micronesia,,
+V7F6R,Trichoon roxburgii,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,4,machine
 VG4DN,Beans (Phaseolus),crop-pests-micronesia,,
 VG4DN,"Breadfruit, Artocarpus altitis",crop-pests-micronesia,,
 VG4DN,"Cucumber, squash, melons, etc., Cucurbitaceae",crop-pests-micronesia,,
@@ -782,8 +1106,15 @@ VG4DN,"Lemon, etc., Citrus",crop-pests-micronesia,,
 VG4DN,"Mango, Mangifera indica",crop-pests-micronesia,,
 VG4DN,"Potato, Solanum tuberosum",crop-pests-micronesia,,
 VG4DN,"Wing bean, Psophocarpus tetragonalubus",crop-pests-micronesia,,
+VGJNH,amaranth,bishop-bulletin-189-heteroptera-of-guam-p11-103,17,machine
 VGJNH,Beans (Phaseolus),crop-pests-micronesia,,
+VGJNH,Euphorbia hirta,bishop-bulletin-189-heteroptera-of-guam-p11-103,17,machine
+VGJNH,Nicotiana,bishop-bulletin-189-heteroptera-of-guam-p11-103,17,machine
+VGJNH,Pemphis,bishop-bulletin-189-heteroptera-of-guam-p11-103,17,machine
+VGJNH,Portulaca,bishop-bulletin-189-heteroptera-of-guam-p11-103,17,machine
+VGJNH,Styphelia,bishop-bulletin-189-heteroptera-of-guam-p11-103,17,machine
 VGJNH,"Sweet potato, Ipomoea batatas",crop-pests-micronesia,,
+VGJNH,Vernonia,bishop-bulletin-189-heteroptera-of-guam-p11-103,17,machine
 VHNYB,Banana (Musa),crop-pests-micronesia,,
 VHNYB,"Coconut palm, Cocos nucifera",crop-pests-micronesia,,
 VHNYB,"Guava, Psidium guajava",crop-pests-micronesia,,
@@ -798,3 +1129,5 @@ VQWYB,"Guava, Psidium guajava",crop-pests-micronesia,,
 VQWYB,"Lemon, etc., Citrus",crop-pests-micronesia,,
 VQWYB,"Mango, Mangifera indica",crop-pests-micronesia,,
 VQY59,"Screw pine, Pandanus",crop-pests-micronesia,,
+VR9M3,Triphasia,bishop-bulletin-189-heteroptera-of-guam-p11-103,13,machine
+name-4972,Elephantopus,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,18,machine

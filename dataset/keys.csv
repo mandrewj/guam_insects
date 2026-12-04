@@ -354,7 +354,6 @@ gbif,4772227,Berotingis,39S4,same
 col,3B5B,Bolacothrips,3B5B,
 gbif,1420780,Bolacothrips,3B5B,same
 gbif,4799778,Bolacidothrips,3B5B,COL synonym
-col,3BSD,Bostrichus,3BSD,
 col,3CBR,Brachycyttarus,3CBR,
 gbif,1853300,Brachycyttarus,3CBR,same
 col,3CFF,Brachymyrmex,3CFF,
@@ -491,7 +490,6 @@ col,4BV9,Enicospilus,4BV9,
 gbif,1296891,Enicospilus,4BV9,same
 gbif,4674642,Allocamptus,4BV9,COL synonym
 gbif,4680229,Henicospilus,4BV9,COL synonym
-col,4BX5,Enneadesmus,4BX5,
 col,4DFJ,Episyron,4DFJ,
 gbif,1311933,Episyron,4DFJ,same
 col,4DPM,Erechthias,4DPM,
@@ -947,6 +945,7 @@ gbif,1423162,Agriocnemis pygmaea,B7LD,same
 col,B7PV,Agrioglypta excelsalis,B7PV,
 gbif,1881320,Agrioglypta excelsalis,B7PV,same
 inat,Agrioglypta excelsalis,Agrioglypta excelsalis,B7PV,same
+literature,Margaronia samoana,Margaronia samoana,B7Q4,COL synonym
 col,B7RY,Agrionoptera insignis,B7RY,
 gbif,1429291,Agrionoptera insignis,B7RY,same
 inat,Agrionoptera insignis,Agrionoptera insignis,B7RY,same
@@ -1015,9 +1014,6 @@ gbif,1606464,Amblypsilopus sabroskyi,CNB7,same
 gbif,1606445,Amblypsilopus trukensis,CNBW,same
 col,CYXV,Amphiacusta ruizi,CYXV,
 gbif,1718890,Amphiacusta ruizi,CYXV,same
-gbif,1095712,Amphicerus cornutus,CZMM,same
-literature,Bastrichus bicarnutus,Bastrichus bicarnutus,CZMM,GBIF synonym
-literature,Ligniperda cornuta,Ligniperda cornuta,CZMM,GBIF synonym
 col,D6C9,Amphitrichia bipunctata,D6C9,
 gbif,7779308,Amphitrichia bipunctata,D6C9,same
 inat,Holotrichia bipunctata,Holotrichia bipunctata,D6C9,COL synonym
@@ -1782,6 +1778,8 @@ gbif,1639294,Cyclopodia ponapensis,32VXF,same
 col,32Z4P,Cydalima laticostalis,32Z4P,
 gbif,1884890,Cydalima laticostalis,32Z4P,same
 inat,Cydalima laticostalis,Cydalima laticostalis,32Z4P,same
+literature,Cydalima mysteris,Cydalima mysteris,32Z4Q,same
+literature,Margaronia mysteris,Margaronia mysteris,32Z4Q,COL synonym
 col,32Z66,Cydia celiae,32Z66,
 gbif,1737876,Cydia celiae,32Z66,same
 col,32Z73,Cydia doria,32Z73,
@@ -2473,6 +2471,7 @@ col,3H763,Grammodes geometrica,3H763,
 gbif,1787009,Grammodes geometrica,3H763,same
 gbif,9655261,Noctua geometrica,3H763,COL synonym
 inat,Grammodes geometrica,Grammodes geometrica,3H763,same
+literature,Grammarodes geometrica,Grammarodes geometrica,3H763,spelling variant
 gbif,1535107,Graptomyza minor,3HB5W,same
 col,3HB66,Graptomyza oceanica,3HB66,
 gbif,1535105,Graptomyza oceanica,3HB66,same
@@ -2563,6 +2562,7 @@ literature,Psocus roseus,Psocus roseus,3KS28,COL synonym
 col,3KS2T,Hemiptarsenus carolinensis,3KS2T,
 gbif,1383838,Hemiptarsenus carolinensis,3KS2T,same
 gbif,1383826,Hemiptarsenus varicornis,3KS3G,same
+literature,Hemiptarsenus semialbiclavus,Hemiptarsenus semialbiclavus,3KS3G,COL synonym
 gbif,1502774,Hemipyrellia ligurriens,3KS6G,same
 literature,Lucilia albopilosa,Lucilia albopilosa,3KS6G,GBIF synonym
 literature,Musca fortunata,Musca fortunata,3KS6G,GBIF synonym
@@ -4077,6 +4077,7 @@ literature,Pseudoformicaleo jacobsoni,Pseudoformicaleo jacobsoni,4NWXB,GBIF syno
 col,4NZHT,Pseudoligosita kusaiensis,4NZHT,
 gbif,1399485,Pseudoligosita kusaiensis,4NZHT,same
 col,4NZJH,Pseudoligosita utilis,4NZJH,
+literature,Chaetosticha cratitia,Chaetosticha cratitia,4NZJH,COL synonym
 literature,Oligosita utills,Oligosita utills,4NZJH,COL synonym
 col,4NZXH,Pseudoloxops bifasciatus,4NZXH,
 gbif,7845604,Pseudoloxops bifasciatus,4NZXH,same
@@ -4495,8 +4496,6 @@ gbif,1228606,Stephanoderes hispidus,52C79,same
 col,52C7N,Stephanoderes lebronneci,52C7N,
 gbif,1228508,Stephanoderes lebronneci,52C7N,same
 gbif,1228607,Stephanoderes pacificus,52C8Z,same
-gbif,4427602,Stephanopachys substriatus,52CG7,same
-literature,Dinoderus substriatus,Dinoderus substriatus,52CG7,GBIF synonym
 col,52FKK,Sternochetus mangiferae,52FKK,
 gbif,4292415,Sternochetus mangiferae,52FKK,same
 inat,Sternochetus mangiferae,Sternochetus mangiferae,52FKK,same
@@ -5012,8 +5011,6 @@ col,5CL2P,Xylocopa tranquebarorum,5CL2P,
 gbif,1342349,Xylocopa tranquebarorum,5CL2P,same
 col,5CL39,Xylocopa varipuncta,5CL39,
 gbif,1342284,Xylocopa varipuncta,5CL39,same
-gbif,5743454,Xylopertha retusa,5CLMZ,same
-literature,Apate sinuata,Apate sinuata,5CLMZ,GBIF synonym
 col,5CMB4,Xylopsocus capucinus,5CMB4,
 gbif,1095705,Xylopsocus capucinus,5CMB4,same
 literature,Apate capucina,Apate capucina,5CMB4,COL synonym
@@ -5146,6 +5143,7 @@ gbif,1530820,Atherigona trukensis,5W8WD,same
 col,5W98Q,Atherigona orientalis,5W98Q,
 gbif,1530777,Atherigona orientalis,5W98Q,same
 literature,Acritochaeta pulviniata,Acritochaeta pulviniata,5W98Q,COL synonym
+literature,Atherigona ezcisa,Atherigona ezcisa,5W98Q,COL synonym
 literature,Athiwigona orientalis,Athiwigona orientalis,5W98Q,spelling variant
 gbif,1530813,Atherigona oryzae,5W992,same
 col,5W9KJ,Austalis calliphoroides,5W9KJ,
@@ -5206,6 +5204,7 @@ col,5XX8L,Chlorichaeta albipennis,5XX8L,
 gbif,1619566,Chlorichaeta albipennis,5XX8L,same
 col,5XZ52,Choerorrhinodes constricticeps,5XZ52,
 gbif,9515455,Choerorrhinodes constricticeps,5XZ52,same
+literature,Echthrogonatopus exitiosus,Echthrogonatopus exitiosus,5Y3HD,COL synonym
 gbif,1448125,Chironomus calipterus,5Y4WP,same
 literature,Chironomus pallidinubeculosus,Chironomus pallidinubeculosus,5Y4WP,GBIF synonym
 gbif,1448402,Chironomus claggi,5Y4Y9,same
@@ -5248,6 +5247,7 @@ literature,Chrysomyia putoria,Chrysomyia putoria,5YPS4,spelling variant
 col,5YQ36,Chrysomphalus dictyospermi,5YQ36,
 gbif,2083463,Chrysomphalus dictyospermi,5YQ36,same
 literature,Aspidiotus dictyospermt,Aspidiotus dictyospermt,5YQ36,COL synonym
+literature,Aspidiotus dictyospernii,Aspidiotus dictyospernii,5YQ36,COL synonym
 gbif,5064140,Chrysomya albiceps,5YQ3X,same
 literature,Chrysomyia albiceps,Chrysomyia albiceps,5YQ3X,spelling variant
 col,5YR8X,Chrysopera combinans,5YR8X,
@@ -6027,6 +6027,7 @@ col,6H79S,Eucosma coniogramma,6H79S,
 gbif,5103273,Eucosma coniogramma,6H79S,same
 col,6H92J,Eumelea rosalia,6H92J,
 gbif,1957413,Eumelea rosalia,6H92J,same
+literature,Phalena rosalia,Phalena rosalia,6H92J,COL synonym
 col,6H9DG,Eulibia swezeyi,6H9DG,
 gbif,10017201,Holotrochus swezeyi,6H9DG,COL synonym
 gbif,10657640,Eulibia swezeyi,6H9DG,same
@@ -6275,6 +6276,7 @@ inat,Ischiodon scutellaris,Ischiodon scutellaris,6MY4D,same
 gbif,1226373,Hypothenemus areccae,6N38P,same
 gbif,5030056,Ichneumon pupparum,6N3V9,same
 literature,Ichneumon puparum,Ichneumon puparum,6N3V9,spelling variant
+literature,Calotermes marianus,Calotermes marianus,6N872,COL synonym
 col,6NBJB,Issarius surenas,6NBJB,
 gbif,8185940,Issarius surenas,6NBJB,same
 col,6NHN8,Junonia hedonia,6NHN8,
@@ -6443,6 +6445,7 @@ col,6RKBG,Mimegralla spinosa,6RKBG,
 gbif,1676700,Mimegralla spinosa,6RKBG,same
 col,6RKBJ,Mimegralla sepsoides,6RKBJ,
 gbif,1676740,Mimegralla sepsoides,6RKBJ,same
+literature,Calobata galbula,Calobata galbula,6RKNL,COL synonym
 col,6RL5T,Milichiella lacteipennis,6RL5T,
 gbif,1673539,Milichiella lacteipennis,6RL5T,same
 gbif,1673541,Lobioptera lacteipennis,6RL5T,COL synonym
@@ -6927,6 +6930,7 @@ col,749J2,Neosimmondsia esakii,749J2,
 gbif,2093388,Neosimmondsia esakii,749J2,same
 col,74BL9,Notioxenus nitidus,74BL9,
 gbif,9291755,Notioxenus nitidus,74BL9,same
+literature,Notogramma stigma,Notogramma stigma,74C2L,same
 gbif,8281826,Nysina boninensis,74D5K,same
 literature,Allotraeus boninensis,Allotraeus boninensis,74D5K,GBIF synonym
 literature,Pseudallotraeus boninensis,Pseudallotraeus boninensis,74D5K,GBIF synonym
@@ -7018,6 +7022,7 @@ gbif,1428645,Orthetrum sabina,759BQ,same
 inat,Orthetrum sabina,Orthetrum sabina,759BQ,same
 col,75CX5,Ostrinia furnacalis,75CX5,
 gbif,1886362,Ostrinia furnacalis,75CX5,same
+literature,Pyralis nubilalis,Pyralis nubilalis,75D96,COL synonym
 col,75JX5,Palaucoris unguidentatus,75JX5,
 gbif,7713541,Palaucoris unguidentatus,75JX5,same
 col,75LRM,Pandanicola esakii,75LRM,
@@ -7082,6 +7087,7 @@ gbif,1781531,Pericyma cruegeri,76SBS,same
 inat,Pericyma cruegeri,Pericyma cruegeri,76SBS,same
 col,76T96,Peregrinator biannulipes,76T96,
 gbif,2008824,Peregrinator biannulipes,76T96,same
+literature,Peregrinator biannuiiges,Peregrinator biannuiiges,76T96,spelling variant
 gbif,9716265,Perigona nigriceps,76TPF,same
 col,76VNZ,Phaciocephalus carolinensis,76VNZ,
 gbif,2062176,Phaciocephalus carolinensis,76VNZ,same
@@ -7611,6 +7617,7 @@ col,8BMXN,Culex kusaiensis,8BMXN,
 gbif,1653464,Culex kusaiensis,8BMXN,same
 col,8BN7F,Culex symbletos,8BN7F,
 literature,Culex simplex,Culex simplex,8BN7F,spelling variant
+literature,Culicoides guttifer,Culicoides guttifer,8BP2S,same
 gbif,7727821,Cymatopus femoralis,8BPZS,same
 gbif,7770341,Cymatopus ventralis,8BPZT,same
 col,8BSX5,Diplonevra peregrina,8BSX5,
@@ -8015,6 +8022,7 @@ gbif,9182619,Stirellus grandis,8JZC6,same
 literature,Aconura grandis,Aconura grandis,8JZC6,GBIF synonym
 col,8K2TB,Nephotettix nigropictus nigropictus,8K2TB,
 literature,Pediopsis nigromaculatus,Pediopsis nigromaculatus,8K2TB,COL synonym
+literature,Thamnotettix nigropicta,Thamnotettix nigropicta,8K2TB,COL synonym
 literature,Thamnotettiz nigropicta,Thamnotettiz nigropicta,8K2TB,COL synonym
 col,8KL2Q,Asymmetrasca setsukoae,8KL2Q,
 gbif,11166700,Asymmetrasca setsukoae,8KL2Q,same
@@ -8980,6 +8988,7 @@ gbif,1861448,Psilogramma,92L9W,same
 col,92LK7,Pyrausta,92LK7,
 gbif,12354085,Pyrausta,92LK7,same
 gbif,1890369,Pyrausta,92LK7,same
+literature,Botys,Botys,92LK7,COL synonym
 col,92LMK,Heliothis,92LMK,
 gbif,7742506,Heliothis,92LMK,same
 col,92LTN,Rhesala,92LTN,
@@ -9125,6 +9134,7 @@ col,93ZTM,Euploea lewinii,93ZTM,
 gbif,9251096,Euploea lewinii,93ZTM,same
 col,9429Z,Garella nilotica,9429Z,
 gbif,1801373,Characoma nilotica,9429Z,COL synonym
+literature,Sarrothripa nilotica,Sarrothripa nilotica,9429Z,COL synonym
 col,942B2,Garella ruficirra,942B2,
 gbif,9544823,Garella ruficirra,942B2,same
 col,942HN,Gnathothlibus eras,942HN,
@@ -10328,6 +10338,7 @@ col,CC68M,Sycoscapter,CC68M,
 gbif,5043014,Sycoscapter,CC68M,same
 col,CC68Z,Sycoscapter guamensis,CC68Z,
 gbif,11366470,Sycoryctes guamensis,CC68Z,COL synonym
+literature,Solindenia picticornis,Solindenia picticornis,CC6LC,same
 col,CC6Q4,Sympiesis,CC6Q4,
 gbif,1382998,Asympiesiella,CC6Q4,COL synonym
 gbif,1385700,Sympiesis,CC6Q4,same
@@ -10604,8 +10615,6 @@ col,DDPBN,Callirhipis,DDPBN,
 gbif,3260770,Callirhipis,DDPBN,same
 col,DDPD9,Tetrigus,DDPD9,
 gbif,4404398,Tetrigus,DDPD9,same
-col,DDPFV,Agrypnus,DDPFV,
-gbif,4404338,Agrypnus,DDPFV,same
 col,DDPJH,Megapenthes,DDPJH,
 gbif,4405490,Megapenthes,DDPJH,same
 col,DJ785,Satyridae,DJ785,
@@ -10687,7 +10696,6 @@ col,KV3JN,Callirhipidae,KV3JN,
 col,KVR6P,,KV3JN,curated merge
 gbif,3791,Callirhipidae,KV3JN,same
 gbif,7847,Rhipiceridae,KV3JN,curated merge
-col,KV3NY,Cardiophorus,KV3NY,
 col,KV3Y7,Cerylonidae,KV3Y7,
 gbif,7778,Cerylonidae,KV3Y7,same
 col,KV3ZY,Cis,KV3ZY,
@@ -11012,8 +11020,6 @@ col,LRHHM,Odonaspis,LRHHM,
 gbif,2086528,Odonaspis,LRHHM,same
 col,LV7Z4,Argeleusa,LV7Z4,
 gbif,2064519,Argeleusa,LV7Z4,same
-gbif,6947113,Bostrichus migrator,LVJF8,same
-literature,Bastrichus migrator,Bastrichus migrator,LVJF8,spelling variant
 gbif,9599703,Argopistes coccinea,LVPQ3,same
 literature,Dibolia coccinea,Dibolia coccinea,LVPQ3,GBIF synonym
 gbif,6132000,Argopistes coccinelliformis,LVPQ9,same
@@ -11041,6 +11047,7 @@ col,LZQBT,Brachyplatys,LZQBT,
 gbif,5431403,Brachyplatys,LZQBT,same
 col,LZQCW,Brachyplatys pacificus,LZQCW,
 gbif,9083922,Brachyplatys pacificus,LZQCW,same
+literature,Brachyplatys pacifica,Brachyplatys pacifica,LZQCW,spelling variant
 col,LZQDB,Brachyplatys subaeneus,LZQDB,
 gbif,5866314,Brachyplatys subaeneus,LZQDB,same
 inat,Brachyplatys subaeneus,Brachyplatys subaeneus,LZQDB,same
@@ -11394,8 +11401,6 @@ gbif,1044152,Haptoncus ocularis,NXQW6,COL synonym
 gbif,4452600,Epuraea ocularis,NXQW6,same
 gbif,9630118,Epuraea sobrina,NXQWJ,same
 literature,Haptoncus sobrinus,Haptoncus sobrinus,NXQWJ,GBIF synonym
-col,NXTRJ,Gamepenthes,NXTRJ,
-col,NXTSQ,Gamepenthes similis,NXTSQ,
 col,NY6WR,Eucalymnatus,NY6WR,
 gbif,2091522,Eucalymnatus,NY6WR,same
 col,NYF8M,Ganaspidium,NYF8M,
@@ -11498,7 +11503,6 @@ col,PMC3R,Iscanus,PMC3R,
 gbif,4723752,Iscanus,PMC3R,same
 col,PMH92,Gronotoma,PMH92,
 gbif,4405232,Gronotoma,PMH92,same
-col,PMHRP,Ischiodontus,PMHRP,
 col,PMMQJ,Ischnaspis,PMMQJ,
 gbif,2083123,Ischnaspis,PMMQJ,same
 col,PMPNM,Hypophloeus,PMPNM,
@@ -11621,8 +11625,6 @@ col,QFP5R,Micreriodes guamensis,QFP5R,
 gbif,9137891,Micreriodes guamensis,QFP5R,same
 col,QHX3L,Melormenis,QHX3L,
 gbif,2067814,Melormenis,QHX3L,same
-gbif,7368664,Monocrepidius bifoveatus,QHZH5,same
-literature,Elater bifoveolatus,Elater bifoveolatus,QHZH5,GBIF synonym
 col,QJ224,Monocrepidius pallipes,QJ224,
 gbif,6984448,Monocrepidius pallipes,QJ224,same
 col,QJFQH,Neosimmondsia,QJFQH,
@@ -11664,9 +11666,6 @@ col,QM96Q,Micropedinus,QM96Q,
 gbif,4722243,Micropedinus,QM96Q,same
 col,QM97Q,Micropelecotoides,QM97Q,
 gbif,4763596,Micropelecotoides,QM97Q,same
-gbif,4429279,Megapenthes lugens,QMG65,same
-literature,Elater lugens,Elater lugens,QMG65,GBIF synonym
-col,QMKRP,Meristhus,QMKRP,
 col,QMMX8,Megaprosternum,QMMX8,
 gbif,4670199,Megaprosternum,QMMX8,same
 col,QMMXT,Megaprosternum chamorro,QMMXT,
@@ -12047,6 +12046,7 @@ gbif,9628970,Scolia ruficornis,STHKH,same
 col,STRWD,Scoloposcelis parallela,STRWD,
 gbif,6130233,Scoloposcelis parallela,STRWD,same
 literature,Anthocoris parallelus,Anthocoris parallelus,STRWD,COL synonym
+literature,Scoloposcelis parallelus,Scoloposcelis parallelus,STRWD,spelling variant
 literature,Scoloposcelis picicornis,Scoloposcelis picicornis,STRWD,COL synonym
 literature,Scolopscelis parallelus,Scolopscelis parallelus,STRWD,spelling variant
 literature,Sesellius parallelus,Sesellius parallelus,STRWD,COL synonym
@@ -12470,7 +12470,6 @@ literature,Brontispa namorikia,Brontispa namorikia,name-819,
 literature,Brontispa palauen sis,Brontispa palauen sis,name-820,
 literature,Brontispa yoshinoi,Brontispa yoshinoi,name-821,
 literature,Calisius araklai,Calisius araklai,name-846,
-literature,Cardiophorus adjutor,Cardiophorus adjutor,name-870,
 literature,Carpophilus frivolus,Carpophilus frivolus,name-880,
 literature,Chaetocnema confmis,Chaetocnema confmis,name-917,
 literature,Chiastoplonia ponapensis,Chiastoplonia ponapensis,name-939,
@@ -12483,7 +12482,6 @@ literature,Colasposoma rugiceps,Colasposoma rugiceps,name-1081,
 literature,Compsolacon cognatus,Compsolacon cognatus,name-1085,
 literature,Culex pullus maplei,Culex pullus maplei,name-1166,
 literature,Daulis boulardi,Daulis boulardi,name-1230,
-literature,Diploconus peregrinus,Diploconus peregrinus,name-1313,
 literature,Enneadesmus nicobaricus,Enneadesmus nicobaricus,name-1444,
 literature,Epilachna philippinensis,Epilachna philippinensis,name-1449,
 literature,Eteoneus yapensis,Eteoneus yapensis,name-1473,
@@ -12499,7 +12497,6 @@ literature,Haptoncus opaculus,Haptoncus opaculus,name-1648,
 literature,Haptoncus sordidus,Haptoncus sordidus,name-1651,
 literature,Heterophyllus pacificus,Heterophyllus pacificus,name-1677,
 literature,Hypophloeus dimidiatus,Hypophloeus dimidiatus,name-1711,
-literature,Ischiodontus hawaiiensis,Ischiodontus hawaiiensis,name-1732,
 literature,Laius palauensis,Laius palauensis,name-1749,
 literature,Laius yapensis,Laius yapensis,name-1750,
 literature,Lasiochilus campylus,Lasiochilus campylus,name-1757,
@@ -12522,7 +12519,6 @@ literature,Melanoxanthus varians,Melanoxanthus varians,name-1979,
 literature,Meristhus scobinula,Meristhus scobinula,name-1995,
 literature,Mezira angularis,Mezira angularis,name-2011,
 literature,Micrepitrix carolina,Micrepitrix carolina,name-2014,
-literature,Neodiploconus exis,Neodiploconus exis,name-2102,
 literature,Nephus melinus,Nephus melinus,name-2115,
 literature,Nodostoma consimile,Nodostoma consimile,name-2145,
 literature,Oncylocotis capitonis,Oncylocotis capitonis,name-2194,
@@ -12582,3 +12578,4 @@ literature,Typhaea obscura,Typhaea obscura,name-3233,
 literature,Typhlonesiotes zwaluwenburgi,Typhlonesiotes zwaluwenburgi,name-3237,
 literature,Vitellus mucronatus,Vitellus mucronatus,name-3256,
 literature,Zangis inornata,Zangis inornata,name-3310,
+literature,Syngamia abruptalis,Syngamia abruptalis,name-4972,not in COL

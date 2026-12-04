@@ -398,7 +398,6 @@ Z8L,Trigonia,gbif synonym,gbif
 39F6,Roucasia,gbif synonym,gbif
 3B5B,Bolacidothrips,col synonym,catalogue of life
 3B5B,Bolacidothrips,gbif synonym,gbif
-3BSD,Brostrichus,col synonym,catalogue of life
 3CFF,Brachymyrmex (Bryscha),col synonym,catalogue of life
 3CFF,Bryscha,col synonym,catalogue of life
 3CNT,Amicoplidea,col synonym,catalogue of life
@@ -25163,58 +25162,6 @@ DDPBN,Parennometes,col synonym,catalogue of life
 DDPBN,Parennometes,gbif synonym,gbif
 DDPD9,Elatrigus,gbif synonym,gbif
 DDPD9,Ludioctenus,gbif synonym,gbif
-DDPFV,Agripnus,col synonym,catalogue of life
-DDPFV,Agripnus,gbif synonym,gbif
-DDPFV,Agryphus,col synonym,catalogue of life
-DDPFV,Agryphus,gbif synonym,gbif
-DDPFV,Aprypnus,col synonym,catalogue of life
-DDPFV,Aprypnus,gbif synonym,gbif
-DDPFV,Archontas,col synonym,catalogue of life
-DDPFV,Archontas,gbif synonym,gbif
-DDPFV,Archontoides,col synonym,catalogue of life
-DDPFV,Archontoides,gbif synonym,gbif
-DDPFV,Campsolacon,gbif synonym,gbif
-DDPFV,Centhrostethus,col synonym,catalogue of life
-DDPFV,Centhrostethus,gbif synonym,gbif
-DDPFV,Centrostethus,col synonym,catalogue of life
-DDPFV,Centrostethus,gbif synonym,gbif
-DDPFV,Colaulon,col synonym,catalogue of life
-DDPFV,Colaulon,gbif synonym,gbif
-DDPFV,Compsolacon,gbif synonym,gbif
-DDPFV,Cryptolacon,col synonym,catalogue of life
-DDPFV,Cryptolacon,gbif synonym,gbif
-DDPFV,Enoploderes,col synonym,catalogue of life
-DDPFV,Enoploderes,gbif synonym,gbif
-DDPFV,Homeolacon,col synonym,catalogue of life
-DDPFV,Homeolacon,gbif synonym,gbif
-DDPFV,Homoeolacon,col synonym,catalogue of life
-DDPFV,Homoeolacon,gbif synonym,gbif
-DDPFV,Lobitarsus,gbif synonym,gbif
-DDPFV,Lobotarsus,gbif synonym,gbif
-DDPFV,Mecynocanthus,col synonym,catalogue of life
-DDPFV,Mecynocanthus,gbif synonym,gbif
-DDPFV,Myrmodes,col synonym,catalogue of life
-DDPFV,Myrmodes,gbif synonym,gbif
-DDPFV,Nealacon,gbif synonym,gbif
-DDPFV,Neolacon,gbif synonym,gbif
-DDPFV,Paralacon,col synonym,catalogue of life
-DDPFV,Paralacon,gbif synonym,gbif
-DDPFV,Pseudolacon,col synonym,catalogue of life
-DDPFV,Pseudolacon,gbif synonym,gbif
-DDPFV,Pyrganus,col synonym,catalogue of life
-DDPFV,Pyrganus,gbif synonym,gbif
-DDPFV,Sabikikorius,col synonym,catalogue of life
-DDPFV,Sabikikorius,gbif synonym,gbif
-DDPFV,Sagojo,col synonym,catalogue of life
-DDPFV,Sagojo,gbif synonym,gbif
-DDPFV,Sagojyo,col synonym,catalogue of life
-DDPFV,Sagojyo,gbif synonym,gbif
-DDPFV,Tilotarsus,col synonym,catalogue of life
-DDPFV,Tilotarsus,gbif synonym,gbif
-DDPFV,Tyloarsus,col synonym,catalogue of life
-DDPFV,Tyloarsus,gbif synonym,gbif
-DDPFV,Tylotarsus,col synonym,catalogue of life
-DDPFV,Tylotarsus,gbif synonym,gbif
 DDPJH,Dalopiosomus,col synonym,catalogue of life
 DDPJH,Dalopiosomus,gbif synonym,gbif
 DDPJH,Dolopiosomus,col synonym,catalogue of life
@@ -25467,18 +25414,6 @@ KV2ZJ,Cantheridae,col synonym,catalogue of life
 KV2ZJ,Telephoridae,col synonym,catalogue of life
 KV3JN,Callirrhipidae,col synonym,catalogue of life
 KV3JN,Zenoidae,col synonym,catalogue of life
-KV3NY,Calliderus,col synonym,catalogue of life
-KV3NY,Caloderus,col synonym,catalogue of life
-KV3NY,Cardiaphorus,col synonym,catalogue of life
-KV3NY,Cardiosphorus,col synonym,catalogue of life
-KV3NY,Cardophorus,col synonym,catalogue of life
-KV3NY,Coptosthetus,col synonym,catalogue of life
-KV3NY,Lasiocerus,col synonym,catalogue of life
-KV3NY,Metacardiophorus,col synonym,catalogue of life
-KV3NY,Perinellus,col synonym,catalogue of life
-KV3NY,Perrinellus,col synonym,catalogue of life
-KV3NY,Zigocardiophorus,col synonym,catalogue of life
-KV3NY,Zygocardiophorus,col synonym,catalogue of life
 KV3Y7,Aculagnathidae,col synonym,catalogue of life
 KV3Y7,Cerylidae,col synonym,catalogue of life
 KV3Y7,Dolosidae,col synonym,catalogue of life
@@ -26610,8 +26545,6 @@ NXQW6,Haptoncus ocularis,col synonym,catalogue of life
 NXQW6,Haptoncus ocularis,gbif synonym,gbif
 NXQW6,Haptoncus tetragonus,col synonym,catalogue of life
 NXQW6,Haptoncus tetragonus,gbif synonym,gbif
-NXTRJ,Nipponodrasterius,col synonym,catalogue of life
-NXTSQ,Melanoxanthus similis,col synonym,catalogue of life
 NY6WR,Eucalymmatus,col synonym,catalogue of life
 NZPS6,Aganaidae,col synonym,catalogue of life
 NZPS6,Ctenuchidae,col synonym,catalogue of life
@@ -26989,10 +26922,6 @@ QM96Q,Notoprateus,col synonym,catalogue of life
 QM96Q,Notoprateus,gbif synonym,gbif
 QM97Q,Micropelecotomoides,col synonym,catalogue of life
 QM97Q,Micropelecotomoides,gbif synonym,gbif
-QMKRP,Meristus,col synonym,catalogue of life
-QMKRP,Rhaciaspis,col synonym,catalogue of life
-QMKRP,Rhasciapis,col synonym,catalogue of life
-QMKRP,Sulcimerus,col synonym,catalogue of life
 QMSH6,Aponephus,gbif synonym,gbif
 QMSH6,Bipunctatus,col synonym,catalogue of life
 QMSH6,Bipunctatus,gbif synonym,gbif
