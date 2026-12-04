@@ -47,6 +47,31 @@ def blocks(pdf: Path, page: int) -> tuple[float, float, list[dict]]:
     return w, h, found
 
 
+def ocr_blocks(im: Image.Image) -> tuple[float, float, list[dict]]:
+    """blocks() for a page with no text layer: Tesseract's blocks on the rendered page, in
+    points like pdftotext's."""
+    with tempfile.TemporaryDirectory() as tmp:
+        im.save(f"{tmp}/p.png")
+        out = subprocess.run(["tesseract", f"{tmp}/p.png", "-", "tsv"], capture_output=True,
+                             text=True).stdout
+    by: dict[int, list] = {}
+    for line in out.splitlines()[1:]:
+        f = line.split("\t")
+        if len(f) < 12 or f[0] != "5" or not f[11].strip():
+            continue
+        x, y, w, h = (int(v) / SCALE for v in f[6:10])
+        by.setdefault(int(f[2]), []).append((x, y, x + w, y + h, f[11]))
+    found = []
+    for wb in by.values():
+        text = " ".join(w[4] for w in wb)
+        box = (min(w[0] for w in wb), min(w[1] for w in wb), max(w[2] for w in wb),
+               max(w[3] for w in wb))
+        letters = sum(c.isalpha() for c in text)
+        found.append({"box": box, "text": text, "words": len(wb), "wboxes": wb,
+                      "prose": len(wb) >= 3 and box[2] - box[0] > 60 and letters > 0.4 * len(text)})
+    return im.size[0] / SCALE, im.size[1] / SCALE, found
+
+
 def _unescape(s: str) -> str:
     return (s.replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">")
             .replace("&quot;", '"').replace("&apos;", "'"))
@@ -285,10 +310,14 @@ def find(pdf: Path, out_dir: Path, pages: range | None = None, pad: int = 12) ->
     figs = []
     for page in pages or range(1, n + 1):
         w, h, found = blocks(pdf, page)
+        im = None
+        if not any(b["words"] for b in found):      # a scan without a text layer
+            im = render(pdf, page, cache)
+            w, h, found = ocr_blocks(im)
         areas = regions(w, h, found)
         if not areas:
             continue
-        im = render(pdf, page, cache)
+        im = im or render(pdf, page, cache)
         sx, sy = im.size[0] / w, im.size[1] / h
         for r in areas:
             x0, y0, x1, y1 = r["box"]

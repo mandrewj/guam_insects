@@ -125,7 +125,8 @@ def _name_runs(p, shown: str, italic: bool, note: str, size=10, bold=True):
         _font(p.add_run(f" (as {note})"), size - 1, italic=False, bold=False, color=GREY)
 
 
-def _lead(doc, names: Names, key: dict, couplet: dict, lead: dict, first: bool, last: bool):
+def _lead(doc, names: Names, key: dict, couplet: dict, lead: dict, first: bool, last: bool,
+          labels: dict | None = None):
     p = doc.add_paragraph()
     pf = p.paragraph_format
     # the description wraps short of the room its target needs, so a long name never runs
@@ -148,7 +149,7 @@ def _lead(doc, names: Names, key: dict, couplet: dict, lead: dict, first: bool, 
     p.add_run("\t")
     _font(p.add_run(lead["text"].strip()), 10)
     if lead.get("figs"):
-        _font(p.add_run(" (Fig. " + ", ".join(lead["figs"]) + ")"), 9, color=GREY)
+        _font(p.add_run(" (Fig. " + ", ".join((labels or {}).get(f, f) for f in lead["figs"]) + ")"), 9, color=GREY)
     p.add_run("\t")
     if "to" in lead:
         _font(p.add_run(str(lead["to"])), 10, bold=True)
@@ -193,7 +194,11 @@ def _source(base: Path, fid: str, f: dict) -> Path:
     return out
 
 
-def _plate(doc, names: Names, spec: dict, fig_ids: list[str], base: Path):
+def k_source(rows: dict, doc_id: str) -> str:
+    return rows.get(doc_id, {}).get("citation") or doc_id
+
+
+def _plate(doc, names: Names, spec: dict, fig_ids: list[str]):
     figs = spec.get("figures", {})
     if not fig_ids:
         return
@@ -212,7 +217,7 @@ def _plate(doc, names: Names, spec: dict, fig_ids: list[str], base: Path):
             _no_split(row)
         f = figs[fid]
         cell = row.cells[i % PLATE_COLS]
-        img = _source(base, fid, f)
+        img = _source(out_dir(f.get("doc_id") or spec["doc_id"]) / "figures", fid, f)
         with Image.open(img) as im:
             w, hgt = im.size
         width = min(col_w, MAX_H * w / hgt)          # at most MAX_H inches tall
@@ -222,7 +227,7 @@ def _plate(doc, names: Names, spec: dict, fig_ids: list[str], base: Path):
         cap = cell.add_paragraph()
         cap.alignment = WD_ALIGN_PARAGRAPH.CENTER
         cap.paragraph_format.space_after = Pt(8)
-        _font(cap.add_run(f"Fig. {fid}. "), 8, bold=True)
+        _font(cap.add_run(f"Fig. {f.get('label') or fid}. "), 8, bold=True)
         if f.get("taxon") or f.get("name"):
             ref = {"taxon": f["taxon"], "as": f.get("as", "")} if f.get("taxon") else {"name": f["name"]}
             shown, italic, note = label(names, ref)
@@ -257,9 +262,15 @@ def _tail(doc):
 
 def build(ds, spec: dict, target: Path | None = None, pdf: bool = False) -> Path:
     names = Names(ds)
-    doc_row = next((d for d in ds["documents"] if d["doc_id"] == spec["doc_id"]), {})
-    citation = spec.get("source") or doc_row.get("citation", spec["doc_id"])
-    base = out_dir(spec["doc_id"]) / "figures"
+    rows = {d["doc_id"]: d for d in ds["documents"]}
+    labels = {k: f.get("label") or k for k, f in spec.get("figures", {}).items()}
+    citation = spec.get("source") or rows.get(spec["doc_id"], {}).get("citation", spec["doc_id"])
+    others = []                     # keys taken from other documents (see keys/__init__.py)
+    for k in spec["keys"]:
+        d = k.get("doc_id")
+        if d and d != spec["doc_id"] and d not in others:
+            others.append(d)
+    citations = [citation] + [k_source(rows, d) for d in others]
     doc = Document()
     _setup(doc, spec["title"])
 
@@ -269,7 +280,7 @@ def build(ds, spec: dict, target: Path | None = None, pdf: bool = False) -> Path
     p.paragraph_format.space_after = Pt(10)
     lang = spec.get("language")
     _font(p.add_run(("Translated from the " + lang + " and adapted from " if lang
-                     else "Adapted from ") + citation), 10, italic=True)
+                     else "Adapted from ") + "; and ".join(citations)), 10, italic=True)
     for line in (
         "Names are those of the Insects of Guam portal (" + datetime.date.today().isoformat()
         + "); where the original used another name it follows in grey as “as …”.",
@@ -317,7 +328,11 @@ def build(ds, spec: dict, target: Path | None = None, pdf: bool = False) -> Path
         where = f"p. {key['pages']}" if key.get("pages") else ""
         if key.get("pdf_pages"):
             where += f" (PDF p. {key['pdf_pages']})"
-        _font(src.add_run(f"Source: {spec.get('short_source', citation)}, {where}"), 8.5,
+        if key.get("doc_id") and key["doc_id"] != spec["doc_id"]:
+            short = key.get("short_source") or k_source(rows, key["doc_id"])
+        else:
+            short = key.get("short_source") or spec.get("short_source", citation)
+        _font(src.add_run(f"Source: {short}, {where}"), 8.5,
               color=GREY)
         if key.get("issues"):
             iss = doc.add_paragraph()
@@ -339,7 +354,7 @@ def build(ds, spec: dict, target: Path | None = None, pdf: bool = False) -> Path
             leads = c["leads"]
             for li, lead in enumerate(leads):
                 last = li == len(leads) - 1 and not c.get("incomplete")
-                _lead(doc, names, key, c, lead, li == 0, last)
+                _lead(doc, names, key, c, lead, li == 0, last, labels)
                 for fid in lead.get("figs", []):
                     if fid not in cited:
                         cited.append(fid)
@@ -355,7 +370,7 @@ def build(ds, spec: dict, target: Path | None = None, pdf: bool = False) -> Path
         for fid in key.get("figs", []):
             if fid not in cited:
                 cited.append(fid)
-        _plate(doc, names, spec, cited, base)
+        _plate(doc, names, spec, cited)
 
     _tail(doc)
     target = target or out_dir(spec["doc_id"]) / (spec.get("file") or "key.docx")

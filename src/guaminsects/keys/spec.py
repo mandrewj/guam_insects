@@ -119,8 +119,8 @@ def check(ds, spec: dict, figures: dict | None = None) -> tuple[list[str], list[
     names = Names(ds)
     errors, warns = [], []
     figs = spec.get("figures", {})
-    base = out_dir(spec["doc_id"]) / "figures"
     for fid, f in figs.items():
+        base = out_dir(f.get("doc_id") or spec["doc_id"]) / "figures"
         if not f.get("file") or not (base / f["file"]).exists():
             errors.append(f"figure {fid}: no file {f.get('file')!r} in {base}")
         c = f.get("crop")

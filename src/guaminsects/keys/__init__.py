@@ -41,8 +41,9 @@ Optional: on the file, "file" (the .docx name), "short_source" (the source line 
 ranks under the group that no key reaches); on a key, "group" + "rank" (the same for one key),
 "intro" (the original's remarks before the couplets), "missing" (couplet numbers on pages lost
 from the scan: leads may go to them), "figs" (figures for the plate that no lead cites),
-"new_page"; on a couplet, "incomplete" (the original gives fewer than two leads) with
-"incomplete_note"; on a figure, "taxon" or "name", "as", "guam" (a name the portal lacks, known
+"new_page", "doc_id" and "short_source" (a key taken from another document, for one
+document per group from several papers); on a couplet, "incomplete" (the original gives fewer than two leads) with
+"incomplete_note"; on a figure, "doc_id" (its paper, when not the file's), "label" (shown in place of its id), "taxon" or "name", "as", "guam" (a name the portal lacks, known
 from Guam), "crop" ([x0, y0, x1, y1], fractions of the image: drawings the finder left joined).
 On a lead, "guam": true marks a name the portal lacks as known from Guam (from the paper).
 """
