@@ -105,3 +105,6 @@ in the text, dissection plates only).
    (missing pages, untreated groups), the portal problems found, and what the user might do
    next (for instance /ingest-literature for accounts the portal has not linked). Commit only
    code changes, never the output.
+9. **Clean up** once the user is happy with the document: in `keys/<doc_id>/` keep only the
+   .docx and its PDF; delete key.json, `figures/` (crops, overlays, page renders) and text dumps.
+   A document found wrong later is redone from the paper.
