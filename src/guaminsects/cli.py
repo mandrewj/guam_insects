@@ -12,7 +12,7 @@
     plazi [--dry-run]      clean the Plazi citations (real authors, fixed surnames, merged duplicates)
     lit add|cite|pages|scan|apply   the literature tool (the /ingest-literature skill drives it)
     key find|pages|figures|check|build   identification keys -> a Word document (the /make-key
-                           skill drives it; everything stays in private.nosync/keys/)
+                           skill drives it; everything stays in keys/)
 """
 
 import argparse
@@ -311,7 +311,7 @@ def cmd_plazi(args) -> int:
 
 def cmd_key(args) -> int:
     """key find|pages|figures|check|build: an identification key from a paper as a printable
-    Word document (run by the /make-key skill; output stays in private.nosync/keys/)."""
+    Word document (run by the /make-key skill; output stays in keys/)."""
     import json
     from pathlib import Path
 

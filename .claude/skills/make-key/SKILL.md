@@ -1,13 +1,13 @@
 ---
 name: make-key
-description: Turn the identification keys in one paper of the literature library into a single printable Word document - translated into English where needed, names as the Insects of Guam portal has them (the printed name noted), the paper's drawings cropped into a plate after each key, and a short note of each key's problems. Private study only; output stays in private.nosync/keys/. Data machine only (needs the PDFs and poppler). Use when the user says /make-key <doc_id> or asks for a key document for a group.
+description: Turn the identification keys in one paper of the literature library into a single printable Word document - translated into English where needed, names as the Insects of Guam portal has them (the printed name noted), the paper's drawings cropped into a plate after each key, and a short note of each key's problems. Private study only; output stays in keys/. Data machine only (needs the PDFs and poppler). Use when the user says /make-key <doc_id> or asks for a key document for a group.
 ---
 
 # /make-key `<doc_id>`
 
 You read and translate; `uv run guaminsects key ...` does everything deterministic. The template
 run is IOM 17-3 (Kulzer 1957, Tenebrionidae, German):
-`private.nosync/keys/iom-17-3-tenebrionidae/key.json`. Read it before writing a new key file. Other finished examples, one per kind of problem:
+`keys/iom-17-3-tenebrionidae/key.json`. Read it before writing a new key file. Other finished examples, one per kind of problem:
 Carabidae (IOM 15-1, lead-numbered couplets), Curculionidae (`plazi-d0309e8b`: two papers in one
 document, `doc_id` on keys and figures), Cerambycidae (IOM 17-2, many old combinations),
 Elateridae (IOM 16-1, lost pages, a three-lead couplet), Coccinellidae (IOM 16-5, keys set inline
@@ -16,7 +16,7 @@ in the text, dissection plates only).
 ## Rules that never bend
 
 - **The papers are in copyright** (CLAUDE.md rule 4). The translated keys and the cropped drawings
-  are for the user's private study: everything stays in `private.nosync/keys/<doc_id>/`. Never
+  are for the user's private study: everything stays in `keys/<doc_id>/`. Never
   commit it, put it in `dataset/` or the site, upload it, or paste it anywhere (including an
   Artifact). Nothing from this skill changes `dataset/`.
 - Names are the portal's. Never edit `dataset/` to make a key fit. A duplicate, a misplaced
@@ -31,7 +31,7 @@ in the text, dissection plates only).
    section for a species key the finder missed.
 2. **Read them.** `uv run guaminsects key pages <doc_id> --pages a-b`. The OCR text loses
    leads, merges columns and garbles names. Where a couplet looks wrong (one lead, numbers that
-   do not chain), look at the page image (`private.nosync/keys/<doc_id>/figures/pages/pNNN.png`,
+   do not chain), look at the page image (`keys/<doc_id>/figures/pages.nosync/pNNN.png`,
    rendered by step 3; crop it with PIL and read the crop) before calling it an error of the
    original. Not every key has a heading: grep the text for "following key", "separated as
    follows" and "may be separated" too. `key pages` without `--pages` prints only the first
@@ -49,13 +49,13 @@ in the text, dissection plates only).
    `dataset/literature.csv` (`name_printed` -> `taxon_id`). Use the id even when it is a
    synonym; the build shows the current name with "as <printed name>" under it. A taxon the portal
    lacks is a `name` (shown as printed). A rank the portal does not keep (a tribe, a subfamily)
-   is a `tribe` before the taxon, or a `name` alone. `private.nosync/keys/portal_names.py
+   is a `tribe` before the taxon, or a `name` alone. `keys/portal_names.py
    <family id>` lists the portal's genera and species under a family, synonyms with "= accepted"
    and a G for those recorded from Guam. An old combination the portal lacks (the paper's genus
    since split or moved) is resolved by hand to the current name and given `as` the printed
    name. Check that a synonym's accepted name is really in the family: a wrong match elsewhere
    is a portal problem to report.
-5. **Write the key file** `private.nosync/keys/<doc_id>/key.json` (format:
+5. **Write the key file** `keys/<doc_id>/key.json` (format:
    `src/guaminsects/keys/__init__.py`):
    - one entry per key, in the paper's order, with `pages` (printed) and `pdf_pages`;
    - couplets in the original's numbering, with `from`; each lead **translated** into plain
@@ -82,14 +82,14 @@ in the text, dissection plates only).
    For a long file, a short Python builder that resolves printed names against the portal
    (names, aliases, figures by taxon) and writes the JSON is less error-prone than writing the
    JSON by hand.
-6. **Check.** `uv run guaminsects key check private.nosync/keys/<doc_id>/key.json`. Fix every
+6. **Check.** `uv run guaminsects key check keys/<doc_id>/key.json`. Fix every
    error. Each warning is a taxon the portal has that a key does not reach. Explain it in an
    `issues` note or in `notes`, or make the lead reach it if you mismatched a name.
-7. **Build.** `uv run guaminsects key build private.nosync/keys/<doc_id>/key.json --pdf`
+7. **Build.** `uv run guaminsects key build keys/<doc_id>/key.json --pdf`
    writes the .docx and a PDF preview (LibreOffice, else Microsoft Word through AppleScript).
    Render the PDF (`pdftoppm -r 110 -png`), look at every page, and fix what does not print
    cleanly: names in the margin, a heading alone at a page foot, a plate split badly.
-   `private.nosync/keys/preview.sh <key.json> <sheet.png>` does the build (closing open Word
+   `keys/preview.sh <key.json> <sheet.png>` does the build (closing open Word
    documents first), prints the page count and writes a contact sheet of all pages; look at the
    sheet, then at single pages where something looks wrong.
 8. **Report** to the user: the .docx path, the keys and couplets, the document's problems

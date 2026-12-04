@@ -50,7 +50,7 @@ uv run guaminsects dupes                 # probable duplicate taxa -> private.no
 uv run guaminsects match --unplaced      # place names in review/unplaced from the GBIF Backbone and Wikipedia redirects
 uv run python ops/compare_records.py     # records vs the pipeline-v1 baseline (Phase 2 proof)
 uv run guaminsects key find|pages|figures|check|build ...   # /make-key: a paper's keys -> a Word
-#   document (translated, portal names, cropped figures); private study only, private.nosync/keys/
+#   document (translated, portal names, cropped figures); private study only, keys/
 ```
 
 The dataset (`dataset/README.md` lists every column; `src/guaminsects/schema.py` declares them):
@@ -274,7 +274,7 @@ The old pipeline is the tag `pipeline-v1`; `data.nosync/guam-pipeline-v1.sqlite`
    entobase's extension fact sheets (`../entobase/CLAUDE.md` rule 13).
 5. **BugGuide content carries `ai-train=no`.** Show it with attribution; never use it as
    training or fine-tuning data.
-6. **Never commit** `literature/`, `private.nosync/`, `data.nosync/`, `data/`, `pdfs/`, built
+6. **Never commit** `literature/`, `keys/`, `private.nosync/`, `data.nosync/`, `data/`, `pdfs/`, built
    site output (`site.nosync/`), or tokens. `dataset/` and `media/thumbs/` are committed: the repo
    is **public**, so anything committed is published. Commit and push after each change set, with
    the trailer
@@ -311,6 +311,7 @@ The old pipeline is the tag `pipeline-v1`; `data.nosync/guam-pipeline-v1.sqlite`
 | `tests/` | pytest, with the fixture dataset in `tests/fixtures/dataset/` |
 | `docs/` | `REFACTOR.md` (the plan, as built), `EDITOR.md`, `APP_SPEC.md`, `SOURCES.md`, `LESSONS.md`, `STATUS.md` |
 | `literature/` | the PDF library (git-ignored; iCloud keeps it on both machines) |
+| `keys/` | `/make-key` output: the Word keys, cropped figures, key.json files, `preview.sh`, `portal_names.py` (git-ignored, private study; iCloud backs it up except the `figures/pages.nosync/` renders) |
 | `private.nosync/` | never synced or committed: API cache (`api/`), PDF text, staging files, the Phase 0 baseline |
 | `site.nosync/public/` | build output (never synced or committed) |
 | `data.nosync/` | the pipeline-v1 archive (`guam-pipeline-v1.sqlite`) |

@@ -304,7 +304,7 @@ def cut(fig: Image.Image, box: tuple, mask: Image.Image) -> Image.Image:
 
 def find(pdf: Path, out_dir: Path, pages: range | None = None, pad: int = 12) -> list[dict]:
     out_dir.mkdir(parents=True, exist_ok=True)
-    cache = out_dir / "pages"
+    cache = out_dir / "pages.nosync"     # page renders: rebuilt on demand, so iCloud skips them
     n = int(re.search(r"Pages:\s+(\d+)", subprocess.run(
         ["pdfinfo", str(pdf)], capture_output=True, text=True).stdout).group(1))
     figs = []

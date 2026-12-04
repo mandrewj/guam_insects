@@ -1,5 +1,5 @@
 """Identification keys from the literature as a printable Word document (`guaminsects key ...`),
-driven by the /make-key skill. Everything it reads or writes stays in private.nosync/keys/:
+driven by the /make-key skill. Everything it reads or writes stays in keys/:
 the papers are in copyright, so a translated key with the original drawings is for private
 study only (CLAUDE.md rule 4): never committed, published on the site or sent anywhere.
 
@@ -7,11 +7,11 @@ find     the pages of a document that hold keys (couplet lines, "key to" / "Best
          headings), its printed page numbers and any gaps in them (pages missing from the scan)
 pages    the text of some pages (extracting it first if this machine has not)
 figures  every figure on the scanned pages, cropped whole and split into its lettered panels,
-         with the caption the scan's text layer has -> private.nosync/keys/<doc_id>/figures/
+         with the caption the scan's text layer has -> keys/<doc_id>/figures/
          and figures.json; a <figure>-check.png per figure shows the panels and the letters given
 check    a key file (below) against itself and the dataset: couplet structure, taxon ids,
          figure ids, and the portal's taxa under each key's group that the key does not reach
-build    a key file -> private.nosync/keys/<doc_id>/<name>.docx (and a PDF preview with --pdf)
+build    a key file -> keys/<doc_id>/<name>.docx (and a PDF preview with --pdf)
 
 A key file is JSON, written by Claude after reading the keys (translated, OCR errors fixed):
 

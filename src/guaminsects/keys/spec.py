@@ -15,8 +15,13 @@ class KeyError_(ValueError):
     pass
 
 
+def keys_dir() -> Path:
+    """keys/ beside private.nosync, not in it: iCloud backs it up; .gitignore keeps it out of git."""
+    return config.PRIVATE_DIR.parent / "keys"
+
+
 def out_dir(doc_id: str) -> Path:
-    return config.PRIVATE_DIR / "keys" / doc_id
+    return keys_dir() / doc_id
 
 
 def load(path: Path) -> dict:
