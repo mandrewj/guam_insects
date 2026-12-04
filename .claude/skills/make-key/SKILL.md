@@ -16,7 +16,7 @@ in the text, dissection plates only).
 ## Rules that never bend
 
 - **The papers are in copyright** (CLAUDE.md rule 4). The translated keys and the cropped drawings
-  are for the user's private study: everything stays in `keys/<doc_id>/`. Never
+  are for the user's private study: everything stays in `keys/` (finished documents) and `keys/<doc_id>/` (working files). Never
   commit it, put it in `dataset/` or the site, upload it, or paste it anywhere (including an
   Artifact). Nothing from this skill changes `dataset/`.
 - Names are the portal's. Never edit `dataset/` to make a key fit. A duplicate, a misplaced
@@ -105,6 +105,6 @@ in the text, dissection plates only).
    (missing pages, untreated groups), the portal problems found, and what the user might do
    next (for instance /ingest-literature for accounts the portal has not linked). Commit only
    code changes, never the output.
-9. **Clean up** once the user is happy with the document: in `keys/<doc_id>/` keep only the
-   .docx and its PDF; delete key.json, `figures/` (crops, overlays, page renders) and text dumps.
-   A document found wrong later is redone from the paper.
+9. **Clean up** once the user is happy with the document: the .docx and its PDF are in `keys/`
+   with the other finished keys; delete the working folder `keys/<doc_id>/` (key.json,
+   figures, page renders, text dumps). A document found wrong later is redone from the paper.

@@ -21,6 +21,7 @@ def keys_dir() -> Path:
 
 
 def out_dir(doc_id: str) -> Path:
+    """The working folder for one paper (key.json, figures, page renders), deleted when done."""
     return keys_dir() / doc_id
 
 

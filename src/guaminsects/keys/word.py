@@ -16,7 +16,7 @@ from docx.oxml.ns import qn
 from docx.shared import Inches, Pt, RGBColor
 from PIL import Image
 
-from .spec import GUAM_MARK, Names, label, out_dir
+from .spec import GUAM_MARK, Names, keys_dir, label, out_dir
 
 FONT = "Georgia"
 GREY = RGBColor(0x55, 0x55, 0x55)
@@ -373,7 +373,8 @@ def build(ds, spec: dict, target: Path | None = None, pdf: bool = False) -> Path
         _plate(doc, names, spec, cited)
 
     _tail(doc)
-    target = target or out_dir(spec["doc_id"]) / (spec.get("file") or "key.docx")
+    # finished documents sit together in keys/; keys/<doc_id>/ holds only the working files
+    target = target or keys_dir() / (spec.get("file") or f"{spec['doc_id']} - keys.docx")
     target.parent.mkdir(parents=True, exist_ok=True)
     doc.save(target)
     if pdf:

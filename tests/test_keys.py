@@ -91,7 +91,7 @@ def test_names_follow_the_portal_with_the_printed_name_as_a_note(ds):
 
 def test_build_writes_a_word_document(ds, private):
     path = word.build(ds, KEY)
-    assert path.parent == spec.out_dir(DOC) and path.suffix == ".docx"
+    assert path.parent == spec.keys_dir() and path.suffix == ".docx"
     doc = Document(str(path))
     body = "\n".join(p.text for p in doc.paragraphs)
     cells = "\n".join(c.text for t in doc.tables for r in t.rows for c in r.cells)

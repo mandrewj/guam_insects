@@ -311,7 +311,7 @@ The old pipeline is the tag `pipeline-v1`; `data.nosync/guam-pipeline-v1.sqlite`
 | `tests/` | pytest, with the fixture dataset in `tests/fixtures/dataset/` |
 | `docs/` | `REFACTOR.md` (the plan, as built), `EDITOR.md`, `APP_SPEC.md`, `SOURCES.md`, `LESSONS.md`, `STATUS.md` |
 | `literature/` | the PDF library (git-ignored; iCloud keeps it on both machines) |
-| `keys/` | `/make-key` output: one folder per document with the finished Word key and its PDF, and the skill's helpers (`preview.sh`, `portal_names.py`, `kb.py`, `draft.py`, `keytext.py`, `show.sh`); working files (key.json, figures, page renders) are deleted once a document is done (git-ignored, private study; iCloud backs it up) |
+| `keys/` | `/make-key` output: the finished Word keys and their PDFs together, the skill's helpers (`preview.sh`, `portal_names.py`, `kb.py`, `draft.py`, `keytext.py`, `show.sh`); working files go in `keys/<doc_id>/`, deleted once a document is done (git-ignored, private study; iCloud backs it up) |
 | `private.nosync/` | never synced or committed: API cache (`api/`), PDF text, staging files, the Phase 0 baseline |
 | `site.nosync/public/` | build output (never synced or committed) |
 | `data.nosync/` | the pipeline-v1 archive (`guam-pipeline-v1.sqlite`) |

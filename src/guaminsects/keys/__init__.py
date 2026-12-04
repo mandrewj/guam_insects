@@ -11,7 +11,8 @@ figures  every figure on the scanned pages, cropped whole and split into its let
          and figures.json; a <figure>-check.png per figure shows the panels and the letters given
 check    a key file (below) against itself and the dataset: couplet structure, taxon ids,
          figure ids, and the portal's taxa under each key's group that the key does not reach
-build    a key file -> keys/<doc_id>/<name>.docx (and a PDF preview with --pdf)
+build    a key file -> keys/<name>.docx (and a PDF preview with --pdf); keys/ holds the finished
+         documents together, keys/<doc_id>/ the working files
 
 A key file is JSON, written by Claude after reading the keys (translated, OCR errors fixed):
 
