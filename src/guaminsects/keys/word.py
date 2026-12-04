@@ -240,6 +240,21 @@ def _plate(doc, names: Names, spec: dict, fig_ids: list[str], base: Path):
             _font(cap.add_run(f" ({where})"), 7, color=GREY)
 
 
+def _tail(doc):
+    """Word needs a paragraph after a closing table: make it 1 pt, so that a plate filling its
+    page does not leave a blank page behind it."""
+    p = doc.add_paragraph()
+    pf = p.paragraph_format
+    pf.space_before = pf.space_after = Pt(0)
+    pf.line_spacing = Pt(1)
+    rpr = OxmlElement("w:rPr")
+    for tag in ("w:sz", "w:szCs"):
+        el = OxmlElement(tag)
+        el.set(qn("w:val"), "2")
+        rpr.append(el)
+    p._p.get_or_add_pPr().append(rpr)
+
+
 def build(ds, spec: dict, target: Path | None = None, pdf: bool = False) -> Path:
     names = Names(ds)
     doc_row = next((d for d in ds["documents"] if d["doc_id"] == spec["doc_id"]), {})
@@ -342,6 +357,7 @@ def build(ds, spec: dict, target: Path | None = None, pdf: bool = False) -> Path
                 cited.append(fid)
         _plate(doc, names, spec, cited, base)
 
+    _tail(doc)
     target = target or out_dir(spec["doc_id"]) / (spec.get("file") or "key.docx")
     target.parent.mkdir(parents=True, exist_ok=True)
     doc.save(target)

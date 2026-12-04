@@ -230,7 +230,8 @@ def panels(fig: Image.Image, k: int = 6, letters=()) -> list[tuple[tuple, Image.
                 if cells:
                     pieces.append({"cells": cells, "letter": ch})
             continue
-        mine = [c for c in cores if label[c[0][1]][c[0][0]] == b["n"]]
+        mine = [c for c in cores if label[c[0][1]][c[0][0]] == b["n"]
+                and len(c) >= 0.08 * b["size"]]          # a body, not a fringe of hairs
         if len(mine) >= 2:            # touching drawings: split between their bodies
             for cells in _grow(b["cells"], mine):
                 if cells:
