@@ -49,6 +49,8 @@ uv run guaminsects plazi [--dry-run]     # clean Plazi citations (real authors, 
 uv run guaminsects dupes                 # probable duplicate taxa -> private.nosync/exports/probable-duplicates.csv (merges nothing)
 uv run guaminsects match --unplaced      # place names in review/unplaced from the GBIF Backbone and Wikipedia redirects
 uv run python ops/compare_records.py     # records vs the pipeline-v1 baseline (Phase 2 proof)
+uv run guaminsects key find|pages|figures|check|build ...   # /make-key: a paper's keys -> a Word
+#   document (translated, portal names, cropped figures); private study only, private.nosync/keys/
 ```
 
 The dataset (`dataset/README.md` lists every column; `src/guaminsects/schema.py` declares them):
@@ -304,7 +306,7 @@ The old pipeline is the tag `pipeline-v1`; `data.nosync/guam-pipeline-v1.sqlite`
 | `src/guaminsects/` | `schema.py` (every table), `dataset.py` (read/check/write), `model.py`, `build/` (records, bundle, search, export), `match.py`, `sync.py`, `refresh.py`, `sources/` (gbif, inat, col, wikidata, wikipedia, bugguide, photos), `literature/` (text, finder, stage), `editor.py` (editor spec + `guaminsects edit`), `server.py`, `http.py`, `ids.py`, `geo.py`, `cli.py` |
 | `webapp/` | the site's front end |
 | `editor/` | the taxonomy editor (static; docs/EDITOR.md) |
-| `.claude/skills/` | `ingest-literature`, `sync-records` (data machine only) |
+| `.claude/skills/` | `ingest-literature`, `sync-records`, `make-key` (data machine only) |
 | `.github/workflows/rebuild.yml`, `ops/` | rebuild on push; `deploy.sh`, `check_site.py`, `ci_rebuild.sh`, `compare_records.py` |
 | `tests/` | pytest, with the fixture dataset in `tests/fixtures/dataset/` |
 | `docs/` | `REFACTOR.md` (the plan, as built), `EDITOR.md`, `APP_SPEC.md`, `SOURCES.md`, `LESSONS.md`, `STATUS.md` |

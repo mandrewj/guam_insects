@@ -11,6 +11,8 @@
     dupes                  probable duplicate taxa (fuzzy match; a worklist, merges nothing)
     plazi [--dry-run]      clean the Plazi citations (real authors, fixed surnames, merged duplicates)
     lit add|cite|pages|scan|apply   the literature tool (the /ingest-literature skill drives it)
+    key find|pages|figures|check|build   identification keys -> a Word document (the /make-key
+                           skill drives it; everything stays in private.nosync/keys/)
 """
 
 import argparse
@@ -307,6 +309,75 @@ def cmd_plazi(args) -> int:
     return 0
 
 
+def cmd_key(args) -> int:
+    """key find|pages|figures|check|build: an identification key from a paper as a printable
+    Word document (run by the /make-key skill; output stays in private.nosync/keys/)."""
+    import json
+    from pathlib import Path
+
+    from . import dataset
+    from .keys import figures, pages, spec, word
+
+    ds = dataset.load()
+    if args.what in ("find", "pages", "figures"):
+        doc_id = args.target
+        try:
+            text_pages = pages.ensure_text(ds, doc_id)
+        except ValueError as e:
+            print(e, file=sys.stderr)
+            return 1
+        folios = pages.printed(text_pages)
+        if args.what == "find":
+            print(f"{len(text_pages)} PDF pages")
+            for g in pages.gaps(folios):
+                print(f"MISSING: {g['missing']} printed page(s) between printed {g['printed_after']} "
+                      f"(PDF {g['pdf_after']}) and {g['printed_before']} (PDF {g['pdf_before']})")
+            for k in pages.find(text_pages):
+                print(f"PDF {k['page']} (p. {folios.get(k['page']) or '?'}): "
+                      f"{k['couplets']} couplet lines, {k['leaders']} leaders; "
+                      + " | ".join(h[:80] for h in k["headings"][:3]))
+            return 0
+        if args.what == "pages":
+            lo, hi = (int(x) for x in (args.pages or "1-3").split("-"))
+            for p in text_pages:
+                if lo <= p["page"] <= hi:
+                    print(f"--- PDF page {p['page']} (printed {folios.get(p['page']) or '?'}, "
+                          f"{p['method']}) ---\n{p['text']}")
+            return 0
+        rng = None
+        if args.pages:
+            lo, hi = (int(x) for x in args.pages.split("-"))
+            rng = range(lo, hi + 1)
+        out = spec.out_dir(doc_id) / "figures"
+        found = figures.find(pages.pdf_path(ds, doc_id), out, rng)
+        for f in found:
+            f["page"] = folios.get(f["pdf_page"])
+        (out / "figures.json").write_text(json.dumps(found, ensure_ascii=False, indent=1))
+        for f in found:
+            print(f"PDF {f['pdf_page']} (p. {f['page'] or '?'}) figure {f['figure'] or '(no caption read)'}: "
+                  f"{len(f['panels']) or 1} panel(s) -> {f['file']}; {f['caption'][:90]}")
+        print(f"{len(found)} figures in {out} (check the *-check.png overlays)")
+        return 0
+    try:
+        key = spec.load(Path(args.target))
+    except (ValueError, OSError) as e:
+        print(e, file=sys.stderr)
+        return 1
+    errors, warns = spec.check(ds, key)
+    for w in warns:
+        print("warning:", w)
+    for e in errors:
+        print("error:", e, file=sys.stderr)
+    if errors:
+        return 1
+    if args.what == "check":
+        print(f"{len(key['keys'])} keys, {sum(len(k['couplets']) for k in key['keys'])} couplets: ok")
+        return 0
+    path = word.build(ds, key, pdf=args.pdf)
+    print(path)
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="guaminsects", description=__doc__.split("\n\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -357,6 +428,12 @@ def main(argv: list[str] | None = None) -> int:
         p.add_argument(f"--{f}")
     p.add_argument("--cite-pages", dest="pages_cited")
     p.set_defaults(func=cmd_lit)
+    p = sub.add_parser("key", help=cmd_key.__doc__)
+    p.add_argument("what", choices=["find", "pages", "figures", "check", "build"])
+    p.add_argument("target", help="find|pages|figures: a doc_id; check|build: a key file (JSON)")
+    p.add_argument("--pages", help="pages: PDF pages a-b (default 1-3); figures: only these")
+    p.add_argument("--pdf", action="store_true", help="build: also a PDF preview (LibreOffice)")
+    p.set_defaults(func=cmd_key)
     args = ap.parse_args(argv)
     return args.func(args)
 
