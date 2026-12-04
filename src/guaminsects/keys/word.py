@@ -22,7 +22,7 @@ FONT = "Georgia"
 GREY = RGBColor(0x55, 0x55, 0x55)
 BLUE = RGBColor(0x1F, 0x3A, 0x5F)
 TEXT_WIDTH = 6.5           # inches: Letter with 1-inch margins
-HANG = 0.55                # the couplet number column
+HANG = 0.72                # the couplet number column ("126 (125)." fits)
 PLATE_COLS = 3
 MAX_H = 2.6                # inches: the tallest a plate image is drawn
 FONT_FILE = Path("/System/Library/Fonts/Supplemental/Georgia Bold Italic.ttf")
@@ -178,6 +178,21 @@ def _lead(doc, names: Names, key: dict, couplet: dict, lead: dict, first: bool, 
         _font(q.add_run(f"as {note}"), 8.5, italic=False, color=GREY)
 
 
+def _source(base: Path, fid: str, f: dict) -> Path:
+    """The image a figure entry names, cut to its 'crop' box (fractions of the image: x0, y0,
+    x1, y1) when it has one: for drawings the panel finder could not part."""
+    img = base / f["file"]
+    if not f.get("crop"):
+        return img
+    out = base / "crops" / f"{fid}.png"
+    out.parent.mkdir(exist_ok=True)
+    with Image.open(img) as im:
+        x0, y0, x1, y1 = f["crop"]
+        w, h = im.size
+        im.crop((int(x0 * w), int(y0 * h), int(x1 * w), int(y1 * h))).save(out)
+    return out
+
+
 def _plate(doc, names: Names, spec: dict, fig_ids: list[str], base: Path):
     figs = spec.get("figures", {})
     if not fig_ids:
@@ -197,7 +212,7 @@ def _plate(doc, names: Names, spec: dict, fig_ids: list[str], base: Path):
             _no_split(row)
         f = figs[fid]
         cell = row.cells[i % PLATE_COLS]
-        img = base / f["file"]
+        img = _source(base, fid, f)
         with Image.open(img) as im:
             w, hgt = im.size
         width = min(col_w, MAX_H * w / hgt)          # at most MAX_H inches tall

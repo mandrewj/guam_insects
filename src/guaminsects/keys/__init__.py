@@ -42,5 +42,7 @@ ranks under the group that no key reaches); on a key, "group" + "rank" (the same
 "intro" (the original's remarks before the couplets), "missing" (couplet numbers on pages lost
 from the scan: leads may go to them), "figs" (figures for the plate that no lead cites),
 "new_page"; on a couplet, "incomplete" (the original gives fewer than two leads) with
-"incomplete_note"; on a figure, "taxon" or "name", "as".
+"incomplete_note"; on a figure, "taxon" or "name", "as", "guam" (a name the portal lacks, known
+from Guam), "crop" ([x0, y0, x1, y1], fractions of the image: drawings the finder left joined).
+On a lead, "guam": true marks a name the portal lacks as known from Guam (from the paper).
 """

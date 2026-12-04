@@ -123,6 +123,10 @@ def check(ds, spec: dict, figures: dict | None = None) -> tuple[list[str], list[
     for fid, f in figs.items():
         if not f.get("file") or not (base / f["file"]).exists():
             errors.append(f"figure {fid}: no file {f.get('file')!r} in {base}")
+        c = f.get("crop")
+        if c is not None and not (isinstance(c, list) and len(c) == 4
+                                  and 0 <= c[0] < c[2] <= 1 and 0 <= c[1] < c[3] <= 1):
+            errors.append(f"figure {fid}: crop must be [x0, y0, x1, y1] as fractions, x0 < x1, y0 < y1")
         if f.get("taxon") and names.accepted(f["taxon"]) is None:
             errors.append(f"figure {fid}: unknown taxon {f['taxon']}")
     nkeys = len(spec["keys"])
