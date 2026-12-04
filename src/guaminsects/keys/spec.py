@@ -165,7 +165,7 @@ def check(ds, spec: dict, figures: dict | None = None) -> tuple[list[str], list[
                     if r is None:
                         errors.append(f"{where}: couplet {c.get('n')}: unknown taxon {lead['taxon']}")
                     else:
-                        keyed.add(r["id"])
+                        keyed.update(names.lineage(r["id"]))      # a subspecies reaches its species
                         reached_all.update(names.lineage(r["id"]))
                 if "key" in lead and not (isinstance(lead["key"], int) and 1 <= lead["key"] <= nkeys):
                     errors.append(f"{where}: couplet {c.get('n')} points at key {lead['key']}")
