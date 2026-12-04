@@ -179,8 +179,6 @@ Z8L,plazi-9298158c,checklist,,,GU,,,,,,plazi,,,,migrate,
 953G,iom-6-9-cicadidae,mention,2 | 19 | 20 | 21,Diceropyga kusaiensis,,,,,,,text,machine,,,migrate,2026-11-13
 9CMY,crop-pests-micronesia,checklist,,,PW | FM,Palau | Yap,,,,,checklist,,,,migrate,
 9N2V,iom-5-2-mantodea,mention,2,Acromantis palauana,,,,,,,text,machine,,,migrate,2026-11-13
-9WSP,acythopias-cocciniae-guam,account,12,Acythopeus burkhartorum,GU,Guam,,,,,text,machine,,,migrate,2026-11-13
-9WSP,acythopias-cocciniae-guam,mention,12,Acythopeus burkhartorum,,,,,,,text,machine,,,migrate,2026-11-13
 9WSP,bamba-2009-studies-on-the-biology-host-specificity-and-f,account,12,Acythopeus burkhartorum,GU,Guam,,,,,text,machine,,,migrate,2026-11-13
 9WSP,bamba-2009-studies-on-the-biology-host-specificity-and-f,mention,12,Acythopeus burkhartorum,,,,,,,text,machine,,,migrate,2026-11-13
 9WV2,schreiner-nafus-1997-butterflies-of-micronesia,account,32,Acytolepis puspa,PW | FM,Palau | Yap,,,,,text,machine,,,migrate,2026-11-13
@@ -327,7 +325,6 @@ F9H9,iom-14-6-drosophilidae,mention,3 | 71,Cacoxenus lepidothrix,,,,,,,ocr,machi
 FBB6,plazi-d0309e8b,checklist,,,GU,,,,,,plazi,,,,migrate,
 FCJ2,iom-19-1-trichogrammatidae-mymaridae,account,9,Aphelinoidea mariana,MP,Alamagan,,,,,text,machine,,,migrate,2026-11-13
 FCJ2,iom-19-1-trichogrammatidae-mymaridae,mention,3 | 4 | 9 | 17,Aphelinoidea mariana,,,,,,,text,machine,,,migrate,2026-11-13
-FDWX,acythopias-cocciniae-guam,mention,2,Aphis gossypii,,,,,,,text,machine,,,migrate,2026-11-13
 FDWX,adap-2000-10-melon-aphid-aphis-gossypii,mention,1,Aphis gossypii,,,,,,,text,machine,,,migrate,2026-11-13
 FDWX,anon-et-al-9-idechiil-o-r-h-miller-k-s-pike-l-d-hansen-a,account,4 | 14,Aphis gossypii,PW,Angaur | Babeldaob | Koror | Palau,,,,,text,machine,,,migrate,2026-11-13
 FDWX,anon-et-al-9-idechiil-o-r-h-miller-k-s-pike-l-d-hansen-a,mention,4 | 9 | 10 | 14 | 18 | 19 | 20,Aphis gossypii,,,,,,,text,machine,,,migrate,2026-11-13
@@ -1455,21 +1452,13 @@ ZYZS,clouse-2007-the-ants-of-micronesia-hymenoptera-formicida,mention,16 | 29 | 
 3M9H7,iom-12-2-bibionidae-scatopsidae,mention,5 | 14,Scatopse guamensis,,,,,,,text,machine,,,migrate,2026-11-13
 3M9H7,plazi-3efb1a4f,checklist,,,GU,,,,,,plazi,,,,migrate,
 3MGMS,iom-14-9-lauxaniidae,account,14,Homoneura dimorpha,GU | MP | PW | FM | MH,Agrihan | Anatahan | Angaur | Arno | Babeldaob | Chuuk | Ebon | Elato | Enewetak | Fais | Guam | Ifalik | Jaluit | Kapingamarangi | Kili | Koror | Kosrae | Kwajalein | Lamotrek | Lib | Losap | Majuro | Malakal | Mili | Mokil | Namdrik | Namu | Ngulu | Pagan | Peleliu | Pohnpei | Rota | Saipan | Satawal | Sonsorol | Tinian | Tobi | Ujae | Ujelang | Ulithi | Woleai | Wotho | Wotje | Yap,,,,,text,machine,,,migrate,2026-11-13
-3MGMS,sasakawa-2009-insects-of-micronesia-volume-14-no-9-dipte,account,14,Homoneura dimorpha,GU | MP | PW | FM | MH,Agrihan | Anatahan | Angaur | Arno | Babeldaob | Chuuk | Ebon | Elato | Enewetak | Fais | Guam | Ifalik | Jaluit | Kapingamarangi | Kili | Koror | Kosrae | Kwajalein | Lamotrek | Lib | Losap | Majuro | Malakal | Mili | Mokil | Namdrik | Namu | Ngulu | Pagan | Peleliu | Pohnpei | Rota | Saipan | Satawal | Sonsorol | Tinian | Tobi | Ujae | Ujelang | Ulithi | Woleai | Wotho | Wotje | Yap,,,,,text,machine,,,migrate,2026-11-13
 3MGN5,iom-14-9-lauxaniidae,account,15,Homoneura affinis,GU | PW | FM,Angaur | Babeldaob | Guam | Koror | Malakal | Palau | Peleliu | Yap,,,,,text,machine,,,migrate,2026-11-13
 3MGN5,iom-14-9-lauxaniidae,mention,23,Homoneura affinis,,,,,,,text,machine,,,migrate,2026-11-13
-3MGN5,sasakawa-2009-insects-of-micronesia-volume-14-no-9-dipte,account,15,Homoneura affinis,GU | PW | FM,Angaur | Babeldaob | Guam | Koror | Malakal | Palau | Peleliu | Yap,,,,,text,machine,,,migrate,2026-11-13
-3MGN5,sasakawa-2009-insects-of-micronesia-volume-14-no-9-dipte,mention,23,Homoneura affinis,,,,,,,text,machine,,,migrate,2026-11-13
 3MGNP,iom-14-9-lauxaniidae,account,4,Homoneura anuda,GU | MH,Guam | Marshall Is.,,,,,text,machine,,,migrate,2026-11-13
 3MGNP,iom-14-9-lauxaniidae,mention,4 | 23 | 24,Homoneura anuda,,,,,,,text,machine,,,migrate,2026-11-13
-3MGNP,sasakawa-2009-insects-of-micronesia-volume-14-no-9-dipte,account,4,Homoneura anuda,GU | MH,Guam | Marshall Is.,,,,,text,machine,,,migrate,2026-11-13
-3MGNP,sasakawa-2009-insects-of-micronesia-volume-14-no-9-dipte,mention,4 | 23 | 24,Homoneura anuda,,,,,,,text,machine,,,migrate,2026-11-13
 3MGSN,iom-14-9-lauxaniidae,account,17,Ochthiphila discoglauca,PW | FM,Babeldaob | Chuuk | Kayangel | Koror | Kosrae | Malakal | Ngerekebesang | Palau | Yap,,,,,text,machine,,,migrate,2026-11-13
-3MGSN,sasakawa-2009-insects-of-micronesia-volume-14-no-9-dipte,account,17,Ochthiphila discoglauca,PW | FM,Babeldaob | Chuuk | Kayangel | Koror | Kosrae | Malakal | Ngerekebesang | Palau | Yap,,,,,text,machine,,,migrate,2026-11-13
 3MH5S,iom-14-9-lauxaniidae,account,22,Homoneura signatifrons,PW,Angaur | Babeldaob | Koror | Malakal | Palau,,,,,text,machine,,,migrate,2026-11-13
-3MH5S,sasakawa-2009-insects-of-micronesia-volume-14-no-9-dipte,account,22,Homoneura signatifrons,PW,Angaur | Babeldaob | Koror | Malakal | Palau,,,,,text,machine,,,migrate,2026-11-13
 3MH5Y,iom-14-9-lauxaniidae,account,23,Lauxania spiculata,PW,Palau,,,,,text,machine,,,migrate,2026-11-13
-3MH5Y,sasakawa-2009-insects-of-micronesia-volume-14-no-9-dipte,account,23,Lauxania spiculata,PW,Palau,,,,,text,machine,,,migrate,2026-11-13
 3MWTX,bishop-bulletin-189-heteroptera-of-guam-p11-103,account,48,Hyalopeplus guamensis,GU,Guam,,,,,text,machine,,,ingest-literature,2026-12-03
 3MWTX,iom-7-1-miridae,account,71,Hyalopeplus guamensis,,,,,,,text,machine,,,migrate,2026-11-13
 3MWTX,iom-7-1-miridae,mention,69 | 71,Hyalopeplus guamensis,,,,,,,text,machine,,,migrate,2026-11-13
@@ -1903,7 +1892,6 @@ ZYZS,clouse-2007-the-ants-of-micronesia-hymenoptera-formicida,mention,16 | 29 | 
 3ZCD9,iom-6-3-fulgoroidea,account,70,Melanugyops erebea,FM,Pohnpei,,,,,text,machine,,,migrate,2026-11-13
 3ZCD9,iom-6-3-fulgoroidea,mention,4 | 70,Melanugyops erebea,,,,,,,text,machine,,,migrate,2026-11-13
 3ZCD9,iom-6-8-fulgoroidea-suppl,mention,6,Melanugyops erebeus,,,,,,,text,machine,,,migrate,2026-11-13
-3ZKY2,acythopias-cocciniae-guam,mention,9 | 11,Melittia oedipus,,,,,,,text,machine,,,migrate,2026-11-13
 3ZKY2,bamba-2009-studies-on-the-biology-host-specificity-and-f,mention,9 | 11,Melittia oedipus,,,,,,,text,machine,,,migrate,2026-11-13
 3ZL23,bishop-bulletin-189-notes-on-some-guam-chalcidoidea-p211,account,7,Melittobia hawaiiensis,GU,Guam,,,,,text,machine,,,ingest-literature,2026-12-03
 3ZL23,iom-19-4-eulophidae-encyrtidae-pteromalidae-chalcidoidea,account,17,Melittobia hawaiiensis,,,,,,,text,machine,,,migrate,2026-11-13
@@ -2660,7 +2648,6 @@ ZYZS,clouse-2007-the-ants-of-micronesia-hymenoptera-formicida,mention,16 | 29 | 
 4TW9L,iom-6-8-fulgoroidea-suppl,mention,32,Levu matsumurae palauensis,,,,,,,text,machine,,,migrate,2026-11-13
 4TW9R,iom-6-3-fulgoroidea,account,137,Levu matsumurae ponapeana,,,,,,,text,machine,,,migrate,2026-11-13
 4TW9R,iom-6-3-fulgoroidea,mention,137,Levu matsumurae ponapeana,,,,,,,text,machine,,,migrate,2026-11-13
-4TZNC,acythopias-cocciniae-guam,mention,9,Saissetia coffeae,,,,,,,text,machine,,,migrate,2026-11-13
 4TZNC,adap-2000-8-hemispherical-scale-saissetia-coffeae,mention,1,Saissetia coffeae,,,,,,,text,machine,,,migrate,2026-11-13
 4TZNC,bamba-2009-studies-on-the-biology-host-specificity-and-f,mention,9,Saissetia coffeae,,,,,,,text,machine,,,migrate,2026-11-13
 4TZNC,bishop-bulletin-189-coccidae-of-guam-p157-162,account,3,Saissetia hemisphaerica,GU,Guam,,,,,text,machine,,,ingest-literature,2026-12-03
@@ -3095,10 +3082,8 @@ ZYZS,clouse-2007-the-ants-of-micronesia-hymenoptera-formicida,mention,16 | 29 | 
 59F3B,iom-9-1-tortricoidea,account,126,Trymalitis escharia,,,,,,,ocr,machine,,,migrate,2026-11-13
 59F3B,iom-9-1-tortricoidea,mention,126,Trymalitis escharia,,,,,,,ocr,machine,,,migrate,2026-11-13
 59G3P,iom-14-10-lauxaniidae-part-2,account,3,Trypetisoma octopunctatum,GU | FM,Guam | Pohnpei,,,,,text,machine,,,migrate,2026-11-13
+59G3P,iom-14-10-lauxaniidae-part-2,checklist,,,,,,,,,plazi,,,,migrate,
 59G3P,iom-14-10-lauxaniidae-part-2,mention,1 | 3,Trypetisoma,,,,,,,text,machine,,,migrate,2026-11-13
-59G3P,sasakawa-2017-insects-of-micronesia-volume-14-no-10-dipt,account,3,Trypetisoma octopunctatum,GU | FM,Guam | Pohnpei,,,,,text,machine,,,migrate,2026-11-13
-59G3P,sasakawa-2017-insects-of-micronesia-volume-14-no-10-dipt,checklist,,,,,,,,,plazi,,,,migrate,
-59G3P,sasakawa-2017-insects-of-micronesia-volume-14-no-10-dipt,mention,1 | 3,Trypetisoma,,,,,,,text,machine,,,migrate,2026-11-13
 59V49,iom-6-6-psyllidae,account,5,Nesiope ornata,,,,,,,text,machine,,,migrate,2026-11-13
 59V49,iom-6-6-psyllidae,mention,5,Nesiope ornata,,,,,,,text,machine,,,migrate,2026-11-13
 59V49,plazi-204ef7e8,checklist,,,GU,,,,,,plazi,,,,migrate,
@@ -3873,9 +3858,7 @@ ZYZS,clouse-2007-the-ants-of-micronesia-hymenoptera-formicida,mention,16 | 29 | 
 6M8LM,crop-pests-micronesia,checklist,,,PW,Palau,,,,,checklist,,,,migrate,
 6M8LM,iom-19-1-trichogrammatidae-mymaridae,mention,7,Hippotion celerio,,,,,,,text,machine,,,migrate,2026-11-13
 6MCQX,iom-14-9-lauxaniidae,account,13,Homoneura setulosa,GU | MP | PW | FM,Guam | Ngulu | Palau | Pohnpei | Rota | Saipan | Sonsorol | Woleai | Yap,,,,,text,machine,,,migrate,2026-11-13
-6MCQX,sasakawa-2009-insects-of-micronesia-volume-14-no-9-dipte,account,13,Homoneura setulosa,GU | MP | PW | FM,Guam | Ngulu | Palau | Pohnpei | Rota | Saipan | Sonsorol | Woleai | Yap,,,,,text,machine,,,migrate,2026-11-13
 6MCRB,iom-14-9-lauxaniidae,account,18,Geomyza laticosta,PW,Koror | Malakal | Palau,,,,,text,machine,,,migrate,2026-11-13
-6MCRB,sasakawa-2009-insects-of-micronesia-volume-14-no-9-dipte,account,18,Geomyza laticosta,PW,Koror | Malakal | Palau,,,,,text,machine,,,migrate,2026-11-13
 6MDR4,iom-8-4-anoplura-suppl,account,3,Hoplopleura pacifica,FM,Pohnpei,,,,,text,machine,,,migrate,2026-11-13
 6MDR4,reeves-2012-rickettsial-pathogens-and-arthropod-vectors,mention,1 | 4 | 5,Hoplopleura pacifica,,,,,,,text,machine,,,migrate,2026-11-13
 6MGJ3,iom-7-1-miridae,account,70,Hyalopeplus amboinae,PW,Babeldaob | Palau,,,,,text,machine,,,migrate,2026-11-13
@@ -4919,24 +4902,15 @@ ZYZS,clouse-2007-the-ants-of-micronesia-hymenoptera-formicida,mention,16 | 29 | 
 8C3DR,iom-13-5-syrphidae,account,36,Lathyrophthalmus lutescens,,,,,,,text,machine,,,migrate,2026-11-13
 8C3DR,iom-13-5-syrphidae,mention,36 | 37,Lathyrophthalmus lutescens,,,,,,,text,machine,,,migrate,2026-11-13
 8CCTQ,iom-14-9-lauxaniidae,account,7,Lauxania forcipata,PW | FM,Babeldaob | Chuuk | Koror | Palau | Peleliu | Pohnpei,,,,,text,machine,,,migrate,2026-11-13
-8CCTQ,sasakawa-2009-insects-of-micronesia-volume-14-no-9-dipte,account,7,Lauxania forcipata,PW | FM,Babeldaob | Chuuk | Koror | Palau | Peleliu | Pohnpei,,,,,text,machine,,,migrate,2026-11-13
 8CCXP,iom-14-9-lauxaniidae,account,18,Homoneura nigra,PW | FM,Chuuk | Palau | Pohnpei | Tobi,,,,,text,machine,,,migrate,2026-11-13
-8CCXP,sasakawa-2009-insects-of-micronesia-volume-14-no-9-dipte,account,18,Homoneura nigra,PW | FM,Chuuk | Palau | Pohnpei | Tobi,,,,,text,machine,,,migrate,2026-11-13
 8CCXV,iom-14-9-lauxaniidae,account,19,Homoneura notabilis,PW,Palau | Peleliu,,,,,text,machine,,,migrate,2026-11-13
-8CCXV,sasakawa-2009-insects-of-micronesia-volume-14-no-9-dipte,account,19,Homoneura notabilis,PW,Palau | Peleliu,,,,,text,machine,,,migrate,2026-11-13
 8CCYN,iom-14-9-lauxaniidae,account,20,Homoneura palauensis,PW,Babeldaob | Koror | Palau,,,,,text,machine,,,migrate,2026-11-13
-8CCYN,sasakawa-2009-insects-of-micronesia-volume-14-no-9-dipte,account,20,Homoneura palauensis,PW,Babeldaob | Koror | Palau,,,,,text,machine,,,migrate,2026-11-13
 8CD4Y,iom-14-9-lauxaniidae,account,4,Homoneura bibaculigera,FM,Ngulu | Yap,,,,,text,machine,,,migrate,2026-11-13
 8CD4Y,iom-14-9-lauxaniidae,mention,23,Homoneura bibaculigera,,,,,,,text,machine,,,migrate,2026-11-13
-8CD4Y,sasakawa-2009-insects-of-micronesia-volume-14-no-9-dipte,account,4,Homoneura bibaculigera,FM,Ngulu | Yap,,,,,text,machine,,,migrate,2026-11-13
-8CD4Y,sasakawa-2009-insects-of-micronesia-volume-14-no-9-dipte,mention,23,Homoneura bibaculigera,,,,,,,text,machine,,,migrate,2026-11-13
 8CD54,iom-14-9-lauxaniidae,account,5,Homoneura denticulimentula,FM,Kapingamarangi | Pohnpei,,,,,text,machine,,,migrate,2026-11-13
-8CD54,sasakawa-2009-insects-of-micronesia-volume-14-no-9-dipte,account,5,Homoneura denticulimentula,FM,Kapingamarangi | Pohnpei,,,,,text,machine,,,migrate,2026-11-13
 8CD56,iom-14-9-lauxaniidae,account,8,Homoneura longisetosa,FM,Pohnpei,,,,,text,machine,,,migrate,2026-11-13
-8CD56,sasakawa-2009-insects-of-micronesia-volume-14-no-9-dipte,account,8,Homoneura longisetosa,FM,Pohnpei,,,,,text,machine,,,migrate,2026-11-13
+8CFX6,iom-14-10-lauxaniidae-part-2,checklist,,,,,,,,,plazi,,,,migrate,
 8CFX6,iom-14-10-lauxaniidae-part-2,mention,1 | 5,Kerteszomyia guamensis,,,,,,,text,machine,,,migrate,2026-11-13
-8CFX6,sasakawa-2017-insects-of-micronesia-volume-14-no-10-dipt,checklist,,,,,,,,,plazi,,,,migrate,
-8CFX6,sasakawa-2017-insects-of-micronesia-volume-14-no-10-dipt,mention,1 | 5,Kerteszomyia guamensis,,,,,,,text,machine,,,migrate,2026-11-13
 8CG2N,bickel-1994-insects-of-micronesia-volume-13-no-8-diptera,account,27,Krakatauia micronesiana,,,,,,,text,machine,,,migrate,2026-11-13
 8CG2N,bickel-1994-insects-of-micronesia-volume-13-no-8-diptera,mention,1 | 3 | 24 | 27 | 28,Krakatauia micronesiana,,,,,,,text,machine,,,migrate,2026-11-13
 8CG2N,evenhuis-et-al-2010-pagan-island,mention,59,Krakatauia micronesiana,,,,,,,text,machine,,,migrate,2026-11-13
@@ -4946,9 +4920,8 @@ ZYZS,clouse-2007-the-ants-of-micronesia-hymenoptera-formicida,mention,16 | 29 | 
 8CQDV,iom-13-8-dolichopodidae-part-1,account,35,Medetera salomonis,GU | PW | FM | MH,Babeldaob | Chuuk | Guam | Kayangel | Koror | Kosrae | Kwajalein | Marshall Is. | Mili | Palau | Yap,,,,,text,machine,,,migrate,2026-11-13
 8CRXX,iom-13-7-phoridae,account,13,Megaselia seiuncta,,,,,,,text,machine,,,migrate,2026-11-13
 8CRXX,iom-13-7-phoridae,mention,2,Megaselia seiuncta,,,,,,,text,machine,,,migrate,2026-11-13
+8CSCC,iom-14-10-lauxaniidae-part-2,checklist,,,,,,,,,plazi,,,,migrate,
 8CSCC,iom-14-10-lauxaniidae-part-2,mention,1 | 2 | 5,Meiosimyza carolinensis,,,,,,,text,machine,,,migrate,2026-11-13
-8CSCC,sasakawa-2017-insects-of-micronesia-volume-14-no-10-dipt,checklist,,,,,,,,,plazi,,,,migrate,
-8CSCC,sasakawa-2017-insects-of-micronesia-volume-14-no-10-dipt,mention,1 | 2 | 5,Meiosimyza carolinensis,,,,,,,text,machine,,,migrate,2026-11-13
 8CV8R,iom-14-6-drosophilidae,account,56,Microdrosophila ochracella,,,,,,,ocr,machine,,,migrate,2026-11-13
 8CV8R,iom-14-6-drosophilidae,mention,3 | 54 | 56,Microdrosophila ochracella,,,,,,,text,machine,,,migrate,2026-11-13
 8CV8V,iom-14-6-drosophilidae,account,55,Microdrosophila pleurolineata,,,,,,,ocr,machine,,,migrate,2026-11-13
@@ -4983,7 +4956,6 @@ ZYZS,clouse-2007-the-ants-of-micronesia-hymenoptera-formicida,mention,16 | 29 | 
 8FD68,iom-12-4-psychodidae,account,15,Telmatoscopus maculalus,,,,,,,text,machine,,,migrate,2026-11-13
 8FD68,iom-12-4-psychodidae,mention,3 | 15 | 17,Telmatoscopus maculalus,,,,,,,text,machine,,,migrate,2026-11-13
 8H3RM,iom-14-9-lauxaniidae,account,15,Homoneura carolinensis,PW | FM,Babeldaob | Malakal | Yap,,,,,text,machine,,,migrate,2026-11-13
-8H3RM,sasakawa-2009-insects-of-micronesia-volume-14-no-9-dipte,account,15,Homoneura carolinensis,PW | FM,Babeldaob | Malakal | Yap,,,,,text,machine,,,migrate,2026-11-13
 8HBY9,plazi-d0309e8b,checklist,,,GU,,,,,,plazi,,,,migrate,
 8HCJZ,plazi-d0309e8b,checklist,,,GU,,,,,,plazi,,,,migrate,
 8HCL8,plazi-d0309e8b,checklist,,,GU,,,,,,plazi,,,,migrate,
@@ -5312,7 +5284,6 @@ ZYZS,clouse-2007-the-ants-of-micronesia-hymenoptera-formicida,mention,16 | 29 | 
 93RNS,schreiner-nafus-1997-butterflies-of-micronesia,mention,27 | 37 | 40,Vagrans egista,,,,,,,text,machine,,,migrate,2026-11-13
 93XXY,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,account,5 | 6,Perigea illecta,GU,Guam,,,1911,,text,machine,,,ingest-literature,2026-12-03
 93XXY,plazi-058b438a,checklist,,,GU,,,,,,plazi,,,,migrate,
-93YLZ,acythopias-cocciniae-guam,mention,2,Diaphania indica,,,,,,,text,machine,,,migrate,2026-11-13
 93YLZ,bamba-2009-studies-on-the-biology-host-specificity-and-f,mention,2,Diaphania indica,,,,,,,text,machine,,,migrate,2026-11-13
 93YLZ,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,account,19 | 20,Margaronia indica,GU,Guam,,,1936,,text,machine,,,ingest-literature,2026-12-03
 93YLZ,crop-pests-micronesia,checklist,,,PW,Palau,,,,,checklist,,,,migrate,
@@ -5507,7 +5478,7 @@ BXZT5,plazi-60161840,checklist,,,,,,,,,plazi,,,,migrate,
 BY247,plazi-607dcc60,checklist,,,GU,,,,,,plazi,,,,migrate,
 BY2GL,plazi-7b960500,checklist,,,GU,,,,,,plazi,,,,migrate,
 BY2KM,plazi-e7ce9dca,checklist,,,GU,,,,,,plazi,,,,migrate,
-BY2WD,sasakawa-2017-insects-of-micronesia-volume-14-no-10-dipt,checklist,,,,,,,,,plazi,,,,migrate,
+BY2WD,iom-14-10-lauxaniidae-part-2,checklist,,,,,,,,,plazi,,,,migrate,
 BY2ZT,plazi-7b960500,checklist,,,GU,,,,,,plazi,,,,migrate,
 BY2ZV,plazi-7b960500,checklist,,,GU,,,,,,plazi,,,,migrate,
 BY3DT,plazi-607dcc60,checklist,,,GU,,,,,,plazi,,,,migrate,
@@ -5521,11 +5492,11 @@ BY4CC,plazi-60161840,checklist,,,,,,,,,plazi,,,,migrate,
 BY4GF,plazi-607dcc60,checklist,,,GU,,,,,,plazi,,,,migrate,
 BY4JS,plazi-3efb1a4f,checklist,,,GU,,,,,,plazi,,,,migrate,
 BY4K5,plazi-7b960500,checklist,,,GU,,,,,,plazi,,,,migrate,
-BY4XL,sasakawa-2017-insects-of-micronesia-volume-14-no-10-dipt,checklist,,,,,,,,,plazi,,,,migrate,
+BY4XL,iom-14-10-lauxaniidae-part-2,checklist,,,,,,,,,plazi,,,,migrate,
 BY5H5,plazi-7b960500,checklist,,,GU,,,,,,plazi,,,,migrate,
 BY8S7,plazi-7b960500,checklist,,,GU,,,,,,plazi,,,,migrate,
 BYD32,iom-14-7-hippoboscidae-streblidae,account,12,Olfersia ardeae,FM,Pohnpei,,,,,text,machine,,,migrate,2026-11-13
-BYG8P,sasakawa-2017-insects-of-micronesia-volume-14-no-10-dipt,checklist,,,,,,,,,plazi,,,,migrate,
+BYG8P,iom-14-10-lauxaniidae-part-2,checklist,,,,,,,,,plazi,,,,migrate,
 BYH88,plazi-7b960500,checklist,,,GU,,,,,,plazi,,,,migrate,
 BYKDX,plazi-7b960500,checklist,,,GU,,,,,,plazi,,,,migrate,
 BYPYP,plazi-607dcc60,checklist,,,GU,,,,,,plazi,,,,migrate,
@@ -6507,8 +6478,6 @@ TW45N,iom-16-4-nitidulidae,mention,3,Urophorus humeralis,,,,,,,text,machine,,,mi
 TW45N,swezey-1942-misc-coleoptera-guam,account,6,Nitidula humeralis,GU,Guam,,,,,text,machine,,,migrate,2026-11-13
 TW45N,swezey-1942-misc-coleoptera-guam,checklist,,,GU,,,,,,plazi,,,,migrate,
 TW45N,swezey-1942-misc-coleoptera-guam,mention,6,Nitidula humeralis,,,,,,,text,machine,,,migrate,2026-11-13
-TWF2J,acythopias-cocciniae-guam,account,2,Bactrocera cucurbitae,GU,Guam,,,,,text,machine,,,migrate,2026-11-13
-TWF2J,acythopias-cocciniae-guam,mention,2,Bactrocera cucurbitae,,,,,,,text,machine,,,migrate,2026-11-13
 TWF2J,bamba-2009-studies-on-the-biology-host-specificity-and-f,account,2,Bactrocera cucurbitae,GU,Guam,,,,,text,machine,,,migrate,2026-11-13
 TWF2J,bamba-2009-studies-on-the-biology-host-specificity-and-f,mention,2,Bactrocera cucurbitae,,,,,,,text,machine,,,migrate,2026-11-13
 TWF2J,bishop-bulletin-189-some-miscellaneous-diptera-of-guam-p,account,5,Dacus cucurbitae,GU,Guam,introduced,GU,1936,5,text,machine,,,ingest-literature,2026-12-03
