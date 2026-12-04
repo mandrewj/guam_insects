@@ -79,9 +79,18 @@ in the text, dissection plates only).
    Species recorded from Guam get a black circle (●) after the name automatically, from the
    portal's records (GBIF, iNaturalist, literature, editors' tags), genera when any species is;
    a name the portal lacks is marked with `"guam": true` when the paper records it from Guam.
-   For a long file, a short Python builder that resolves printed names against the portal
-   (names, aliases, figures by taxon) and writes the JSON is less error-prone than writing the
-   JSON by hand.
+   For a long file, write a short Python builder (in the scratchpad, from the repository root)
+   instead of the JSON by hand, with the helpers in `keys/`:
+   - `keys/keytext.py <text.txt> -1` lists the key headings in a `key pages` dump with their
+     line ranges; `keytext.py <text.txt> a b` prints keys a to b, leaders cleaned;
+   - `keys/show.sh <text.txt> START END <family id> [genus]` (wrapping `keys/draft.py`) drafts
+     the couplets from those lines: numbers, `from`, endings and names matched to the portal,
+     for checking and translating by hand;
+   - `keys/kb.py`: `Book(family_id, doc_id)` resolves printed names (`b.t(name)`, `b.sp(epithet)`
+     with `b.genus`; `b.alias` maps old combinations to the portal's names), collects figures
+     (`b.fig`) and keys (`b.key`), and `b.write(path, ...)` writes the file and lists the names
+     the portal lacks; `L(text, end, figs=...)` and `C(n, lead, lead, from)` build leads and
+     couplets.
 6. **Check.** `uv run guaminsects key check keys/<doc_id>/key.json`. Fix every
    error. Each warning is a taxon the portal has that a key does not reach. Explain it in an
    `issues` note or in `notes`, or make the lead reach it if you mismatched a name.
