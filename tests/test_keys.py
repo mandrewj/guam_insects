@@ -97,10 +97,10 @@ def test_build_writes_a_word_document(ds, private):
     cells = "\n".join(c.text for t in doc.tables for r in t.rows for c in r.cells)
     assert "Translated from the German" in body
     assert "Page 3 is missing from the scan." in body
-    assert "Oryctini: Oryctes → Key 2" in body
+    assert f"Oryctini: Oryctes {spec.GUAM_MARK} → Key 2" in body
     assert "Oryctes rhinoceros" in body and "as Scarabaeus rhinoceros" in body
     assert "Issues: O. marianus is not keyed." in body
-    assert "Fig. 1. Oryctes gigas: habitus" in cells
+    assert f"Fig. 1. Oryctes gigas {spec.GUAM_MARK}: habitus" in cells
     assert len(doc.inline_shapes) == 1
 
 
@@ -122,3 +122,15 @@ def test_key_pages_are_found():
           "   Halsschild schmal .......... dybasi\n2 (1). Gross .......... gossi"
     found = pages.find([_page(1, "190", key), _page(2, "191", "Prose only, no key here.")])
     assert [f["page"] for f in found] == [1]
+
+
+def test_taxa_recorded_from_guam_are_marked(ds, private):
+    names = spec.Names(ds)
+    assert {"ORRHI", "ORGIG", "ORYCT", "CALIS"} <= names.guam      # records, literature, parents
+    assert "gbif:777" not in names.guam                             # Palau only
+    assert names.on_guam({"taxon": "gbif:2080570"})                 # a synonym of ORRHI
+    assert names.on_guam({"name": "Oryctes sp. A", "guam": True})
+    body = "\n".join(p.text for p in Document(str(word.build(ds, KEY))).paragraphs)
+    assert f"Oryctes gigas {spec.GUAM_MARK}" in body
+    assert f"Oryctes sp. A {spec.GUAM_MARK}" not in body
+    assert "recorded from Guam" in body

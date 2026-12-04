@@ -16,10 +16,11 @@ from docx.oxml.ns import qn
 from docx.shared import Inches, Pt, RGBColor
 from PIL import Image
 
-from .spec import Names, label, out_dir
+from .spec import GUAM_MARK, Names, label, out_dir
 
 FONT = "Georgia"
 GREY = RGBColor(0x55, 0x55, 0x55)
+BLUE = RGBColor(0x1F, 0x3A, 0x5F)
 TEXT_WIDTH = 6.5           # inches: Letter with 1-inch margins
 HANG = 0.55                # the couplet number column
 PLATE_COLS = 3
@@ -43,6 +44,8 @@ def _target(names: Names, key: dict, lead: dict) -> str:
     parts = [lead["tribe"]] if lead.get("tribe") else []
     if "taxon" in lead or "name" in lead:
         parts = [": ".join(parts + [label(names, lead)[0]])]
+        if names.on_guam(lead):
+            parts.append(GUAM_MARK)
     if "key" in lead:
         parts.append(f"\u2192 Key {lead['key']}")
     return " ".join(parts)
@@ -112,6 +115,10 @@ def _setup(doc: Document, title: str):
     _field(foot, "PAGE")
 
 
+def _mark(p, size=10):
+    _font(p.add_run(" " + GUAM_MARK), size, bold=False, color=BLUE)
+
+
 def _name_runs(p, shown: str, italic: bool, note: str, size=10, bold=True):
     _font(p.add_run(shown), size, italic=italic, bold=bold)
     if note:
@@ -156,6 +163,8 @@ def _lead(doc, names: Names, key: dict, couplet: dict, lead: dict, first: bool, 
     if "taxon" in lead or "name" in lead:
         shown, italic, note = label(names, lead)
         _name_runs(p, shown, italic, "")
+        if names.on_guam(lead):
+            _mark(p)
     if "key" in lead:
         _font(p.add_run((" \u2192 " if ("taxon" in lead or "name" in lead or "tribe" in lead) else "")
                         + f"Key {lead['key']}"), 10, bold=True)
@@ -203,6 +212,8 @@ def _plate(doc, names: Names, spec: dict, fig_ids: list[str], base: Path):
             ref = {"taxon": f["taxon"], "as": f.get("as", "")} if f.get("taxon") else {"name": f["name"]}
             shown, italic, note = label(names, ref)
             _name_runs(cap, shown, italic, note, size=8, bold=False)
+            if names.on_guam({**ref, "guam": f.get("guam")}):
+                _mark(cap, 8)
             if f.get("caption"):
                 _font(cap.add_run(": " + f["caption"]), 8)
         elif f.get("caption"):
@@ -235,6 +246,8 @@ def build(ds, spec: dict, target: Path | None = None, pdf: bool = False) -> Path
         "Couplet numbers are the original’s, with the couplet that leads to each in "
         "brackets. Figures are cropped from the original and gathered after each key.",
         "Page references give the printed page and, in brackets, the page of the PDF.",
+        GUAM_MARK + " after a name: recorded from Guam (in the portal's GBIF, iNaturalist, "
+        "literature or editors' records; for a genus or tribe, at least one of its species).",
     ):
         q = doc.add_paragraph()
         q.paragraph_format.space_after = Pt(4)

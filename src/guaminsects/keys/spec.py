@@ -6,6 +6,8 @@ from pathlib import Path
 
 from .. import config
 
+GUAM = "GU"
+GUAM_MARK = "\u25cf"       # a black circle after the name
 ITALIC_RANKS = {"genus", "subgenus", "species", "subspecies", "variety", "form"}
 
 
@@ -26,7 +28,8 @@ def load(path: Path) -> dict:
 
 
 class Names:
-    """Taxon ids -> the portal's current name, rank and parent (synonyms followed)."""
+    """Taxon ids -> the portal's current name, rank and parent (synonyms followed), and which
+    taxa are recorded from Guam."""
 
     def __init__(self, ds):
         self.rows = {r["id"]: r for r in ds["taxa"]}
@@ -34,6 +37,35 @@ class Names:
         for r in ds["taxa"]:
             if r["status"] != "synonym" and r["hidden"] != "yes":
                 self.kids.setdefault(r["parent_id"], []).append(r)
+        self.guam = self._guam(ds)
+
+    def _guam(self, ds) -> set[str]:
+        """Accepted ids recorded from Guam, as the site counts it (GBIF and iNaturalist records,
+        literature records other than mentions, editors' 'present' tags), with their parents:
+        a genus is marked when any of its species is."""
+        from .. import geo
+        seen = set()
+        for r in ds["records"]:
+            if r["area"] == GUAM and r["source"] in ("gbif", "inat") and int(r["records"] or 0):
+                seen.add(r["taxon_id"])
+        for r in ds["literature"]:
+            if r["kind"] != "mention" and GUAM in [a.strip() for a in r["areas"].split("|")]:
+                seen.add(r["taxon_id"])
+        for r in ds["distribution"]:
+            if (r["status"] or "present") == "present" and geo.place_area(r["place"]) == GUAM:
+                seen.add(r["taxon_id"])
+        out: set[str] = set()
+        for tid in seen:
+            out.update(self.lineage(tid))
+        return out
+
+    def on_guam(self, lead: dict) -> bool:
+        """A lead or figure's taxon is recorded from Guam (a name the portal lacks: when the key
+        file says so, from the paper's localities)."""
+        if "taxon" in lead:
+            r = self.accepted(lead["taxon"])
+            return bool(r and r["id"] in self.guam)
+        return bool(lead.get("guam"))
 
     def accepted(self, tid: str) -> dict | None:
         r = self.rows.get(tid)
