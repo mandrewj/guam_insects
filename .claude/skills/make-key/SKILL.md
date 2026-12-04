@@ -7,7 +7,11 @@ description: Turn the identification keys in one paper of the literature library
 
 You read and translate; `uv run guaminsects key ...` does everything deterministic. The template
 run is IOM 17-3 (Kulzer 1957, Tenebrionidae, German):
-`private.nosync/keys/iom-17-3-tenebrionidae/key.json`. Read it before writing a new key file.
+`private.nosync/keys/iom-17-3-tenebrionidae/key.json`. Read it before writing a new key file. Other finished examples, one per kind of problem:
+Carabidae (IOM 15-1, lead-numbered couplets), Curculionidae (`plazi-d0309e8b`: two papers in one
+document, `doc_id` on keys and figures), Cerambycidae (IOM 17-2, many old combinations),
+Elateridae (IOM 16-1, lost pages, a three-lead couplet), Coccinellidae (IOM 16-5, keys set inline
+in the text, dissection plates only).
 
 ## Rules that never bend
 
@@ -29,16 +33,28 @@ run is IOM 17-3 (Kulzer 1957, Tenebrionidae, German):
    leads, merges columns and garbles names. Where a couplet looks wrong (one lead, numbers that
    do not chain), look at the page image (`private.nosync/keys/<doc_id>/figures/pages/pNNN.png`,
    rendered by step 3; crop it with PIL and read the crop) before calling it an error of the
-   original.
+   original. Not every key has a heading: grep the text for "following key", "separated as
+   follows" and "may be separated" too. `key pages` without `--pages` prints only the first
+   pages: give the whole range.
 3. **Crop the figures.** `uv run guaminsects key figures <doc_id>` writes every figure, whole and
    per panel, with `figures.json` and a `*-check.png` overlay. Look at the overlays (a contact
    sheet is quickest): the panel letters are a guess in reading order. Match them to the
-   captions, and drop false figures (tables, ornaments).
+   captions, and drop false figures (tables, ornaments). Scans without a text layer are read
+   with Tesseract. Tissue guards and show-through make blank pages: plates may be on alternate
+   pages. Where the panels are detected wrongly, use the whole figure with `crop`
+   [x0, y0, x1, y1] (fractions) per panel. A plate with figures of several taxa can be shown
+   whole once (`label` "1–10", the caption naming each).
 4. **Match the names.** For each name in the keys, find the portal's taxon:
    `dataset/taxa.csv` (follow `accepted_id` for synonyms) and the document's rows in
    `dataset/literature.csv` (`name_printed` -> `taxon_id`). Use the id even when it is a
    synonym; the build shows the current name with "as <printed name>" under it. A taxon the portal
-   lacks is a `name` (shown as printed). A rank the portal does not keep (a tribe) is a `tribe`.
+   lacks is a `name` (shown as printed). A rank the portal does not keep (a tribe, a subfamily)
+   is a `tribe` before the taxon, or a `name` alone. `private.nosync/keys/portal_names.py
+   <family id>` lists the portal's genera and species under a family, synonyms with "= accepted"
+   and a G for those recorded from Guam. An old combination the portal lacks (the paper's genus
+   since split or moved) is resolved by hand to the current name and given `as` the printed
+   name. Check that a synonym's accepted name is really in the family: a wrong match elsewhere
+   is a portal problem to report.
 5. **Write the key file** `private.nosync/keys/<doc_id>/key.json` (format:
    `src/guaminsects/keys/__init__.py`):
    - one entry per key, in the paper's order, with `pages` (printed) and `pdf_pages`;
@@ -46,7 +62,11 @@ run is IOM 17-3 (Kulzer 1957, Tenebrionidae, German):
      English (morphological terms as a coleopterist would write them; OCR errors fixed; sizes,
      localities and subgenus remarks kept);
    - a lead to another key in the file uses `key`; a couplet on a lost page goes in `missing`;
-     a couplet the original gives with one lead is `incomplete`;
+     a couplet the original gives with one lead is `incomplete`; a couplet may have three leads
+     where the original does; keys written as numbered leads ("1 (4)") are rewritten as
+     couplets, the original numbers kept in the text where the paper cites them;
+   - a key from another document joins the file with its own `doc_id` (and `short_source`);
+     its figures carry the same `doc_id`, and `label` where the figure ids would clash;
    - `figs` on the leads whose taxon a figure shows; `figures` with a short English caption
      ("habitus", "head and pronotum"), the taxon and the page;
    - `issues` per key, one or two short sentences: the portal's species the key misses
@@ -56,6 +76,12 @@ run is IOM 17-3 (Kulzer 1957, Tenebrionidae, German):
      portal the paper does not treat, portal problems found (duplicates, empty genera);
    - `group` (the family) and `ranks: ["genus"]` on the file, and `group` and `rank` on each
      species key.
+   Species recorded from Guam get a black circle (●) after the name automatically, from the
+   portal's records (GBIF, iNaturalist, literature, editors' tags), genera when any species is;
+   a name the portal lacks is marked with `"guam": true` when the paper records it from Guam.
+   For a long file, a short Python builder that resolves printed names against the portal
+   (names, aliases, figures by taxon) and writes the JSON is less error-prone than writing the
+   JSON by hand.
 6. **Check.** `uv run guaminsects key check private.nosync/keys/<doc_id>/key.json`. Fix every
    error. Each warning is a taxon the portal has that a key does not reach. Explain it in an
    `issues` note or in `notes`, or make the lead reach it if you mismatched a name.
@@ -63,6 +89,9 @@ run is IOM 17-3 (Kulzer 1957, Tenebrionidae, German):
    writes the .docx and a PDF preview (LibreOffice, else Microsoft Word through AppleScript).
    Render the PDF (`pdftoppm -r 110 -png`), look at every page, and fix what does not print
    cleanly: names in the margin, a heading alone at a page foot, a plate split badly.
+   `private.nosync/keys/preview.sh <key.json> <sheet.png>` does the build (closing open Word
+   documents first), prints the page count and writes a contact sheet of all pages; look at the
+   sheet, then at single pages where something looks wrong.
 8. **Report** to the user: the .docx path, the keys and couplets, the document's problems
    (missing pages, untreated groups), the portal problems found, and what the user might do
    next (for instance /ingest-literature for accounts the portal has not linked). Commit only
