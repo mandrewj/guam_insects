@@ -51,6 +51,8 @@ uv run guaminsects match --unplaced      # place names in review/unplaced from t
 uv run python ops/compare_records.py     # records vs the pipeline-v1 baseline (Phase 2 proof)
 uv run guaminsects key find|pages|figures|check|build ...   # /make-key: a paper's keys -> a Word
 #   document (translated, portal names, cropped figures); private study only, keys/
+uv run guaminsects checklist [--group Coleoptera] [--family F] [--pdf]   # species recorded from the
+#   Marianas as a printable Word checklist (Guam marked, literature names and citations), checklists/
 ```
 
 The dataset (`dataset/README.md` lists every column; `src/guaminsects/schema.py` declares them):
@@ -274,7 +276,7 @@ The old pipeline is the tag `pipeline-v1`; `data.nosync/guam-pipeline-v1.sqlite`
    entobase's extension fact sheets (`../entobase/CLAUDE.md` rule 13).
 5. **BugGuide content carries `ai-train=no`.** Show it with attribution; never use it as
    training or fine-tuning data.
-6. **Never commit** `literature/`, `keys/`, `private.nosync/`, `data.nosync/`, `data/`, `pdfs/`, built
+6. **Never commit** `literature/`, `keys/`, `checklists/`, `private.nosync/`, `data.nosync/`, `data/`, `pdfs/`, built
    site output (`site.nosync/`), or tokens. `dataset/` and `media/thumbs/` are committed: the repo
    is **public**, so anything committed is published. Commit and push after each change set, with
    the trailer

@@ -18,3 +18,5 @@ __pycache__/
 /exports/
 # make-key output: private study (the sources are in copyright); iCloud backs it up, git never holds it
 /keys/
+# checklist output (guaminsects checklist); iCloud backs it up
+/checklists/

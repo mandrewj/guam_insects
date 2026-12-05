@@ -13,6 +13,8 @@
     lit add|cite|pages|scan|apply   the literature tool (the /ingest-literature skill drives it)
     key find|pages|figures|check|build   identification keys -> a Word document (the /make-key
                            skill drives it; everything stays in keys/)
+    checklist [--group G] [--family F] [--pdf]   the species of a group recorded from the
+                           Marianas as a printable Word checklist (checklists/)
 """
 
 import argparse
@@ -309,6 +311,20 @@ def cmd_plazi(args) -> int:
     return 0
 
 
+def cmd_checklist(args) -> int:
+    """checklist: the species of a group recorded from the Mariana Islands as a printable Word
+    document (and a PDF with --pdf), in checklists/."""
+    from . import checklist, dataset
+
+    try:
+        out = checklist.build(dataset.load(), args.group, args.family, pdf=args.pdf)
+    except ValueError as e:
+        print(e, file=sys.stderr)
+        return 1
+    print(out)
+    return 0
+
+
 def cmd_key(args) -> int:
     """key find|pages|figures|check|build: an identification key from a paper as a printable
     Word document (run by the /make-key skill; output stays in keys/)."""
@@ -434,6 +450,11 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--pages", help="pages: PDF pages a-b (default 1-3); figures: only these")
     p.add_argument("--pdf", action="store_true", help="build: also a PDF preview (LibreOffice)")
     p.set_defaults(func=cmd_key)
+    p = sub.add_parser("checklist", help=cmd_checklist.__doc__)
+    p.add_argument("--group", default="Coleoptera", help="the taxon to list (default Coleoptera)")
+    p.add_argument("--family", help="only this family (a draft to review the format)")
+    p.add_argument("--pdf", action="store_true", help="also a PDF (LibreOffice or Word)")
+    p.set_defaults(func=cmd_checklist)
     args = ap.parse_args(argv)
     return args.func(args)
 
