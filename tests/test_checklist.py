@@ -22,9 +22,8 @@ def test_same_author_year_gets_letters():
     assert out == {"b": "Kaszab 1955a", "a": "Kaszab 1955b"}
 
 
-def test_placeholder_documents_fold_into_the_library_copy():
-    docs = {d["doc_id"]: d for d in (
-        doc("iom-17-3", "Kulzer, H", "1957"),
-        doc("kulzer-1957", "Kulzer", "1957", file="", title="Kulzer 1957 (full citation to be added)"),
-        doc("bremer-2014", "Bremer", "2014", file="", title="Bremer 2014 (full citation to be added)"))}
-    assert checklist._stubs(docs) == {"kulzer-1957": "iom-17-3"}
+def test_every_superfamily_has_one_place():
+    for name, cls in checklist.CLASSIFICATIONS.items():
+        sfs = [sf for _, group in cls["order"] for sf in group]
+        assert len(sfs) == len(set(sfs)), name
+        assert set(cls["families"].values()) <= set(sfs), name

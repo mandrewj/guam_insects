@@ -249,7 +249,7 @@ BQHP,viraktamath-2002-alien-invasive-insect-and-mite-pests-an,mention,1 | 5 | 6 
 BQQ5,crop-pests-micronesia,checklist,,,,,,,,,checklist,,,,migrate,
 BQQ5,plazi-9c8d5683,checklist,,,GU,,,,,,plazi,,,,migrate,
 BR2P,crop-pests-micronesia,checklist,,,,,,,,,checklist,,,,migrate,
-BR2P,nafus-1989-biological-control-activities-in-the-mariana,account,12,Aleurothrixus ftoccosus,,,,,,,text,machine,,,migrate,2026-11-13
+BR2P,nafus-1989-biological-control-activities-in-the-mariana,account,12,Aleurothrixus floccosus,,,,,,,text,machine,,,migrate,2026-11-13
 BR2P,uog-pest-sheet-woolly-whitefly,mention,1,Aleurothrixus floccosus,,,,,,,ocr,machine,,,migrate,2026-11-13
 BW8R,iom-12-6-mycetophilidae,account,23,Allodia sabroskyi,,,,,,,text,machine,,,migrate,2026-11-13
 BW8R,iom-12-6-mycetophilidae,mention,3 | 4 | 22 | 23,Allodia sabroskyi,,,,,,,text,machine,,,migrate,2026-11-13
@@ -562,7 +562,7 @@ M6M3,bishop-bulletin-189-notes-on-some-guam-chalcidoidea-p211,account,4,Blepyrus
 M6M3,plazi-2eb23bc8,checklist,,,GU,,,,,,plazi,,,,migrate,
 M6P5,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,account,14,Crambus malacellus,GU,Guam,,,,,text,machine,,,ingest-literature,2026-12-03
 M6P5,plazi-058b438a,checklist,,,GU,,,,,,plazi,,,,migrate,
-MMB4,swezey-1942-misc-coleoptera-guam,account,13,Bostrichus capuc-inus,GU,Guam,,,,,text,machine,,,migrate,2026-11-13
+MMB4,swezey-1942-misc-coleoptera-guam,account,13,Bostrichus capucinus,GU,Guam,,,,,text,machine,,,migrate,2026-11-13
 MMF6,iom-18-1-platypodidae-scolytidae,account,70,Xyleborus testaceus,,,,,,,ocr,machine,,,migrate,2026-11-13
 MMF6,iom-18-1-platypodidae-scolytidae,mention,70,Xyleborus testaceus,,,,,,,ocr,machine,,,migrate,2026-11-13
 MMF6,plazi-c79684a6,checklist,,,GU,,,,,,plazi,,,,migrate,
@@ -681,7 +681,7 @@ RVM8,plazi-9298158c,checklist,,,GU,,,,,,plazi,,,,migrate,
 RVM8,schreiner-nafus-1997-butterflies-of-micronesia,mention,11 | 17 | 31 | 39,Catopsilia pomona,,,,,,,text,machine,,,migrate,2026-11-13
 S54Q,iom-6-3-fulgoroidea,account,73,Phyllodinus granulinervis,,,,,,,text,machine,,,migrate,2026-11-13
 S54Q,iom-6-3-fulgoroidea,mention,73,Phyllodinus granulinervis,,,,,,,text,machine,,,migrate,2026-11-13
-S54Q,iom-6-8-fulgoroidea-suppl,account,9,Delphax granulineruis,FM,Ulithi,,,,,text,machine,,,migrate,2026-11-13
+S54Q,iom-6-8-fulgoroidea-suppl,account,9,Delphax granulinervis,FM,Ulithi,,,,,text,machine,,,migrate,2026-11-13
 S54W,iom-6-3-fulgoroidea,account,73,Phyllodinus nigromaculosus,FM,Yap,,,,,text,machine,,,migrate,2026-11-13
 S54W,iom-6-3-fulgoroidea,mention,73,Phyllodinus nigromaculosus,,,,,,,text,machine,,,migrate,2026-11-13
 S54W,iom-6-8-fulgoroidea-suppl,account,10,Phyllodinus nigromaculosus,,,,,,,text,machine,,,migrate,2026-11-13
@@ -2351,7 +2351,7 @@ ZYZS,clouse-2007-the-ants-of-micronesia-hymenoptera-formicida,mention,16 | 29 | 
 4HYWG,nafus-1989-biological-control-activities-in-the-mariana,mention,15,Pinnaspis buxi,,,,,,,text,machine,,,migrate,2026-11-13
 4HYWG,swezey-1942-misc-coleoptera-guam,mention,12,Pinnaspis buxi,,,,,,,text,machine,,,migrate,2026-11-13
 4HYYT,crop-pests-micronesia,checklist,,,PW | FM,Chuuk | Palau | Pohnpei | Yap,,,,,checklist,,,,migrate,
-4HYYT,iom-6-7-coccoidea,account,179,Hemichionaspis minor strachant,MP | PW | FM | MH,Ebon | Koror | Namdrik | Pohnpei | Rota,,,,,text,machine,,,migrate,2026-11-13
+4HYYT,iom-6-7-coccoidea,account,179,Hemichionaspis minor strachani,MP | PW | FM | MH,Ebon | Koror | Namdrik | Pohnpei | Rota,,,,,text,machine,,,migrate,2026-11-13
 4HYYT,iom-6-7-coccoidea,mention,179 | 180,Pinnaspis strachani,,,,,,,ocr,machine,,,migrate,2026-11-13
 4HYYT,nafus-1991-movement-of-new-insects-into-the-carolines-an,account,4,Pinnaspis strachani,,,,,,,text,machine,,,migrate,2026-11-13
 4HYYT,nafus-1991-movement-of-new-insects-into-the-carolines-an,mention,4,Pinnaspis strachani,,,,,,,text,machine,,,migrate,2026-11-13
@@ -3204,8 +3204,8 @@ ZYZS,clouse-2007-the-ants-of-micronesia-hymenoptera-formicida,mention,16 | 29 | 
 5VKZ6,iom-6-7-coccoidea,account,30,Antonina graminis,GU | MP | PW | FM,Chuuk | Guam | Koror | Saipan,,,,,ocr,machine,,,migrate,2026-11-13
 5VKZ6,iom-6-7-coccoidea,mention,9 | 30,Antonina graminis,,,,,,,ocr,machine,,,migrate,2026-11-13
 5VL5H,crop-pests-micronesia,checklist,,,,,,,,,checklist,,,,migrate,
-5VL5H,iom-6-7-coccoidea,account,133,Aspidiotus aurantit,GU | MP | PW | FM,Chuuk | Guam | Palau | Rota | Saipan,,,,,ocr,machine,,,migrate,2026-11-13
-5VL5H,iom-6-7-coccoidea,mention,131 | 133,Aspidiotus aurantit,,,,,,,ocr,machine,,,migrate,2026-11-13
+5VL5H,iom-6-7-coccoidea,account,133,Aspidiotus aurantii,GU | MP | PW | FM,Chuuk | Guam | Palau | Rota | Saipan,,,,,ocr,machine,,,migrate,2026-11-13
+5VL5H,iom-6-7-coccoidea,mention,131 | 133,Aspidiotus aurantii,,,,,,,ocr,machine,,,migrate,2026-11-13
 5VLPG,miller-2002-aphid-parasitoids-hymenoptera-aphidiidae-on,account,4 | 6 | 8,Aphis spiraecola,GU,Guam,,,,,text,machine,,,migrate,2026-11-13
 5VLPG,miller-2002-aphid-parasitoids-hymenoptera-aphidiidae-on,mention,4 | 6 | 8 | 10,Aphis spiraecola,,,,,,,text,machine,,,migrate,2026-11-13
 5VLPG,pike-2000-aphid-fauna-hemiptera-aphididae-and-associated,mention,1 | 12 | 17 | 19 | 20 | 25 | 27 | 28,Aphis spiraecola,,,,,,,text,machine,,,migrate,2026-11-13
@@ -4639,7 +4639,7 @@ ZYZS,clouse-2007-the-ants-of-micronesia-hymenoptera-formicida,mention,16 | 29 | 
 7BB6C,iom-13-5-syrphidae,mention,2 | 27 | 28 | 29,Syritta orientalis,,,,,,,text,machine,,,migrate,2026-11-13
 7BD9H,iom-13-3-tabanidae,account,1,Tabanus palauensis,,,,,,,text,machine,,,migrate,2026-11-13
 7BD9H,iom-13-3-tabanidae,mention,1,Tabanus palauensis,,,,,,,text,machine,,,migrate,2026-11-13
-7BG5T,iom-15-1-carabidae-incl-cicindelinae,account,17,Tachys lutcus,MP,Saipan,,,,,text,machine,,,migrate,2026-11-13
+7BG5T,iom-15-1-carabidae-incl-cicindelinae,account,17,Tachys luscus,MP,Saipan,,,,,text,machine,,,migrate,2026-11-13
 7BG5X,iom-15-1-carabidae-incl-cicindelinae,account,14,Tachys fasciatus,PW | FM,Palau | Yap,,,,,text,editor,M. Andrew Johnston,2026-11-14,migrate,2026-11-13
 7BG5X,iom-15-1-carabidae-incl-cicindelinae,mention,4 | 14,Tachys fasciatus,,,,,,,text,editor,M. Andrew Johnston,2026-11-14,migrate,2026-11-13
 7BLKY,schreiner-nafus-1997-butterflies-of-micronesia,account,13 | 29,Taractrocera ziclea,GU | MP | PW | FM,Guam | Koror | Kosrae | Palau | Rota | Saipan | Tinian | Yap,,,,,text,machine,,,migrate,2026-11-13
@@ -5012,7 +5012,7 @@ ZYZS,clouse-2007-the-ants-of-micronesia-hymenoptera-formicida,mention,16 | 29 | 
 8HSQN,plazi-d0309e8b,checklist,,,GU,,,,,,plazi,,,,migrate,
 8HSV6,plazi-c79684a6,checklist,,,GU,,,,,,plazi,,,,migrate,
 8HV9G,iom-6-5-cicadellidae,mention,101,Balclutha incisa,,,,,,,text,machine,,,migrate,2026-11-13
-8HV9G,iom-6-9-cicadellidae-suppl,account,21,Gnathodus ineisus,,,,,,,text,machine,,,migrate,2026-11-13
+8HV9G,iom-6-9-cicadellidae-suppl,account,21,Gnathodus incisus,,,,,,,text,machine,,,migrate,2026-11-13
 8HV9G,iom-6-9-cicadellidae-suppl,mention,21 | 22,Balclutha incisa,,,,,,,text,machine,,,migrate,2026-11-13
 8HZTQ,evenhuis-et-al-2010-pagan-island,mention,58,Hypothenemus eruditus,,,,,,,text,machine,,,migrate,2026-11-13
 8HZTQ,iom-18-1-platypodidae-scolytidae,account,42,Hypothenemus eruditus,,,,,,,ocr,machine,,,migrate,2026-11-13
@@ -5516,7 +5516,7 @@ C4BW2,iom-12-2-bibionidae-scatopsidae,account,2,Plecia palauensis,,,,,,,text,mac
 C4BW2,iom-12-2-bibionidae-scatopsidae,mention,2,Plecia palauensis,,,,,,,text,machine,,,migrate,2026-11-13
 C6QCS,anon-et-al-9-idechiil-o-r-h-miller-k-s-pike-l-d-hansen-a,account,6 | 14,Cerataphis brasiliensis,GU | MP | PW | FM,Chuuk | Guam | Kosrae | Palau | Pohnpei | Rota | Saipan | Tinian | Yap,,,,,text,machine,,,migrate,2026-11-13
 C6QCS,anon-et-al-9-idechiil-o-r-h-miller-k-s-pike-l-d-hansen-a,mention,6 | 9 | 14 | 17 | 19,Cerataphis brasiliensis,,,,,,,text,machine,,,migrate,2026-11-13
-C6QCS,iom-6-2-aphididae,account,22,Ceratovacuna brasillensis,,,,,,,text,machine,,,migrate,2026-11-13
+C6QCS,iom-6-2-aphididae,account,22,Ceratovacuna brasiliensis,,,,,,,text,machine,,,migrate,2026-11-13
 C8JVW,iom-6-2-aphididae,account,18,Tetraneura akinire,GU,Guam,,,,,text,machine,,,migrate,2026-11-13
 C8RLK,plazi-2eb23bc8,checklist,,,GU,,,,,,plazi,,,,migrate,
 C8SB7,plazi-2eb23bc8,checklist,,,GU,,,,,,plazi,,,,migrate,
@@ -6542,8 +6542,8 @@ VDZXJ,bishop-bulletin-189-heteroptera-of-guam-p11-103,account,20,Pachybrachius n
 VDZXJ,iom-7-4-lygaeidae,account,27,Plociomerus nietneri,GU | PW,Guam | Koror | Ngeruktabel,,,,,text,machine,,,migrate,2026-11-13
 VDZXJ,iom-7-4-lygaeidae,mention,27,Plociomerus nietneri,,,,,,,text,machine,,,migrate,2026-11-13
 VDZXJ,plazi-e7ce9dca,checklist,,,GU,,,,,,plazi,,,,migrate,
-VF5CY,iom-1-introduction,account,190,Aphis medicaqinis,MP,Saipan,,,,,text,machine,,,migrate,2026-11-13
-VF5CY,iom-1-introduction,mention,190,Aphis medicaqinis,,,,,,,text,machine,,,migrate,2026-11-13
+VF5CY,iom-1-introduction,account,190,Aphis medicaginis,MP,Saipan,,,,,text,machine,,,migrate,2026-11-13
+VF5CY,iom-1-introduction,mention,190,Aphis medicaginis,,,,,,,text,machine,,,migrate,2026-11-13
 VF5CY,iom-6-2-aphididae,account,10,Aphis medicaginis,FM | MH,Majuro | Namdrik | Woleai | Yap,,,,,text,machine,,,migrate,2026-11-13
 VF5CY,iom-6-2-aphididae,mention,2 | 10 | 12,Aphis medicaginis,,,,,,,text,machine,,,migrate,2026-11-13
 VF5CY,pike-2000-aphid-fauna-hemiptera-aphididae-and-associated,mention,6 | 7 | 8,Aphis medicaginis,,,,,,,text,machine,,,migrate,2026-11-13
@@ -6688,7 +6688,7 @@ name-820,muniappan-1980-biological-control-of-the-palau-coconut-b,account,1,Bron
 name-821,iom-17-1-chrysomelidae,account,47,Brontispa yoshinoi,PW | FM | MH,Chuuk | Jaluit | Likiep | Ngerekebesang | Palau,,,,,text,machine,,,migrate,2026-11-13
 name-846,iom-7-3-aradidae,account,9 | 16,Calisius araklai,GU | PW,Babeldaob | Guam | Palau,,,,,text,machine,,,migrate,2026-11-13
 name-880,iom-16-4-nitidulidae,account,17,Carpophilus frivolus,PW,Palau,,,,,text,machine,,,migrate,2026-11-13
-name-917,schreiner-1991-sources-of-new-insects-established-on-gua,account,4,Chaetocnema confmis,GU | MP | MH,Guam | Majuro | Saipan,introduced,GU,1986,4,text,machine,,,migrate,2026-11-13
+name-917,schreiner-1991-sources-of-new-insects-established-on-gua,account,4,Chaetocnema confinis,GU | MP | MH,Guam | Majuro | Saipan,introduced,GU,1986,4,text,machine,,,migrate,2026-11-13
 name-939,iom-7-3-aradidae,account,46,Chiastoplonia ponapensis,FM,Ngulu | Pohnpei,,,,,text,machine,,,migrate,2026-11-13
 name-940,iom-7-3-aradidae,account,46,Chiastoplonia pygmaea,FM | MH,Jaluit | Marshall Is. | Ngulu,,,,,text,machine,,,migrate,2026-11-13
 name-961,iom-15-1-carabidae-incl-cicindelinae,account,30,Chlaenius biguttatus,GU | PW,Guam | Koror | Palau,,,,,text,editor,M. Andrew Johnston,2026-11-15,migrate,2026-11-13

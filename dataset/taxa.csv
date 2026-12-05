@@ -1351,7 +1351,7 @@ IOG-154,,IOG-150,Species,Neodiploconus exilis,"van Zwaluwenburg, 1940",synonym,,
 6WFB,KV76N,,Genus,Prodrasterius,,accepted,,,unknown,,,,Elateroidea,,,yes,1162069,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-16,,,,,,M. Andrew Johnston,2026-11-16
 IOG-118,KV76N,,Genus,Propsephus,"Hyslop, 1921",accepted,,,introduced,editor,editor,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-15,,,,M. Andrew Johnston,2026-11-15,M. Andrew Johnston,2026-11-15
 IOG-119,IOG-118,,Species,Propsephus tongaensis,"(Candeze, 1878)",accepted,,,unknown,,,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-16,,,,M. Andrew Johnston,2026-11-15,M. Andrew Johnston,2026-11-16
-IOG-114,KV76N,,Genus,Rismethus,Fleutiaux 1947,accepted,,,unknown,,,,,,,no,4753691,,,,,,yes,M. Andrew Johnston,2026-11-15,,,,M. Andrew Johnston,2026-11-15,M. Andrew Johnston,2026-11-15
+IOG-114,KV76N,,Genus,Rismethus,"Fleutiaux, 1947",accepted,,,unknown,,,,,,,no,4753691,,,,,,yes,M. Andrew Johnston,2026-11-15,,,,M. Andrew Johnston,2026-11-15,M. Andrew Johnston,2026-12-05
 IOG-115,IOG-114,,Species,Rismethus scobinula,"(Candeze, 1857)",morphospecies,,,unknown,,,,,,,no,6714679,,,,,,yes,M. Andrew Johnston,2026-11-16,,,,M. Andrew Johnston,2026-11-15,M. Andrew Johnston,2026-11-16
 name-1995,,IOG-115,Species,Meristhus scobinula,"Candeze, 1857",synonym,,,introduced,editor,editor,,Elateroidea,Agrypninae,Agrypnini,no,,curated merge,Not in the Catalogue of Life,,,,yes,M. Andrew Johnston,2026-11-15,,,,,,M. Andrew Johnston,2026-11-15
 SX4YG,KV76N,,Genus,Simodactylus,"Candèze, 1859",accepted,,,native,editor,editor,,Elateroidea,Elaterinae,Physorhinini,yes,1162036,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-15,,,,,,M. Andrew Johnston,2026-11-15
@@ -1963,7 +1963,7 @@ DDMH5,KVV3T,,Genus,Stenosis,"Herbst, 1799",accepted,,,unknown,,,,Tenebrionoidea,
 name-2855,DDMH5,,Species,Stenosis carinata,,accepted,,,unknown,,,,Tenebrionoidea,Pimeliinae,Stenosini,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,,,,,,
 DDMPL,KVV3T,,Genus,Strongylium,"W. Kirby, 1819",accepted,,,unknown,,,,Tenebrionoidea,Stenochiinae,Stenochiini,yes,3262018,Catalogue of Life,,,,,,,,,,,,,,
 gbif:3262018,,DDMPL,Genus,Strongylium,"Kirby, 1819",synonym,,,,,,,,,,no,,"same name, other author",,GBIF Backbone,,,,,,,,,,,,
-V4R65,DDMPL,,Species,Strongylium cultellatum,"MÌ_klin, 1867",accepted,Darkling beetle,,unknown,,,,Tenebrionoidea,Stenochiinae,Stenochiini,yes,7345911,Catalogue of Life,,,,,,,,,,,,,,
+V4R65,DDMPL,,Species,Strongylium cultellatum,"Mäklin, 1867",accepted,Darkling beetle,,unknown,,,,Tenebrionoidea,Stenochiinae,Stenochiini,yes,7345911,Catalogue of Life,,,,,,,,,,,,,M. Andrew Johnston,2026-12-05
 T7LW7,DDMPL,,Species,Strongylium panamense,"Champion, 1888",accepted,,,unknown,,,,Tenebrionoidea,Stenochiinae,Stenochiini,yes,9761785,Catalogue of Life,,,,,,,,,,,,,,
 T6XYN,KVV3T,,Genus,Tagalus,"Gebien, 1914",accepted,,,unknown,,,,Tenebrionoidea,Phrenapatinae,,yes,1045869,Catalogue of Life,,,,,,,,,,,,,,
 DDMJ5,KVV3T,,Genus,Tentyria,"Latreille, 1802",accepted,,,unknown,,,,Tenebrionoidea,Pimeliinae,Tentyriini,yes,8399386,Catalogue of Life,,,,,,,,,,,,,,

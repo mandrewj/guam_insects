@@ -27,25 +27,80 @@ ISLAND_ORDER = ["Guam", "Rota", "Aguijan", "Tinian", "Saipan", "Farallon de Medi
                 "Northern Islands (CNMI)"]
 ISLAND_SHORT = {"Northern Islands (CNMI)": "northern islands", "Farallon de Medinilla": "FDM"}
 
-# Beetle superfamilies in the order of Bouchard et al. (2011, ZooKeys 88), with the portal's
-# (Catalogue of Life) newer superfamilies put where their families stood there: Clamboidea
-# beside Scirtoidea, Dryopoidea in Byrrhoidea's place, and Erotyloidea, Nitiduloidea and
-# Coccinelloidea (Robertson et al. 2015) beside Cucujoidea.
-SUPERFAMILY_ORDER = [
-    "Cupedoidea", "Lepiceroidea", "Sphaeriusoidea", "Caraboidea", "Dytiscoidea",
-    "Hydrophiloidea", "Histeroidea", "Staphylinoidea", "Scarabaeoidea", "Scirtoidea",
-    "Clamboidea", "Dascilloidea", "Buprestoidea", "Byrrhoidea", "Dryopoidea", "Elateroidea",
-    "Derodontoidea", "Bostrichoidea", "Lymexyloidea", "Cleroidea", "Erotyloidea", "Nitiduloidea",
-    "Cucujoidea", "Coccinelloidea", "Tenebrionoidea", "Chrysomeloidea", "Curculionoidea",
-]
-SUBORDER = {"Cupedoidea": "Archostemata", "Lepiceroidea": "Myxophaga",
-            "Sphaeriusoidea": "Myxophaga", "Caraboidea": "Adephaga", "Dytiscoidea": "Adephaga"}
-# Families the portal leaves without a superfamily.
-FAMILY_SUPERFAMILY = {
-    "Carabidae": "Caraboidea", "Trachypachidae": "Caraboidea", "Gyrinidae": "Dytiscoidea",
-    "Haliplidae": "Dytiscoidea", "Noteridae": "Dytiscoidea", "Dytiscidae": "Dytiscoidea",
-    "Aderidae": "Tenebrionoidea", "Bruchidae": "Chrysomeloidea", "Melolonthidae": "Scarabaeoidea",
-    "Cybocephalidae": "Nitiduloidea", "Propalticidae": "Cucujoidea", "Rhipiceridae": "Dascilloidea",
+# Each group's superfamilies in phylogenetic order, with the suborder or infraorder they belong
+# to, the superfamily of families the portal gives none, the sentence and references that say
+# where the order comes from, and common names too general to print.
+CLASSIFICATIONS = {
+    # Bouchard et al. (2011, ZooKeys 88), with the portal's (Catalogue of Life) newer
+    # superfamilies put where their families stood there: Clamboidea beside Scirtoidea,
+    # Dryopoidea in Byrrhoidea's place, and Erotyloidea, Nitiduloidea and Coccinelloidea
+    # (Robertson et al. 2015) beside Cucujoidea.
+    "Coleoptera": {
+        "order": [
+            ("Archostemata", ["Cupedoidea"]),
+            ("Myxophaga", ["Lepiceroidea", "Sphaeriusoidea"]),
+            ("Adephaga", ["Caraboidea", "Dytiscoidea"]),
+            ("Polyphaga", [
+                "Hydrophiloidea", "Histeroidea", "Staphylinoidea", "Scarabaeoidea", "Scirtoidea",
+                "Clamboidea", "Dascilloidea", "Buprestoidea", "Byrrhoidea", "Dryopoidea",
+                "Elateroidea", "Derodontoidea", "Bostrichoidea", "Lymexyloidea", "Cleroidea",
+                "Erotyloidea", "Nitiduloidea", "Cucujoidea", "Coccinelloidea", "Tenebrionoidea",
+                "Chrysomeloidea", "Curculionoidea"]),
+        ],
+        "families": {
+            "Carabidae": "Caraboidea", "Trachypachidae": "Caraboidea", "Gyrinidae": "Dytiscoidea",
+            "Haliplidae": "Dytiscoidea", "Noteridae": "Dytiscoidea", "Dytiscidae": "Dytiscoidea",
+            "Aderidae": "Tenebrionoidea", "Bruchidae": "Chrysomeloidea",
+            "Melolonthidae": "Scarabaeoidea", "Cybocephalidae": "Nitiduloidea",
+            "Propalticidae": "Cucujoidea", "Rhipiceridae": "Dascilloidea"},
+        "sentence": "Superfamilies follow Bouchard et al. (2011), with the portal's newer "
+                    "superfamilies (Clamboidea, Dryopoidea, Erotyloidea, Nitiduloidea, "
+                    "Coccinelloidea) where their families stood there.",
+        "references": [
+            ("Bouchard et al. 2011", "Bouchard, P., Bousquet, Y., Davies, A.E., Alonso-Zarazaga, "
+             "M.A., Lawrence, J.F., et al. 2011. Family-group names in Coleoptera (Insecta). "
+             "ZooKeys 88: 1–972.")],
+        "generic": {"beetle"},
+    },
+    # Forero (2008) for the suborders and the Sternorrhyncha and Auchenorrhyncha; Schuh &
+    # Weirauch (2020) for the infraorders and superfamilies of the Heteroptera; the portal's
+    # (Catalogue of Life) split of the Fulgoroidea (Delphacoidea, Meenoploidea) first among the
+    # planthoppers.
+    "Hemiptera": {
+        "order": [
+            ("Sternorrhyncha", ["Psylloidea", "Aleyrodoidea", "Aphidoidea", "Coccoidea"]),
+            ("Auchenorrhyncha: Fulgoromorpha", ["Delphacoidea", "Meenoploidea", "Fulgoroidea"]),
+            ("Auchenorrhyncha: Cicadomorpha", ["Cicadoidea", "Cercopoidea", "Membracoidea"]),
+            ("Coleorrhyncha", ["Peloridioidea"]),
+            ("Heteroptera: Enicocephalomorpha", ["Enicocephaloidea"]),
+            ("Heteroptera: Dipsocoromorpha", ["Dipsocoroidea"]),
+            ("Heteroptera: Gerromorpha", ["Mesovelioidea", "Hebroidea", "Hydrometroidea",
+                                          "Gerroidea"]),
+            ("Heteroptera: Nepomorpha", ["Nepoidea", "Corixoidea", "Ochteroidea",
+                                         "Aphelocheiroidea", "Naucoroidea", "Notonectoidea"]),
+            ("Heteroptera: Leptopodomorpha", ["Saldoidea", "Leptopodoidea"]),
+            ("Heteroptera: Cimicomorpha", ["Reduvioidea", "Thaumastocoroidea", "Tingoidea",
+                                           "Miroidea", "Velocipedoidea", "Nabidoidea",
+                                           "Naboidea", "Microphysoidea", "Cimicoidea"]),
+            ("Heteroptera: Pentatomomorpha", ["Aradoidea", "Idiostoloidea", "Coreoidea",
+                                              "Lygaeoidea", "Pyrrhocoroidea", "Pentatomoidea"]),
+        ],
+        "families": {f: "Coccoidea" for f in (
+            "Asterolecaniidae", "Coccidae", "Diaspididae", "Monophlebidae", "Pseudococcidae",
+            "Tachardiidae", "Kerriidae", "Margarodidae", "Ortheziidae", "Eriococcidae",
+            "Kermesidae", "Lecanodiaspididae", "Cerococcidae", "Dactylopiidae", "Rhizoecidae",
+            "Putoidae", "Conchaspididae", "Halimococcidae", "Beesoniidae", "Phoenicococcidae")},
+        "sentence": "Superfamilies follow Forero (2008) for the Sternorrhyncha and "
+                    "Auchenorrhyncha and Schuh & Weirauch (2020) for the Heteroptera, with the "
+                    "portal's split of the Fulgoroidea (Delphacoidea, Meenoploidea).",
+        "references": [
+            ("Forero 2008", "Forero, D. 2008. The systematics of the Hemiptera. Revista "
+             "Colombiana de Entomología 34(1): 1–21."),
+            ("Schuh & Weirauch 2020", "Schuh, R.T. & Weirauch, C. 2020. True Bugs of the World "
+             "(Hemiptera: Heteroptera): Classification and Natural History. 2nd edition. Siri "
+             "Scientific Press, Manchester.")],
+        "generic": {"bug", "true bug", "insect"},
+    },
 }
 SPECIES = ("Species", "Subspecies")
 
@@ -145,20 +200,6 @@ class Family:
         return sum(1 for e in self.species if e.guam or any(s.guam for s in e.subspecies))
 
 
-def _stubs(docs: dict[str, dict]) -> dict[str, str]:
-    """Placeholder documents ("Kulzer 1957 (full citation to be added)", left by the migration
-    for editors' tags) -> the library document by the same author and year, where exactly one."""
-    out = {}
-    for d in docs.values():
-        if d["file"] or "full citation to be added" not in (d["title"] or ""):
-            continue
-        same = [o["doc_id"] for o in docs.values() if o["file"] and o["year"] == d["year"]
-                and _people(o["authors"])[:1] == _people(d["authors"])[:1]]
-        if len(same) == 1:
-            out[d["doc_id"]] = same[0]
-    return out
-
-
 def _plain(name: str) -> str:
     n = re.sub(r"\([^)]*\)", " ", name or "")
     n = re.sub(r"[^A-Za-z\- ]", " ", n)
@@ -178,8 +219,10 @@ class Checklist:
         if not roots:
             raise ValueError(f"no taxon named {group!r}")
         self.group = roots[0]
+        self.cls = CLASSIFICATIONS.get(group, {"order": [], "families": {}, "sentence": "",
+                                               "references": [], "generic": set()})
+        self.higher = {sf: h for h, sfs in self.cls["order"] for sf in sfs}
         self.docs = {d["doc_id"]: d for d in ds["documents"]}
-        self.same = _stubs(self.docs)
         self._evidence()
         self.families = self._families(family)
         cited = sorted({d for f in self.families for e in self._all(f) for d in e.docs})
@@ -233,27 +276,28 @@ class Checklist:
                     self.obs[tid][a] = n
         for r in self.ds["literature"]:
             tid = self.accepted(r["taxon_id"])
-            doc_id = self.same.get(r["doc_id"], r["doc_id"])
+            doc_id = r["doc_id"]
             if tid is None or doc_id not in self.docs:
                 continue
             self.cited[tid].add(doc_id)
             if r["kind"] != "mention":
                 for a in split(r["areas"]):
                     self.lit_areas[tid].add(a)
-            printed = (r["name_printed"] or "").strip()
-            if not printed and r["taxon_id"] != tid:
-                printed = self.rows[r["taxon_id"]]["name"]
-            if printed and len(printed.split()) >= 2 \
-                    and _plain(printed) != _plain(self.rows[tid]["name"]) \
-                    and (self.docs[r["doc_id"]].get("region") == "yes" or split(r["areas"])):
-                printed = re.sub(r"[\s.,;:]+$", "", " ".join(printed.split()))
-                self.printed[tid][printed].add(doc_id)
+            names = [x.strip() for x in (r["name_printed"] or "").split(";") if x.strip()]
+            if not names and r["taxon_id"] != tid:
+                names = [self.rows[r["taxon_id"]]["name"]]
+            for printed in names:        # a row may hold two: "Liburnia ochrias; Liburnia eupompe"
+                if len(printed.split()) >= 2 \
+                        and _plain(printed) != _plain(self.rows[tid]["name"]) \
+                        and (self.docs[doc_id].get("region") == "yes" or split(r["areas"])):
+                    printed = re.sub(r"[\s.,;:]+$", "", " ".join(printed.split()))
+                    self.printed[tid][printed].add(doc_id)
         for r in self.ds["distribution"]:
             tid = self.accepted(r["taxon_id"])
             area = geo.place_area(r["place"])
             if tid is None or area is None or (r["status"] or "present") != "present":
                 continue
-            doc_id = self.same.get(r["doc_id"], r["doc_id"])
+            doc_id = r["doc_id"]
             if doc_id and doc_id in self.docs:
                 self.lit_areas[tid].add(area)
                 self.cited[tid].add(doc_id)
@@ -265,7 +309,7 @@ class Checklist:
             tid = self.accepted(r["taxon_id"])
             if tid is not None:
                 self.isles[tid].add(r["island"])
-                doc_id = self.same.get(r["doc_id"], r["doc_id"])
+                doc_id = r["doc_id"]
                 if doc_id in self.docs:
                     self.cited[tid].add(doc_id)
 
@@ -328,10 +372,10 @@ class Checklist:
                         genus_only.append(e)
             if not species and not genus_only:
                 continue
-            sf = fr["superfamily"] or FAMILY_SUPERFAMILY.get(fr["name"], "")
+            sf = fr["superfamily"] or self.cls["families"].get(fr["name"], "")
             out.append(Family(fr["name"], sf, sorted(species, key=lambda e: e.name),
                               sorted(genus_only, key=lambda e: e.name)))
-        rank = {s: i for i, s in enumerate(SUPERFAMILY_ORDER)}
+        rank = {s: i for i, s in enumerate(sf for _, sfs in self.cls["order"] for sf in sfs)}
         out.sort(key=lambda f: (rank.get(f.superfamily, len(rank)), f.superfamily, f.name))
         merged: dict[str, Family] = {}
         for f in out:                     # the same family twice (a homonym row): one section
@@ -397,8 +441,7 @@ def build(ds, group: str = "Coleoptera", family: str | None = None, pdf: bool = 
         f"{n_sp} species in {len(cl.families)} famil{'y' if len(cl.families) == 1 else 'ies'} "
         f"recorded from the Mariana Islands, {n_gu} of them from Guam.",
         "Names and classification are the portal's (the Catalogue of Life, with names it lacks "
-        "added). Superfamilies follow Bouchard et al. (2011); families, genera and species are "
-        "alphabetical.",
+        "added). " + cl.cls["sentence"] + " Families, genera and species are alphabetical.",
         "A species is listed when any source puts it in the Marianas: a document in the portal's "
         "literature library, a museum specimen or an observation (GBIF, iNaturalist), or an "
         "editor's record. The kinds of evidence are shown, so that a species known only from a "
@@ -488,22 +531,23 @@ def build(ds, group: str = "Coleoptera", family: str | None = None, pdf: bool = 
             entry(s, sub=True)
 
     last_sf = None
-    generic = {"beetle"}
+    generic = set(cl.cls["generic"])
     for f in cl.families:
         fam_row = next((r for r in ds["taxa"] if r["name"] == f.name and r["rank"] == "Family"), {})
-        generic = {"beetle", _plain(fam_row.get("common_name", "")).rstrip("s")}
+        generic = set(cl.cls["generic"]) | {_plain(fam_row.get("common_name", "")).rstrip("s")}
         if f.superfamily != last_sf:
             p = para(before=14, after=2, keep=True)
             sf = f.superfamily or "Superfamily not given"
             _font(p.add_run(sf.upper()), 11, bold=True, color=blue)
-            if SUBORDER.get(f.superfamily):
-                _font(p.add_run(f"   {SUBORDER[f.superfamily]}"), 9, italic=True, color=grey)
+            if cl.higher.get(f.superfamily):
+                _font(p.add_run(f"   {cl.higher[f.superfamily]}"), 9, italic=True, color=grey)
             _rule(p)
             last_sf = f.superfamily
         p = para(before=8, after=1, keep=True)
         _font(p.add_run(f.name), 11, bold=True)
         n = len(f.species)
-        _font(p.add_run(f"   {n} species, {f.n_guam} on Guam"), 8.5, color=grey)
+        _font(p.add_run(f"   {n} species, {f.n_guam} on Guam" if n else "   recorded to genus only"),
+              8.5, color=grey)
         for e in f.species:
             entry(e)
         if f.genus_only:
@@ -521,19 +565,15 @@ def build(ds, group: str = "Coleoptera", family: str | None = None, pdf: bool = 
     p = para(before=16, after=4, keep=True)
     _font(p.add_run("REFERENCES"), 11, bold=True, color=blue)
     _rule(p)
-    p = para(size=8, after=3, indent=0.3, hang=0.3)
-    _font(p.add_run("Bouchard, P., Bousquet, Y., Davies, A.E., Alonso-Zarazaga, M.A., Lawrence, "
-                    "J.F., et al. 2011. Family-group names in Coleoptera (Insecta). ZooKeys 88: "
-                    "1–972."), 8)
+    for short, full in cl.cls["references"]:
+        p = para(size=8, after=2, indent=0.3, hang=0.3)
+        _font(p.add_run(short + ". "), 8, bold=True)
+        _font(p.add_run(full), 8)
     for d in sorted(cl.cite, key=lambda d: cl.cite[d].lower()):
         doc_row = cl.docs[d]
         p = para(size=8, after=2, indent=0.3, hang=0.3)
         _font(p.add_run(cl.cite[d] + ". "), 8, bold=True)
-        if not doc_row["file"] and "full citation to be added" in (doc_row["title"] or ""):
-            _font(p.add_run("Cited by an editor; not in the library, full reference not yet "
-                            "entered."), 8, italic=True, color=grey)
-        else:
-            _font(p.add_run(doc_row.get("citation") or doc_row.get("title") or d), 8)
+        _font(p.add_run(doc_row.get("citation") or doc_row.get("title") or d), 8)
         if doc_row.get("url"):
             _font(p.add_run(" " + doc_row["url"]), 7.5, color=grey)
 
