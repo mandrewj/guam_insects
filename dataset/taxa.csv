@@ -828,8 +828,10 @@ CG8TD,KZXW3,,Genus,Pharellus,"Sicard, 1928",accepted,,,unknown,,,,Coccinelloidea
 name-2355,CG8TD,,Species,Pharellus calvus,,accepted,,,unknown,,,,Coccinelloidea,Microweiseinae,Microweiseini,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,,,,,,
 name-2356,CG8TD,,Species,Pharellus dybasi,,accepted,,,unknown,,,,Coccinelloidea,Microweiseinae,Microweiseini,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,,,,,,
 name-2357,CG8TD,,Species,Pharellus guamensis,,accepted,,,unknown,,,,Coccinelloidea,Microweiseinae,Microweiseini,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,,,,,,
+name-5026,CG8TD,,Species,Pharellus palauensis,"Chapin, 1965",accepted,,,unknown,,,,Coccinelloidea,Microweiseinae,Microweiseini,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,,ingest-literature,2026-12-22,M. Andrew Johnston,2026-12-22
 name-2359,CG8TD,,Species,Pharellus ponapensis,,accepted,,,unknown,,,,Coccinelloidea,Microweiseinae,Microweiseini,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,,,,,,
 name-2360,CG8TD,,Species,Pharellus setosus,,accepted,,,unknown,,,,Coccinelloidea,Microweiseinae,Microweiseini,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,,,,,,
+name-5025,CG8TD,,Species,Pharellus villosus,"Chapin, 1965",accepted,,,unknown,,,,Coccinelloidea,Microweiseinae,Microweiseini,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,,ingest-literature,2026-12-22,M. Andrew Johnston,2026-12-22
 name-2361,CG8TD,,Species,Pharellus yapensis,,accepted,,,unknown,,,,Coccinelloidea,Microweiseinae,Microweiseini,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,,,,,,
 L2MHV,KZXW3,,Genus,Psyllobora,"Chevrolat in Dejean, 1836",accepted,Fungus-eating Lady Beetles,Fairy Lady Beetles,unknown,,,,Coccinelloidea,Coccinellinae,Coccinellini,yes,1043577,Catalogue of Life,,,,,,,,,,,,,,
 VBW9K,L2MHV,,Species,Psyllobora luctuosa,"Mulsant, 1850",accepted,,,unknown,,,,Coccinelloidea,Coccinellinae,Coccinellini,yes,,Catalogue of Life,,,,,,,,,,,,,,
@@ -863,6 +865,7 @@ TCZ8G,L2QQX,,Species,Sticholotis ruficeps,"Weise, 1902",accepted,Lady beetle,,un
 name-2875,,TCZ8G,Species,Stieholotis ruficeps,,synonym,,,,,,,,,,no,,spelling variant,spelling variant of Sticholotis ruficeps (Catalogue of Life),,,,,,,,,,,,,
 L2RCN,KZXW3,,Genus,Telsimia,"Casey, 1899",accepted,,,unknown,,,,Coccinelloidea,Coccinellinae,Telsimiini,yes,1043197,Catalogue of Life,,,,,,,,,,,,,,
 name-3119,L2RCN,,Species,Telsimia ephippiger,,accepted,,,unknown,,,,Coccinelloidea,Coccinellinae,Telsimiini,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,,,,,,
+name-5027,L2RCN,,Species,Telsimia megalops,"Chapin, 1965",accepted,,,unknown,,,,Coccinelloidea,Coccinellinae,Telsimiini,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,,ingest-literature,2026-12-22,M. Andrew Johnston,2026-12-22
 TGRFS,L2RCN,,Species,Telsimia nitida,"Chapin, 1926",accepted,Lady beetle,,unknown,,,,Coccinelloidea,Coccinellinae,Telsimiini,yes,1043198,Catalogue of Life,,,,,,,,,,,,,,
 KV59R,C2L,,Family,Corylophidae,"J.L. LeConte, 1852",accepted,Minute Hooded Beetles,hooded beetles | minute fungus beetles,unknown,,,,Coccinelloidea,,,yes,3796,Catalogue of Life,,,,,,,,,,,,,,
 KTYF7,KV59R,,Genus,Arthrolips,"Wollaston, 1854",accepted,,,unknown,,,,Coccinelloidea,Corylophinae,Parmulini,yes,1044189,Catalogue of Life,,,,,,,,,,,,,,
@@ -929,6 +932,8 @@ ZSH5,8HGY6,,Species,Cryphalomorphus basilaris,"Wood, 1960",accepted,,,unknown,,,
 ZSHV,8HGY6,,Species,Cryphalomorphus granulatus,"Wood, 1960",accepted,,,unknown,,,,Curculionoidea,,,yes,1223583,Catalogue of Life,,,,,,,,,new,,guaminsects match,2026-11-13,,
 ZSJB,8HGY6,,Species,Cryphalomorphus nanulus,"Wood, 1960",accepted,,,unknown,,,,Curculionoidea,,,yes,1223564,Catalogue of Life,,,,,,,,,new,,guaminsects match,2026-11-13,,
 ZSJD,8HGY6,,Species,Cryphalomorphus nubilus,"Wood, 1960",accepted,,,unknown,,,,Curculionoidea,,,yes,1223556,Catalogue of Life,,,,,,,,,,,,,,
+name-5028,8HGY6,,Species,Cryphalomorphus pacificus,"(Schedl, 1942)",accepted,,,unknown,,,,Curculionoidea,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,"Described as Leperisinus pacificus Schedl, 1942.",ingest-literature,2026-12-22,M. Andrew Johnston,2026-12-22
+name-1764,,name-5028,Species,Leperisinus pacificus,"Schedl, 1942",synonym,,,unknown,,,,Curculionoidea,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,,"Original combination; Wood (1960, Insects of Micronesia 18(1)) treats it as Cryphalomorphus pacificus.",,,M. Andrew Johnston,2026-12-22
 ZSJM,8HGY6,,Species,Cryphalomorphus pumilus,"Wood, 1960",accepted,,,unknown,,,,Curculionoidea,,,yes,1223561,Catalogue of Life,,,,,,,,,new,,guaminsects match,2026-11-13,,
 8HF5F,8HBQ5,,Genus,Cryphalus,"Erichson, W.F., 1836",accepted,,,unknown,,,,Curculionoidea,,,yes,1212051,Catalogue of Life,,,,,,,,,,,,,,
 gbif:1212051,,8HF5F,Genus,Cryphalus,"W.F.Erichson, 1836",synonym,,,,,,,,,,no,,"same name, other author",,"GBIF Backbone, Plazi",,,,,,,,,,,,
@@ -1013,7 +1018,6 @@ gbif:11273842,,3NZJL,Species,Stephanoderes insularis,(Perkins),synonym,,,,,,,,,,
 3NZLP,8HFJ3,,Species,Hypothenemus oahuensis,"Schedl, 1941",accepted,,,unknown,,,,Curculionoidea,,,yes,1226292,Catalogue of Life,,,,,,,,,,,,,,
 6MQWD,8HFJ3,,Species,Hypothenemus sylvicola,"Perkins, 1900",accepted,,,unknown,,,,Curculionoidea,,,yes,1226196,Catalogue of Life,,,,,,,,,new,,guaminsects match,2026-11-13,,
 8HLGP,8HBQ5,,Genus,Leperisinus,"Reitter, E., 1913",accepted,,,unknown,,,,Curculionoidea,,,yes,7786018,Catalogue of Life,,,,,,,,,,,,,,
-name-1764,8HLGP,,Species,Leperisinus pacificus,,accepted,,,unknown,,,,Curculionoidea,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,,,,,,
 8HLQX,8HBQ5,,Genus,Lophothetes,"Marshall, 1956",accepted,,,unknown,,,,Curculionoidea,Entiminae,Celeuthetini,yes,4718912,Catalogue of Life,,,,,,,,,,,,,,
 BJ9KK,8HLQX,,Species,Lophothetes angulithorax,"(Zimmerman, 1948)",accepted,,,unknown,,,,Curculionoidea,Entiminae,Celeuthetini,yes,,Catalogue of Life,,,,,,,,,,,,,,
 BJ9KL,8HLQX,,Species,Lophothetes convexus,"(Zimmerman, 1942)",accepted,,,unknown,,,,Curculionoidea,Entiminae,Celeuthetini,yes,,Catalogue of Life,,,,,,,,,,,,,,
@@ -1322,6 +1326,7 @@ name-2275,,IOG-145,Species,Pacificola vitiensis,,synonym,,,unknown,,,,Elateroide
 IOG-138,QXFXK,,Species,Melanoxanthus cracens,"van Zwaluwenburg, 1957",accepted,,,native,editor,editor,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-16,,,,M. Andrew Johnston,2026-11-16,M. Andrew Johnston,2026-11-16
 name-1968,QXFXK,,Species,Melanoxanthus dissitus,"van Zwaluwenburg, 1957",accepted,,,native,editor,editor,,Elateroidea,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,yes,M. Andrew Johnston,2026-11-16,,,,,,M. Andrew Johnston,2026-11-16
 IOG-136,QXFXK,,Species,Melanoxanthus divergens,"van Zwaluwenburg, 1957",accepted,,,native,editor,editor,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-16,,,,M. Andrew Johnston,2026-11-16,M. Andrew Johnston,2026-11-16
+name-5016,QXFXK,,Species,Melanoxanthus festivus,"Van Zwaluwenburg, 1957",accepted,,,unknown,,,,Elateroidea,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,,ingest-literature,2026-12-22,M. Andrew Johnston,2026-12-22
 IOG-137,QXFXK,,Species,Melanoxanthus fetivus,"van Zwaluwenburg, 1957",accepted,,,native,editor,editor,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-16,,,,M. Andrew Johnston,2026-11-16,M. Andrew Johnston,2026-11-16
 QXGFZ,QXFXK,,Species,Melanoxanthus guamensis,"van Zwaluwenburg, 1942",accepted,,,native,editor,editor,,Elateroidea,,,yes,6976207,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-16,,,,,,M. Andrew Johnston,2026-11-16
 name-1971,QXFXK,,Species,Melanoxanthus lariversi,"van Zwaluwenburg, 1957",accepted,,,native,editor,editor,,Elateroidea,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,yes,M. Andrew Johnston,2026-11-16,,,,,,M. Andrew Johnston,2026-11-16
@@ -1385,6 +1390,7 @@ ML9H9,KV7GT,,Genus,Chondria,"Gorham, 1888",accepted,,,unknown,,,,Coccinelloidea,
 MZXJ7,KV7GT,,Genus,Daulis,"Erichson, 1842",accepted,,,unknown,,,,Coccinelloidea,,,yes,3263658,Catalogue of Life,,,,,,,,,,,,,,
 name-1230,MZXJ7,,Species,Daulis boulardi,,accepted,,,unknown,,,,Coccinelloidea,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,,,,,,
 KVVKQ,KV7GT,,Genus,Stenotarsus,"Perty, 1832",accepted,,,unknown,,,,Coccinelloidea,Endomychinae,,yes,1042742,Catalogue of Life,,,,,,,,,,,,,,
+name-5017,KVVKQ,,Species,Stenotarsus politus,"Strohecker, 1958",accepted,,,unknown,,,,Coccinelloidea,Endomychinae,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,,ingest-literature,2026-12-22,M. Andrew Johnston,2026-12-22
 KVX7X,KV7GT,,Genus,Trochoideus,"Westwood, 1833",accepted,,,unknown,,,,Coccinelloidea,Pleganophorinae,,yes,1042670,Catalogue of Life,,,,,,,,,,,,,,
 TRFT3,KVX7X,,Species,Trochoideus desjardinsi,"Guérin-Méneville, 1857",accepted,,,unknown,,,,Coccinelloidea,Pleganophorinae,,yes,1042680,Catalogue of Life,,,,,,,,,,,,,,
 KV76Z,C2L,,Family,Erotylidae,"Latreille, 1802",accepted,Pleasing Fungus Beetles,,unknown,,,,Erotyloidea,,,yes,6981,Catalogue of Life,,,,,,,,,,,,,,
@@ -1465,6 +1471,7 @@ KVXS6,KVJL2,,Genus,Zonitis,"Fabricius, 1775",accepted,Animal,,unknown,,,,Tenebri
 TX4TD,KVXS6,,Species,Zonitis oceanica,Blair,accepted,,,unknown,,,,Tenebrionoidea,Nemognathinae,Nemognathini,yes,11211410,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-14,,,,,,M. Andrew Johnston,2026-11-14
 KVJMP,C2L,,Family,Melyridae,"Leach, 1815",accepted,Soft-winged Flower Beetles,Flower Beetle | blærebiller | malachite beetles | solf-winged flower beetles,unknown,,,,Cleroidea,,,yes,7838,Catalogue of Life,,,,,,,,,,,,,,
 DDNH9,KVJMP,,Genus,Carphurus,"Erichson, 1840",accepted,,,unknown,,,,Cleroidea,Malachiinae,Carphurini,yes,4713771,Catalogue of Life,,,,,,,,,,,,,,
+name-5018,DDNH9,,Species,Carphurus reductipennis,"Wittmer, 1958",accepted,,,unknown,,,,Cleroidea,Malachiinae,Carphurini,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,,ingest-literature,2026-12-22,M. Andrew Johnston,2026-12-22
 DDNG7,KVJMP,,Genus,Laius,"Guérin-Méneville, 1830",accepted,,,unknown,,,,Cleroidea,Malachiinae,Malachiini,yes,4713721,Catalogue of Life,,,,,,,,,,,,,,
 gbif:11211395,DDNG7,,Species,Laius cyaneus,,accepted,,,unknown,,,,,,,no,11211395,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,,guaminsects match,2026-11-13,,
 Q2FRG,DDNG7,,Species,Laius etsukoae,"Sato, Yoshitomi & Ohbayashi, 2006",accepted,,,unknown,,,,Cleroidea,Malachiinae,Malachiini,yes,10784343,Catalogue of Life,,,,,,,,,,,,,,
@@ -1521,6 +1528,8 @@ M3XMM,KV2KY,,Species,Carpophilus pilosellus,"Motschulsky, 1858",accepted,,,unkno
 name-4550,,M3XMM,Species,Carpophilus floridanus,,synonym,,,unknown,,,,,,,no,,GBIF synonym,GBIF Backbone: Carpophilus floridanus → Carpophilus pilosellus,,,,,,,,,,guaminsects match,2026-11-13,,
 M3X9Z,KV2KY,,Species,Carpophilus quadrisignatus,"Erichson, 1843",accepted,,,unknown,,,,Nitiduloidea,Carpophilinae,,yes,4453190,Catalogue of Life,,,,,,,,,new,,guaminsects match,2026-11-13,,
 name-4551,,M3X9Z,Species,Carpophilus quadrisignata,,synonym,,,unknown,,,,,,,no,,spelling variant,GBIF Backbone: Carpophilus quadrisignata → Carpophilus quadrisignatus,,,,,,,,,,guaminsects match,2026-11-13,,
+MYYHT,KVJRB,,Genus,Cillaeopeplus,"Sharp in Sharp & Scott, 1908",accepted,,,unknown,,,,Nitiduloidea,Cillaeinae,,yes,1044049,Catalogue of Life,,,,,,,,,new,,ingest-literature,2026-12-22,,
+name-5019,MYYHT,,Species,Cillaeopeplus gracilus,"Gillogly, 1962",accepted,,,unknown,,,,Nitiduloidea,Cillaeinae,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,,ingest-literature,2026-12-22,M. Andrew Johnston,2026-12-22
 KV69W,KVJRB,,Genus,Conotelus,"Erichson, 1843",accepted,,,unknown,,,,Nitiduloidea,Cillaeinae,Conotelini,yes,1044044,Catalogue of Life,,,,,,,,,,,,,,
 MZQDJ,KV69W,,Species,Conotelus mexicanus,"Murray, 1864",accepted,Sap beetle,,unknown,,,,Nitiduloidea,Cillaeinae,Conotelini,yes,1044046,Catalogue of Life,,,,,,,,,,,,,,
 8R48S,KVJRB,,Genus,Cybocephalus,"Erichson, 1844",accepted,,,unknown,,,,Nitiduloidea,Cybocephalinae,,yes,3263056,Catalogue of Life,,,,,,,,,,,,,,
@@ -1539,10 +1548,13 @@ gbif:1044152,,NXQW6,Species,Haptoncus ocularis,"(Fairmaire, 1849)",synonym,,,,,,
 NXQWJ,KV9V9,,Species,Epuraea sobrina,"(Grouvelle, 1894)",accepted,,,unknown,,,,Nitiduloidea,Epuraeinae,Epuraeini,yes,9630118,Catalogue of Life,,,,,,,,,new,,guaminsects match,2026-11-13,,
 name-4690,,NXQWJ,Species,Haptoncus sobrinus,,synonym,,,unknown,,,,,,,no,,GBIF synonym,GBIF Backbone: Haptoncus sobrinus → Epuraea sobrina,,,,,,,,,,guaminsects match,2026-11-13,,
 PNH7K,KVJRB,,Genus,Haptognathus,"Gillogly, 1962",accepted,,,unknown,,,,Nitiduloidea,,,yes,4730102,Catalogue of Life,,,,,,,,,,,,,,
+name-5020,PNH7K,,Species,Haptognathus minutus,"Gillogly, 1962",accepted,,,unknown,,,,Nitiduloidea,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,,ingest-literature,2026-12-22,M. Andrew Johnston,2026-12-22
+name-5021,PNH7K,,Species,Haptognathus nitidus,"Gillogly, 1962",accepted,,,unknown,,,,Nitiduloidea,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,,ingest-literature,2026-12-22,M. Andrew Johnston,2026-12-22
 name-184,PNH7K,,Species,Haptognathus pacificus,,accepted,,,unknown,,,,Nitiduloidea,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,,,,,,
 name-1638,PNH7K,,Species,Haptognathus reticulatus,,accepted,,,unknown,,,,Nitiduloidea,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,,,,,,
 NXQTM,KVJRB,,Genus,Haptoncus,"Murray, 1864",accepted,,,unknown,,,,Nitiduloidea,,,yes,1044151,Catalogue of Life,,,,,,,,,,,,,,
 name-1640,NXQTM,,Species,Haptoncus arcuatus,,accepted,,,unknown,,,,Nitiduloidea,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,,,,,,
+name-5022,NXQTM,,Species,Haptoncus attenuatus,"Gillogly, 1962",accepted,,,unknown,,,,Nitiduloidea,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,,ingest-literature,2026-12-22,M. Andrew Johnston,2026-12-22
 name-1642,NXQTM,,Species,Haptoncus barbulus,,accepted,,,unknown,,,,Nitiduloidea,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,,,,,,
 name-1643,NXQTM,,Species,Haptoncus dispersus,,accepted,,,unknown,,,,Nitiduloidea,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,,,,,,
 name-1644,NXQTM,,Species,Haptoncus epuraeoides,,accepted,,,unknown,,,,Nitiduloidea,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,,,,,,
@@ -1550,6 +1562,7 @@ PNHTF,NXQTM,,Species,Haptoncus luteolus,"(Erichson, 1843)",accepted,,,unknown,,,
 name-4688,,PNHTF,Species,Haptoncura subquadratus,,synonym,,,unknown,,,,,,,no,,GBIF synonym,GBIF Backbone: Haptoncura subquadratus → Haptoncus luteolus,,,,,,,,,,guaminsects match,2026-11-13,,
 name-1648,NXQTM,,Species,Haptoncus opaculus,,accepted,,,unknown,,,,Nitiduloidea,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,,,,,,
 name-1651,NXQTM,,Species,Haptoncus sordidus,,accepted,,,unknown,,,,Nitiduloidea,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,,,,,,
+name-5023,NXQTM,,Species,Haptoncus valgus,"Gillogly, 1962",accepted,,,unknown,,,,Nitiduloidea,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,,ingest-literature,2026-12-22,M. Andrew Johnston,2026-12-22
 KVKXY,KVJRB,,Genus,Nitidula,,accepted,,,unknown,,,,Nitiduloidea,Nitidulinae,Nitidulini,yes,3263063,Catalogue of Life,,,,,,,,,new,,guaminsects match,2026-11-13,,
 QWWC8,KVKXY,,Species,Nitidula flavomaculata,"Rossi, 1790",accepted,,,unknown,,,,Nitiduloidea,Nitidulinae,Nitidulini,yes,8251411,Catalogue of Life,,,,,,,,,new,,guaminsects match,2026-11-13,,
 name-4782,,QWWC8,Species,Nitidula flexulosa,,synonym,,,unknown,,,,,,,no,,GBIF synonym,GBIF Backbone: Nitidula flexulosa → Nitidula flavomaculata,,,,,,,,,,guaminsects match,2026-11-13,,
@@ -1559,6 +1572,7 @@ name-4599,,8RPN6,Species,Cybocephalus gressitti,,synonym,,,unknown,,,,,,,no,,GBI
 KVP6X,KVJRB,,Genus,Prometopia,"Erichson, 1843",accepted,,,unknown,,,,Nitiduloidea,Prometopiinae,,yes,4730063,Catalogue of Life,,,,,,,,,,,,,,
 RV7DD,KVP6X,,Species,Prometopia quadrimaculata,"Motschulsky, 1863",accepted,,,unknown,,,,Nitiduloidea,Prometopiinae,,yes,5877779,Catalogue of Life,,,,,,,,,,,,,,
 T4SB7,KVJRB,,Genus,Stelidota,"Erichson, 1843",accepted,,,unknown,,,,Nitiduloidea,Nitidulinae,Nitidulini,yes,1043977,Catalogue of Life,,,,,,,,,,,,,,
+name-5024,T4SB7,,Species,Stelidota alternata,"Gillogly, 1962",accepted,,,unknown,,,,Nitiduloidea,Nitidulinae,Nitidulini,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,,ingest-literature,2026-12-22,M. Andrew Johnston,2026-12-22
 T4SCQ,T4SB7,,Species,Stelidota nigrovaria,"(Fairmaire, 1849)",accepted,,,unknown,,,,Nitiduloidea,Nitidulinae,Nitidulini,yes,9638084,Catalogue of Life,,,,,,,,,new,,guaminsects match,2026-11-13,,
 TF9BG,KVJRB,,Genus,Urophorus,"Murray, 1864",accepted,,,unknown,,,,Nitiduloidea,Carpophilinae,,yes,1044155,Catalogue of Life,,,,,,,,,,,,,,
 TW45N,TF9BG,,Species,Urophorus humeralis,"(Fabricius, 1798)",accepted,Pineapple Beetle,pineapple beetle | pineapple sap beetle | yellow shouldered souring beetle,unknown,,,,Nitiduloidea,Carpophilinae,,yes,1044156,Catalogue of Life,,,,,,,,,,,,,,

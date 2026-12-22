@@ -6726,7 +6726,6 @@ name-1711,iom-17-3-tenebrionidae,account,50,Hypophloeus dimidiatus,FM,Pohnpei,,,
 name-1749,iom-16-6-malachiidae-suppl,account,1,Laius palauensis,PW,Babeldaob | Koror | Ngeruktabel | Palau,,,,,text,machine,,,migrate,2026-11-13
 name-1750,iom-16-6-malachiidae-suppl,account,1,Laius yapensis,FM,Yap,,,,,text,machine,,,migrate,2026-11-13
 name-1757,iom-7-8-anthocoridae,account,19,Lasiochilus campylus,GU | MP,Guam | Saipan,,,,,text,machine,,,migrate,2026-11-13
-name-1764,iom-18-1-platypodidae-scolytidae,account,28,Leperisinus pacificus,GU | FM,Chuuk | Guam | Yap,,,,,text,machine,,,migrate,2026-11-13
 name-1826,iom-12-8-tipulidae,account,34,Limonia gutiula,GU | PW | FM,Guam | Koror | Pohnpei,,,,,text,machine,,,migrate,2026-11-13
 name-1832,iom-12-8-tipulidae,account,93,Limonia microstigma carolinensis,PW | FM,Kosrae | Palau,,,,,text,machine,,,migrate,2026-11-13
 name-1887,iom-7-7-coreidae-neididae-nabidae,account,30,Lorichius umbonatus,PW,Palau,,,,,text,machine,,,migrate,2026-11-13
@@ -6814,6 +6813,19 @@ name-5012,iom-17-3-tenebrionidae,account,67,Chariotheca carolinensis,FM,Yap,,,,,
 name-5013,iom-17-3-tenebrionidae,account,67,Chariotheca striatipennis,PW | FM,Koror | Peleliu | Chuuk | Kosrae,,,,,text,machine,,,ingest-literature,2026-12-22
 name-5014,iom-17-3-tenebrionidae,account,67 | 68,Chariotheca costata,MH,Arno | Ailinglaplap,,,,,text,machine,,,ingest-literature,2026-12-22
 name-5015,iom-17-3-tenebrionidae,account,71 | 72,Platolenes hydrophiloides samoensis,FM,Yap | Ulithi,,,,,text,machine,,,ingest-literature,2026-12-22
+name-5016,iom-16-1-elateridae,account,42 | 43,Melanoxanthus festivus,PW,Peleliu,,,,,text,machine,,,ingest-literature,2026-12-22
+name-5017,iom-16-2-endomychidae,account,3,Stenotarsus politus,PW,Koror,,,,,text,machine,,,ingest-literature,2026-12-22
+name-5018,iom-16-2-lampyridae-cantharidae-malachiidae-prionocerida,account,4 | 5,Carphurus reductipennis,FM | MP,Pohnpei | Tinian,,,,,text,machine,,,ingest-literature,2026-12-22
+name-5019,iom-16-4-nitidulidae,account,9 | 10,Cillaeopeplus gracilus,GU,Guam,,,,,text,machine,,,ingest-literature,2026-12-22
+name-5020,iom-16-4-nitidulidae,account,27 | 28 | 29,Haptognathus minutus,GU | MP,Guam | Saipan,,,,,text,machine,,,ingest-literature,2026-12-22
+name-5021,iom-16-4-nitidulidae,account,29 | 30,Haptognathus nitidus,MP | GU | FM | PW,Rota | Guam | Saipan | Yap | Babeldaob,,,,,text,machine,,,ingest-literature,2026-12-22
+name-5022,iom-16-4-nitidulidae,account,36 | 37 | 38,Haptoncus attenuatus,FM | GU | PW,Chuuk | Guam | Koror | Babeldaob | Woleai | Kapingamarangi | Pohnpei | Kosrae,,,,,text,machine,,,ingest-literature,2026-12-22
+name-5023,iom-16-4-nitidulidae,account,47 | 48,Haptoncus valgus,GU | PW,Guam | Koror,,,,,text,machine,,,ingest-literature,2026-12-22
+name-5024,iom-16-4-nitidulidae,account,48 | 49,Stelidota alternata,GU | MP,Guam | Saipan,,,,,text,machine,,,ingest-literature,2026-12-22
+name-5025,iom-16-5-coccinellidae,account,44,Pharellus villosus,PW,Babeldaob | Peleliu,,,,,text,machine,,,ingest-literature,2026-12-22
+name-5026,iom-16-5-coccinellidae,account,45 | 46,Pharellus palauensis,PW,Koror | Babeldaob | Angaur | Peleliu,,,,,text,machine,,,ingest-literature,2026-12-22
+name-5027,iom-16-5-coccinellidae,account,56,Telsimia megalops,PW,Koror | Babeldaob | Ngeruktabel,,,,,text,machine,,,ingest-literature,2026-12-22
+name-5028,iom-18-1-platypodidae-scolytidae,account,28 | 29,Cryphalomorphus pacificus,GU | PW | FM,Guam | Babeldaob | Peleliu | Yap | Chuuk,,,,,text,machine,,,ingest-literature,2026-12-22
 IOG-4,iom-17-3-tenebrionidae,account,72,Amarygmus iris,PW,Peleliu | Babeldaob | Koror,,,,,text,machine,,,ingest-literature,2026-12-22
 IOG-7,iom-17-3-tenebrionidae,account,62 | 63,Schizomma gressitti,FM,Chuuk | Pohnpei | Kosrae,,,,,text,machine,,,ingest-literature,2026-12-22
 IOG-8,iom-17-3-tenebrionidae,account,64 | 65,Schizomma minor,PW,Babeldaob | Angaur | Peleliu | Koror | Kayangel,,,,,text,machine,,,ingest-literature,2026-12-22
