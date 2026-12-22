@@ -1841,6 +1841,7 @@ LJGHG,KTY3G,,Species,Alphitobius laevigatus,"(Fabricius, 1781)",accepted,Black F
 name-2200,,LJGHG,Species,Opatrum laevigatum,,synonym,,,,,,,,,,yes,,COL synonym,Catalogue of Life: a synonym of Alphitobius laevigatus,literature,,,,,,,,,,,,
 KTWSG,KVV3T,,Genus,Amarygmus,"Dalman, 1823",accepted,,,native,editor,editor,,Tenebrionoidea,Tenebrioninae,Amarygmini,yes,1045851,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-14,,,,,,M. Andrew Johnston,2026-11-14
 L783X,KTWSG,,Species,Amarygmus hydrophiloides,"Fairmaire, 1849",accepted,,,unknown,,,,Tenebrionoidea,Tenebrioninae,Amarygmini,yes,9372104,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-14,,,,,,M. Andrew Johnston,2026-11-14
+name-5015,L783X,,Subspecies,Amarygmus hydrophiloides samoensis,(Haag-Rutenberg),accepted,,,unknown,,,,,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,,ingest-literature,2026-12-22,,
 IOG-4,KTWSG,,Species,Amarygmus iris,"Kulzer, 1957",accepted,,,native,editor,editor,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-14,,,At least one specimen in Field Museum.,M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
 VPNQD,KTWSG,,Species,Amarygmus micans,,accepted,,,unknown,,,,Tenebrionoidea,Tenebrioninae,Amarygmini,yes,,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-14,,,,,,M. Andrew Johnston,2026-11-14
 L785Y,KTWSG,,Species,Amarygmus palauensis,"Bremer, 2004",accepted,,,native,editor,editor,,Tenebrionoidea,Tenebrioninae,Amarygmini,yes,9708638,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-14,,,,,,M. Andrew Johnston,2026-11-14
@@ -1849,15 +1850,20 @@ gbif:1045826,,LB688,Genus,Ammophorus,"Guérin, 1831",synonym,,,,,,,,,,no,,"same 
 LMR23,KVV3T,,Genus,Apterophenus,"Gebien, 1921",accepted,,,native,editor,editor,,Tenebrionoidea,Stenochiinae,Cnodalonini,yes,4725690,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-14,,,,,,M. Andrew Johnston,2026-11-14
 gbif:4725690,,LMR23,Genus,Apterophenus,"Gebien, 1920",synonym,,,,,,,,,,no,,"same name, other author",,GBIF Backbone,,,,,,,,,,,,
 VPRGX,LMR23,,Species,Apterophenus dybasi,,accepted,,,native,editor,editor,,Tenebrionoidea,Stenochiinae,Cnodalonini,yes,,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-14,,,,,,M. Andrew Johnston,2026-11-14
+name-5010,LMR23,,Species,Apterophenus gossi,"Kulzer, 1957",accepted,,,unknown,,,,,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,,ingest-literature,2026-12-22,,
 M3JS7,KVV3T,,Genus,Bradymerus,"Perroud & Montrouzier, 1865",accepted,,,native,editor,editor,,Tenebrionoidea,Stenochiinae,Cnodalonini,yes,4723874,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-14,,,,,,M. Andrew Johnston,2026-11-14
 gbif:4723874,,M3JS7,Genus,Bradymerus,"Perroud, 1864",synonym,,,,,,,,,,no,,"same name, other author",,"GBIF Backbone, Plazi",,,,,,,,,,,,
 M3JSM,M3JS7,,Species,Bradymerus acuticostis,"Gebien, 1864",accepted,,,native,editor,editor,,Tenebrionoidea,Stenochiinae,Cnodalonini,yes,11207683,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-14,,,,,,M. Andrew Johnston,2026-11-14
 IOG-21,M3JS7,,Species,Bradymerus carolinensis,"Blair, 1940",accepted,,,native,editor,editor,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-14,,,,M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
 VPPPC,M3JS7,,Species,Bradymerus diversepunctatus,"Kulzer, 1957",accepted,,,native,editor,editor,,Tenebrionoidea,Stenochiinae,Cnodalonini,yes,,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-14,,,,,,M. Andrew Johnston,2026-11-14
+VPT74,M3JS7,,Species,Bradymerus faraulepensis,"Kulzer, 1957",accepted,,,unknown,,,,Tenebrionoidea,Stenochiinae,Cnodalonini,yes,,Catalogue of Life,,,,,,,,,new,,ingest-literature,2026-12-22,,
 VPSNR,M3JS7,,Species,Bradymerus oakleyi,"Kulzer, 1957",accepted,,,native,editor,editor,,Tenebrionoidea,Stenochiinae,Cnodalonini,yes,,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-14,,,,,,M. Andrew Johnston,2026-11-14
 M486J,KVV3T,,Genus,Caedius,"Blanchard, 1845",accepted,,,native,editor,editor,,Tenebrionoidea,Blaptinae,Opatrini,yes,11234845,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-14,,,,,,M. Andrew Johnston,2026-11-14
 IOG-16,M486J,,Species,Caedius palauensis,"Kulzer, 1957",accepted,,,native,editor,editor,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-14,,,,M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
 MR5B3,KVV3T,,Genus,Chariotheca,"Pascoe, 1860",accepted,,,native,editor,editor,,Tenebrionoidea,Stenochiinae,Cnodalonini,yes,4724089,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-14,,,,,,M. Andrew Johnston,2026-11-14
+name-5012,MR5B3,,Species,Chariotheca carolinensis,"Blair, 1940",accepted,,,unknown,,,,,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,,ingest-literature,2026-12-22,,
+name-5014,MR5B3,,Species,Chariotheca costata,"Kulzer, 1957",accepted,,,unknown,,,,,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,,ingest-literature,2026-12-22,,
+name-5013,MR5B3,,Species,Chariotheca striatipennis,Blair,accepted,,,unknown,,,,,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,,ingest-literature,2026-12-22,,
 IOG-10,MR5B3,,Species,Chariotheca yapensis,"Kulzer, 1957",accepted,,,native,editor,editor,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-14,,,,M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
 IOG-44,KVV3T,,Genus,Corticeus,"Piller & Mitterpacher, 1783",accepted,"Piller & Mitterpacher, 1783",,unknown,,,,,,,no,9417734,,,,,,yes,M. Andrew Johnston,2026-11-14,,,,M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
 PMPNM,,IOG-44,Genus,Hypophloeus,"Fabricius, 1790",synonym,,,unknown,,,,Tenebrionoidea,Diaperinae,,yes,8358768,curated merge,,,,,,,,,,,,,M. Andrew Johnston,2026-11-14
@@ -1872,11 +1878,11 @@ gbif:4725436,,NF4R8,Genus,Derosphaerus,"Thomson, 1858",synonym,,,,,,,,,,no,,"sam
 NF4TC,NF4R8,,Species,Derosphaerus rotundicollis,"(Laporte de Castelnau, 1840)",accepted,,,unknown,,,,Tenebrionoidea,Stenochiinae,Cnodalonini,yes,6130582,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-14,,,,,,M. Andrew Johnston,2026-11-14
 NJHBV,KVV3T,,Genus,Diachoriops,"Ando, 2020",accepted,,,native,editor,editor,,Tenebrionoidea,Stenochiinae,Cnodalonini,yes,12296448,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-14,,,,,,M. Andrew Johnston,2026-11-14
 IOG-6,,NJHBV,Genus,Schizomma,"Gebien, 1921",synonym,,,,,,,,,,no,,curated merge,"Junior homonym, replaced by Diachoriops Ando, 2020",,,,,,,,,,M. Andrew Johnston,2026-11-14,,
-IOG-7,NJHBV,,Species,Diachoriops gressitti,"(Kulzer, 1957)",accepted,,,native,editor,editor,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-14,,,"Merged with Pseudisopus gressitti Kulzer, 1957 (same author and year, one in parentheses).",M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
-IOG-12,,IOG-7,Species,Pseudisopus gressitti,"Kulzer, 1957",synonym,,,native,editor,editor,,,,,no,,curated merge,"same author and year, one in parentheses, a moved species; the parenthesised author marks the later combination",,,,yes,M. Andrew Johnston,2026-11-14,,,,M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
+IOG-7,NJHBV,,Species,Diachoriops gressitti,"(Kulzer, 1957)",accepted,,,native,editor,editor,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-14,,,"Described as Schizomma gressitti Kulzer, 1957 (Cnodalonini); not Pseudisopus gressitti Kulzer, 1957.",M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-12-22
 IOG-8,NJHBV,,Species,Diachoriops minor,"(Kulzer, 1957)",accepted,,,native,editor,editor,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-14,,,Original combination Schizomma minor Kulzer.,M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
 name-2747,NJHBV,,Species,Diachoriops neckeri,"(Kulzer, 1957)",accepted,,,native,editor,editor,,Tenebrionoidea,Stenochiinae,Cnodalonini,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,yes,M. Andrew Johnston,2026-11-14,,,Original combination Schizomma neckeri Kulzer,,,M. Andrew Johnston,2026-11-14
 NGCGV,KVV3T,,Genus,Dioedus,"LeConte, 1862",accepted,,,unknown,,,,Tenebrionoidea,Phrenapatinae,Penetini,yes,4724809,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-14,,,,,,M. Andrew Johnston,2026-11-14
+T6XYN,,NGCGV,Genus,Tagalus,"Gebien, 1914",synonym,,,unknown,,,,Tenebrionoidea,Phrenapatinae,,yes,1045869,curated merge,Tagalus Gebien is treated as Dioedus LeConte here (as IOG-32),,,,,,,,,,,,M. Andrew Johnston,2026-12-22
 IOG-32,,NGCGV,Genus,Tagalus,Gebien,synonym,,,,,,,,,,no,,curated merge,,,,,,,,,,,M. Andrew Johnston,2026-11-14,,
 IOG-35,NGCGV,,Species,Dioedus angustus,"(Kulzer, 1957)",accepted,,,native,editor,editor,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-14,,,,M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
 IOG-33,NGCGV,,Species,Dioedus dybasi,"(Kulzer, 1957)",accepted,,,native,editor,editor,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-14,,,,M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
@@ -1893,6 +1899,7 @@ gbif:1045880,,P97HD,Genus,Eutochia,"LeConte, 1862",synonym,,,,,,,,,,no,,"same na
 P97J9,P97HD,,Species,Eutochia lateralis,"(Boheman, 1858)",accepted,Darkling beetle,,unknown,,,,Tenebrionoidea,Tenebrioninae,Ulomini,yes,1045881,Catalogue of Life,,,,,,,,,,,,,,
 IOG-13,KVV3T,,Genus,Gebieniella,"Koch, 1940",accepted,,,unknown,,,,,,,no,4743521,,,,,,yes,M. Andrew Johnston,2026-11-14,,,,M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
 IOG-14,IOG-13,,Species,Gebieniella carinata,"(Eschscholtz, 1831)",accepted,,,unknown,,,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-14,,,,M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
+name-2855,,IOG-14,Species,Stenosis carinata,,synonym,,,unknown,,,,Tenebrionoidea,Pimeliinae,Stenosini,no,,curated merge,Kulzer 1957 treats it as Gebieniella carinata (Eschscholtz),,,,,,,,,,,,M. Andrew Johnston,2026-12-22
 KVC9L,KVV3T,,Genus,Gonocephalum,"Solier, 1834",accepted,Dusty Surface Beetles,,unknown,,,,Tenebrionoidea,Blaptinae,Opatrini,yes,8021518,Catalogue of Life,,,,,,,,,,,,,,
 gbif:8021518,,KVC9L,Genus,Gonocephalum,"Chevrolat, 1849",synonym,,,,,,,,,,no,,"same name, other author",,"GBIF Backbone, Plazi",,,,,,,,,,,,
 PBJ4V,KVC9L,,Species,Gonocephalum adpressiforme,"Kaszab, 1951",accepted,Gonocephalum darkling beetle,,unknown,,,,Tenebrionoidea,Blaptinae,Opatrini,yes,1045883,Catalogue of Life,,,,,,,,,,,,,M. Andrew Johnston,2026-11-14
@@ -1935,6 +1942,7 @@ name-4475,,S3SYK,Species,Alphitophagus subfascia,,synonym,,,unknown,,,,,,,no,,GB
 IOG-25,KVPYB,,Species,Platydema townesi,"Kulzer, 1957",accepted,,,native,editor,editor,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-14,,,,M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
 IOG-24,KVPYB,,Species,Platydema waterhousei,,accepted,,,native,editor,editor,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-14,,,,M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
 RVZG9,KVV3T,,Genus,Ponapeida,"Kulzer, 1957",accepted,,,native,editor,editor,,Tenebrionoidea,Stenochiinae,Cnodalonini,yes,4722164,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-14,,,,,,M. Andrew Johnston,2026-11-14
+name-5011,RVZG9,,Species,Ponapeida guamensis,"Kulzer, 1957",accepted,,,unknown,,,,,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,,ingest-literature,2026-12-22,,
 IOG-9,RVZG9,,Species,Ponapeida rufitarsis,"Kulzer, 1957",accepted,,,native,editor,editor,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-14,,,,M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
 IOG-54,KVV3T,,Genus,Prateus,"LeConte, 1862",accepted,,,native,editor,editor,,,,,no,4721413,,,,,,yes,M. Andrew Johnston,2026-11-14,,,,M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
 Q7RKH,,IOG-54,Genus,Lorelus,"Sharp, 1876",synonym,,,unknown,,,,Tenebrionoidea,Lagriinae,Lupropini,yes,4724238,curated merge,Synonym,,,,,,,,,,,,M. Andrew Johnston,2026-11-14
@@ -1946,6 +1954,7 @@ RV6P3,KVV3T,,Genus,Promethis,"Pascoe, 1869",accepted,,,unknown,,,,Tenebrionoidea
 IOG-47,,RV6P3,Genus,Setenis,Motschulsky,synonym,,,,,,,,,,no,,curated merge,Synonym,,,,,,,,,,M. Andrew Johnston,2026-11-14,,
 RV6YR,RV6P3,,Species,Promethis sulcigera,"(Boisduval, 1835)",accepted,,,unknown,,,,Tenebrionoidea,Stenochiinae,Cnodalonini,yes,4724964,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-14,,,,,,M. Andrew Johnston,2026-11-14
 IOG-11,KVV3T,,Genus,Pseudisopus,"Kulzer, 1957",accepted,,,native,editor,editor,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-14,,,,M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
+IOG-12,IOG-11,,Species,Pseudisopus gressitti,"Kulzer, 1957",accepted,,,native,editor,editor,,,,Misolampini,no,,,,,,,yes,M. Andrew Johnston,2026-11-14,,,"Split from Diachoriops gressitti (Kulzer's Schizomma gressitti, Cnodalonini), a different species; Truk.",M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-12-22
 DDMXG,KVV3T,,Genus,Rhipidandrus,"J.L. LeConte, 1862",accepted,,,unknown,,,,Tenebrionoidea,Tenebrioninae,Bolitophagini,yes,3262198,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-14,,,,,,M. Andrew Johnston,2026-11-14
 gbif:3262198,,DDMXG,Genus,Rhipidandrus,"LeConte, 1862",synonym,,,,,,,,,,no,,"same name, other author",,GBIF Backbone,,,,,,,,,,,,
 VPNM5,DDMXG,,Species,Rhipidandrus crenipennis,"(Motschulsky, 1858)",accepted,,,native,editor,editor,,Tenebrionoidea,Tenebrioninae,Bolitophagini,yes,,Catalogue of Life,,,,,yes,M. Andrew Johnston,2026-11-14,,,,,,M. Andrew Johnston,2026-11-14
@@ -1959,13 +1968,11 @@ SVX83,KVV3T,,Genus,Scotochares,"Boheman, 1858",accepted,,,unknown,,,,Tenebrionoi
 IOG-5,SVX83,,Species,Scotochares insularis,"Boheman, 1858",accepted,,,native,editor,editor,,,,,no,11262870,,,,,,yes,M. Andrew Johnston,2026-11-14,,,,M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
 LB697,,IOG-5,Species,Ammophorus insularis,"(Boheman, 1858)",synonym,Darkling beetle,,unknown,,,,Tenebrionoidea,Pimeliinae,,yes,1045827,curated merge,"Catalog of Life has these two synonymized - they are not synonyms, but records are wrongly attributed in online databases.",,,,,,,,,,,,M. Andrew Johnston,2026-11-14
 gbif:11262870,,IOG-5,Species,Scotochares insularis,"Boheman, 1858",synonym,,,,,,,,,,yes,,COL synonym,Catalogue of Life: a synonym of Ammophorus insularis,Plazi,,,,,,,,,,,,
-DDMH5,KVV3T,,Genus,Stenosis,"Herbst, 1799",accepted,,,unknown,,,,Tenebrionoidea,Pimeliinae,Stenosini,yes,4407036,Catalogue of Life,,,,,,,,,,,,,,
-name-2855,DDMH5,,Species,Stenosis carinata,,accepted,,,unknown,,,,Tenebrionoidea,Pimeliinae,Stenosini,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,,,,,,
+DDMH5,KVV3T,,Genus,Stenosis,"Herbst, 1799",accepted,,,unknown,,,,Tenebrionoidea,Pimeliinae,Stenosini,yes,4407036,Catalogue of Life,,,yes,"Its only species here, Stenosis carinata, is Gebieniella carinata (Kulzer 1957)",,,,,,,,,M. Andrew Johnston,2026-12-22
 DDMPL,KVV3T,,Genus,Strongylium,"W. Kirby, 1819",accepted,,,unknown,,,,Tenebrionoidea,Stenochiinae,Stenochiini,yes,3262018,Catalogue of Life,,,,,,,,,,,,,,
 gbif:3262018,,DDMPL,Genus,Strongylium,"Kirby, 1819",synonym,,,,,,,,,,no,,"same name, other author",,GBIF Backbone,,,,,,,,,,,,
 V4R65,DDMPL,,Species,Strongylium cultellatum,"Mäklin, 1867",accepted,Darkling beetle,,unknown,,,,Tenebrionoidea,Stenochiinae,Stenochiini,yes,7345911,Catalogue of Life,,,,,,,,,,,,,M. Andrew Johnston,2026-12-05
 T7LW7,DDMPL,,Species,Strongylium panamense,"Champion, 1888",accepted,,,unknown,,,,Tenebrionoidea,Stenochiinae,Stenochiini,yes,9761785,Catalogue of Life,,,,,,,,,,,,,,
-T6XYN,KVV3T,,Genus,Tagalus,"Gebien, 1914",accepted,,,unknown,,,,Tenebrionoidea,Phrenapatinae,,yes,1045869,Catalogue of Life,,,,,,,,,,,,,,
 DDMJ5,KVV3T,,Genus,Tentyria,"Latreille, 1802",accepted,,,unknown,,,,Tenebrionoidea,Pimeliinae,Tentyriini,yes,8399386,Catalogue of Life,,,,,,,,,,,,,,
 gbif:8399386,,DDMJ5,Genus,Tentyria,"Latrielle, 1802",synonym,,,,,,,,,,no,,"same name, other author",,GBIF Backbone,,,,,,,,,,,,
 THS3G,DDMJ5,,Species,Tentyria ophiusae,"Codina, 1918",accepted,,,unknown,,,,Tenebrionoidea,Pimeliinae,Tentyriini,yes,4455438,Catalogue of Life,,,,,,,,,,,,,,
@@ -1984,11 +1991,16 @@ KVX64,KVV3T,,Genus,Uloma,"Dejean, 1821",accepted,,,native,editor,editor,,Tenebri
 IOG-40,KVX64,,Species,Uloma blairi,"Kulzer, 1957",accepted,,,native,editor,editor,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-14,,,,M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
 TQQZT,KVX64,,Species,Uloma cavicollis,Fairmaire,accepted,,,unknown,,,,Tenebrionoidea,Tenebrioninae,Ulomini,yes,10012422,Catalogue of Life,,,,,,,,,,,,,,
 IOG-41,KVX64,,Species,Uloma clarkei,"Kulzer, 1957",accepted,,,native,editor,editor,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-14,,,,M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
+name-5009,KVX64,,Species,Uloma hageni,"Kulzer, 1957",accepted,,,unknown,,,,,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,,ingest-literature,2026-12-22,,
 VPVBV,KVX64,,Species,Uloma lariversi,,accepted,,,unknown,,,,Tenebrionoidea,Tenebrioninae,Ulomini,yes,,Catalogue of Life,,,,,,,,,,,,,,
 TQRBB,KVX64,,Species,Uloma picicornis,"Fairmaire, 1882",accepted,,,unknown,,,,Tenebrionoidea,Tenebrioninae,Ulomini,yes,8767467,Catalogue of Life,,,,,,,,,,,,,,
 IOG-38,KVX64,,Species,Uloma ponapensis,"Blair, 1940",accepted,,,native,editor,editor,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-14,,,,M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
 IOG-39,IOG-38,,Subspecies,Uloma ponapensis plana,"Kulzer, 1957",accepted,,,native,editor,editor,,,,,no,,,,,,,yes,M. Andrew Johnston,2026-11-14,,,,M. Andrew Johnston,2026-11-14,M. Andrew Johnston,2026-11-14
+TQRD2,KVX64,,Species,Uloma rubripes,"(Hope, 1831)",accepted,,,unknown,,,,Tenebrionoidea,Tenebrioninae,Ulomini,yes,,Catalogue of Life,,,,,,,,,new,,ingest-literature,2026-12-22,,
+name-5008,TQRD2,,Subspecies,Uloma rubripes tridentata,"Kulzer, 1957",accepted,,,unknown,,,,,,,no,,not in Catalogue of Life,Not in the Catalogue of Life,,,,,,,,new,,ingest-literature,2026-12-22,,
 TQRDC,KVX64,,Species,Uloma rufilabris,"Fairmaire, 1882",accepted,,,unknown,,,,Tenebrionoidea,Tenebrioninae,Ulomini,yes,8894534,Catalogue of Life,,,,,,,,,,,,,,
+DGMYS,KVX64,,Species,Uloma tenebrionoides,,accepted,,,unknown,,,,Tenebrionoidea,Tenebrioninae,Ulomini,yes,,Catalogue of Life,,,,,,,,,new,,ingest-literature,2026-12-22,,
+name-5007,,DGMYS,Species,Uloma tenebrioides,,synonym,,,unknown,,,,,,,no,,spelling variant,spelling variant of Uloma tenebrionoides (Catalogue of Life),,,,,,,,,,ingest-literature,2026-12-22,,
 HJC,C2L,,Family,Trogidae,"MacLeay, 1819",accepted,Keratin Beetles,hide beetles,unknown,,,,Scarabaeoidea,,,yes,5839,Catalogue of Life,,,,,,,,,,,,,,
 63FX3,HJC,,Genus,Omorgus,"Erichson, 1847",accepted,Carcass Beetles,Hastate Hide Beetles,unknown,,,,Scarabaeoidea,Omorginae,,yes,1094877,Catalogue of Life,,,,,,,,,,,,,,
 9K2Q7,63FX3,,Species,Omorgus punctatus,"(Germar, 1823)",accepted,,,unknown,,,,Scarabaeoidea,Omorginae,,yes,4998111,Catalogue of Life,,,,,,,,,new,,guaminsects match,2026-11-13,,

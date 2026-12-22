@@ -4636,7 +4636,6 @@ gbif,1544475,Syritta snyderi,542RR,same
 col,5439X,Syrphophagus aphidivorus,5439X,
 gbif,1377532,Syrphophagus aphidivorus,5439X,same
 gbif,1498305,Tabanus angustus,547DQ,same
-literature,Tagalus angustus,Tagalus angustus,547DQ,spelling variant
 col,54956,Tabanus striatus,54956,
 gbif,1499457,Tabanus striatus,54956,same
 col,54DJ7,Tachys brachys,54DJ7,
@@ -10617,6 +10616,7 @@ col,DDPD9,Tetrigus,DDPD9,
 gbif,4404398,Tetrigus,DDPD9,same
 col,DDPJH,Megapenthes,DDPJH,
 gbif,4405490,Megapenthes,DDPJH,same
+literature,Uloma tenebrioides,Uloma tenebrioides,DGMYS,spelling variant
 col,DJ785,Satyridae,DJ785,
 gbif,3257101,Satyridae,DJ785,same
 col,DQN84,Pseudozaena orientalis opaca,DQN84,
@@ -12397,6 +12397,7 @@ col,VPSNR,Bradymerus oakleyi,VPSNR,
 literature,Bradymerus oakleyi,Bradymerus oakleyi,VPSNR,same
 col,VPSRJ,Gonocephalum pottsi,VPSRJ,
 literature,Gonocephalum pottsi,Gonocephalum pottsi,VPSRJ,same
+literature,Bradymerus faraulepensis,Bradymerus faraulepensis,VPT74,same
 col,VPVBV,Uloma lariversi,VPVBV,
 col,VPWL5,Lallemandana saipanensis,VPWL5,
 col,VPYHH,Lallemandana costalis,VPYHH,
@@ -12579,3 +12580,12 @@ literature,Typhlonesiotes zwaluwenburgi,Typhlonesiotes zwaluwenburgi,name-3237,
 literature,Vitellus mucronatus,Vitellus mucronatus,name-3256,
 literature,Zangis inornata,Zangis inornata,name-3310,
 literature,Syngamia abruptalis,Syngamia abruptalis,name-4972,not in COL
+literature,Uloma rubripes tridentata,Uloma rubripes tridentata,name-5008,not in COL
+literature,Uloma hageni,Uloma hageni,name-5009,not in COL
+literature,Apterophenus gossi,Apterophenus gossi,name-5010,not in COL
+literature,Ponapeida guamensis,Ponapeida guamensis,name-5011,not in COL
+literature,Chariotheca carolinensis,Chariotheca carolinensis,name-5012,not in COL
+literature,Chariotheca striatipennis,Chariotheca striatipennis,name-5013,not in COL
+literature,Chariotheca costata,Chariotheca costata,name-5014,not in COL
+literature,Amarygmus hydrophiloides samoensis,Amarygmus hydrophiloides samoensis,name-5015,not in COL
+literature,Tagalus angustus,Tagalus angustus,IOG-35,curated

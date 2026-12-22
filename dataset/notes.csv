@@ -171,6 +171,7 @@ CC68Z,bishop-bulletin-189-new-species-of-guam-chalcidoidea-p20,3,biology,Reared 
 CC6LC,bishop-bulletin-189-notes-on-some-guam-chalcidoidea-p211,3,biology,"A parasite of cockroach egg cases, taken in houses at Piti; described from Hawaii.",machine,claude-opus-5-5,2026-12-03
 CK5DK,bishop-bulletin-189-ichneumonidae-evaniidae-and-braconid,1,biology,"Fairly common on Guam; reared from pupae of the leafrollers Sylepta derogata and Nacoleia diemenalis, and of Cosmophila flava and Spodoptera mauritia.",machine,claude-opus-5-5,2026-12-03
 CK5DK,bishop-bulletin-189-ichneumonidae-evaniidae-and-braconid,1,distribution,"Described from Brazil from four poorly labelled specimens and otherwise known only from Guam, so the Brazilian locality may be an error.",machine,claude-opus-5-5,2026-12-03
+DGMYS,iom-17-3-tenebrionidae,38,distribution,A New Zealand species; Kulzer saw four specimens from Guam collected by Hornbostel in 1924.,machine,claude-opus-5-5,2026-12-22
 KPMGS,bishop-bulletin-189-some-miscellaneous-diptera-of-guam-p,2 | 3,biology,"Collected widely on Guam, including at dead slugs at Libugon; first taken by Fullaway in 1911.",machine,claude-opus-5-5,2026-12-03
 KS3FV,bishop-bulletin-189-ichneumonidae-evaniidae-and-braconid,3 | 4,biology,Described from one female reared from the grass leafroller Marasmia venilialis at Piti.,machine,claude-opus-5-5,2026-12-03
 KTD2T,bishop-bulletin-189-orthoptera-and-related-orders-of-gua,6,habitat,"Found in rotting breadfruit and banana stems, papaya logs, under bark and in cow dung on Guam.",machine,claude-opus-5-5,2026-12-03
@@ -189,11 +190,28 @@ QR4SQ,bishop-bulletin-189-heteroptera-of-guam-p11-103,18,biology,"Repeatedly fou
 QRKDZ,bishop-bulletin-189-heteroptera-of-guam-p11-103,26,habitat,Under bark of Intsia bijuga at Barrigada (with nymphs) and in a rotten log on Mt. Alifan.,machine,claude-opus-5-5,2026-12-03
 R3QLC,bishop-bulletin-189-heteroptera-of-guam-p11-103,24,habitat,"A flat bug found under bark, including that of Intsia bijuga, at Machanao and Barrigada.",machine,claude-opus-5-5,2026-12-03
 RQQNR,bishop-bulletin-189-heteroptera-of-guam-p11-103,20,biology,Type series found sucking the fruits of Panama cherry at Agana Swamp.,machine,claude-opus-5-5,2026-12-03
+RV6YR,iom-17-3-tenebrionidae,52,biology,Adults were collected on Babeldaob together with their larvae and pupae.,machine,claude-opus-5-5,2026-12-22
 S6BFB,bishop-bulletin-189-heteroptera-of-guam-p11-103,20,biology,"Commonest on heliotrope, laying eggs at the tip of the flower head among the small flowers.",machine,claude-opus-5-5,2026-12-03
 STRWD,bishop-bulletin-189-heteroptera-of-guam-p11-103,47,habitat,35 found under bark of dead Elaeocarpus at Machanao.,machine,claude-opus-5-5,2026-12-03
 TDFLQ,bishop-bulletin-189-geometridae-arctiidae-agrotidae-and,18,pest,Probably the rice leaf folder reported invading Guam seedbeds in 1933; in 1936 its folding of rice leaves did little harm. Some larvae parasitized by Apanteles guamensis.,machine,claude-opus-5-5,2026-12-03
 TWF2J,bishop-bulletin-189-some-miscellaneous-diptera-of-guam-p,5,pest,"The melon fly was found on Guam on 7 November 1936 in cucumbers at Piti; thought a recent arrival, still local (Piti, Agana plateau, Talofofo).",machine,claude-opus-5-5,2026-12-03
 V7F6R,bishop-bulletin-189-notes-on-some-fulgoroidea-of-guam-p1,4,biology,First Guam record: sparse on the large swamp reed Trichoon roxburgii; its eggs at Agana Swamp yielded an Oligosita parasite. Described from Queensland grasses and sedges.,machine,claude-opus-5-5,2026-12-03
 VGJNH,bishop-bulletin-189-heteroptera-of-guam-p11-103,17,biology,"Common and known only from Guam; eggs laid loosely in composite flower heads hatch in seven days, and development to adult takes 24 days.",machine,claude-opus-5-5,2026-12-03
+VPT74,iom-17-3-tenebrionidae,19,distribution,"Described from Faraulep Atoll, with one paratype from Fais.",machine,claude-opus-5-5,2026-12-22
+VPVBV,iom-17-3-tenebrionidae,42,habitat,Paratypes on Kosrae were collected from rotten logs.,machine,claude-opus-5-5,2026-12-22
 VQ5QF,bishop-bulletin-189-corrections-to-volume-1-p228,1,identification,"Volume I's Guam spittlebug Lallemandana swezeyi is renamed L. upiana, because swezeyi was already used for another Lallemandana (originally in Clovia).",machine,claude-opus-5-5,2026-12-03
 VR9M3,bishop-bulletin-189-heteroptera-of-guam-p11-103,13,identification,Described from Guam in 1844 and the first Heteropteran named from the Marianas; Parealda bouvieri is newly made its synonym.,machine,claude-opus-5-5,2026-12-03
+name-5008,iom-17-3-tenebrionidae,38-39,distribution,"Subspecies described from Buru in the Moluccas (holotype) with paratypes from Woleai, Ifalik and Satawal atolls.",machine,claude-opus-5-5,2026-12-22
+name-5010,iom-17-3-tenebrionidae,60,distribution,"Known from a single female from Rumung Island, Yap, collected by R. J. Goss in 1950.",machine,claude-opus-5-5,2026-12-22
+name-5011,iom-17-3-tenebrionidae,66,distribution,"Described from two females taken on Guam in 1945, at Pt. Oca near Agana and at Pt. Ritidian.",machine,claude-opus-5-5,2026-12-22
+name-5012,iom-17-3-tenebrionidae,67,distribution,"Kulzer saw no specimens; the species is known from Blair's record from Kadai, Yap (1936).",machine,claude-opus-5-5,2026-12-22
+name-5013,iom-17-3-tenebrionidae,67,habitat,"The type material from Dublon, Truk, was found in rotten bark.",machine,claude-opus-5-5,2026-12-22
+IOG-4,iom-17-3-tenebrionidae,72,identification,Males carry a hair patch on the underside of the front femora; the upper surface is faintly iridescent.,machine,claude-opus-5-5,2026-12-22
+IOG-9,iom-17-3-tenebrionidae,66,biology,The male and female of the type series came to a light trap at about 280 m on Pohnpei in January 1953.,machine,claude-opus-5-5,2026-12-22
+IOG-12,iom-17-3-tenebrionidae,70-71,distribution,"Known only from the type series taken at 390 m on Mt. Unibot, Tol, Truk; a wingless, almost hemispherical beetle.",machine,claude-opus-5-5,2026-12-22
+IOG-29,iom-17-3-tenebrionidae,27,habitat,Found under bark; one collection on Babeldaob held some 200 beetles.,machine,claude-opus-5-5,2026-12-22
+IOG-35,iom-17-3-tenebrionidae,32,distribution,"Described from one specimen taken on Polygonum on Ine Island, Arno Atoll, in 1950.",machine,claude-opus-5-5,2026-12-22
+IOG-40,iom-17-3-tenebrionidae,41,habitat,"The holotype series was taken under the bark of a dead breadfruit (Artocarpus) tree on Tol, Truk.",machine,claude-opus-5-5,2026-12-22
+IOG-41,iom-17-3-tenebrionidae,44,habitat,"Known from rotten wood beside the Malem River, Kosrae.",machine,claude-opus-5-5,2026-12-22
+IOG-42,iom-17-3-tenebrionidae,46,habitat,"The type series, over 50 beetles, came from dead tree-fern (Cyathea) fronds at 580 m on Mt. Matante, Kosrae.",machine,claude-opus-5-5,2026-12-22
+IOG-45,iom-17-3-tenebrionidae,49,habitat,On Truk it was found under breadfruit (Artocarpus) bark and in a breadfruit log.,machine,claude-opus-5-5,2026-12-22
