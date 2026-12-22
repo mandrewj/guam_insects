@@ -20,7 +20,7 @@
 import argparse
 import sys
 
-from . import config
+from . import config, schema
 
 BUDGET_MB = 90            # Vercel Hobby takes 100 MB per CLI deploy
 
@@ -417,7 +417,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--no-wikipedia", action="store_true")
     p.add_argument("--limit", type=int)
     p.add_argument("--rank", default="species", help="species (default), genus, subspecies, family")
-    p.add_argument("--source", default="manual")
+    p.add_argument("--source", default="literature", choices=schema.KEY_SOURCES,
+                   help="the source written to keys.csv (default: literature)")
     p.set_defaults(func=cmd_match)
     p = sub.add_parser("sync", help=cmd_sync.__doc__)
     p.add_argument("what", choices=["check", "apply"])
